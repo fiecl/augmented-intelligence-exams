@@ -1,0 +1,359 @@
+{
+  "category": "Physics - Classical Mechanics (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate of change of velocity with respect to time is called ___",
+      "explanation": "",
+      "answer": "Acceleration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Newton's Second Law states that the net force acting on an object is equal to the product of its mass and its ___",
+      "explanation": "",
+      "answer": "Acceleration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tendency of an object to resist any change in its state of rest or motion is called ___",
+      "explanation": "",
+      "answer": "Inertia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The product of an object's mass and its velocity is called ___",
+      "explanation": "",
+      "answer": "Momentum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change in momentum of an object is equal to the ___",
+      "explanation": "",
+      "answer": "Impulse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy an object possesses due to its motion is called ___",
+      "explanation": "",
+      "answer": "Kinetic Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy an object possesses due to its position, shape, or configuration is called ___",
+      "explanation": "",
+      "answer": "Potential Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The measure of the tendency of a force to cause an object to rotate about an axis is called ___",
+      "explanation": "",
+      "answer": "Torque"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate at which work is performed or energy is transferred is called ___",
+      "explanation": "",
+      "answer": "Power"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gravitational force between two masses is inversely proportional to the square of the ___",
+      "explanation": "",
+      "answer": "Distance"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change in position of an object in a specified direction is called ___",
+      "explanation": "",
+      "answer": "Displacement"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate of change of position with respect to time is called ___",
+      "explanation": "",
+      "answer": "Velocity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The magnitude of velocity without regard to direction is called ___",
+      "explanation": "",
+      "answer": "Speed"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A quantity that has both magnitude and direction is called a ___",
+      "explanation": "",
+      "answer": "Vector"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A quantity that has only magnitude and no direction is called a ___",
+      "explanation": "",
+      "answer": "Scalar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The acceleration of an object in free fall near the surface of the Earth is approximately ___",
+      "explanation": "",
+      "answer": "9.8 m/s²"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The path followed by a projectile under the influence of gravity alone is called a ___",
+      "explanation": "",
+      "answer": "Trajectory"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force that opposes the relative motion between two surfaces in contact is called ___",
+      "explanation": "",
+      "answer": "Friction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force exerted by a surface to support the weight of an object placed on it is called ___",
+      "explanation": "",
+      "answer": "Normal Force"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force that pulls an object toward the center of the Earth is called ___",
+      "explanation": "",
+      "answer": "Weight"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force exerted by a string, rope, or cable when it is pulled tight is called ___",
+      "explanation": "",
+      "answer": "Tension"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The maximum value of the restoring force on a spring is proportional to its ___",
+      "explanation": "",
+      "answer": "Displacement"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The constant of proportionality in Hooke's Law is called the ___",
+      "explanation": "",
+      "answer": "Spring Constant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The point where the entire mass of an object is considered to be concentrated is the ___",
+      "explanation": "",
+      "answer": "Center of Mass"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conservation of total momentum applies to both ___ and ___ collisions.",
+      "explanation": "",
+      "answer": "Elastic, Inelastic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A collision in which both momentum and kinetic energy are conserved is called an ___ collision.",
+      "explanation": "",
+      "answer": "Elastic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A collision in which momentum is conserved but kinetic energy is not is called an ___ collision.",
+      "explanation": "",
+      "answer": "Inelastic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The work done by a force is equal to the product of the force and the ___ in the direction of the force.",
+      "explanation": "",
+      "answer": "Displacement"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The area under a force-displacement graph represents ___",
+      "explanation": "",
+      "answer": "Work"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ability of an object to do work is called ___",
+      "explanation": "",
+      "answer": "Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total mechanical energy of a system is the sum of its ___ and ___ energies.",
+      "explanation": "",
+      "answer": "Kinetic, Potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy of an object due to its height above a reference point is ___ energy.",
+      "explanation": "",
+      "answer": "Gravitational Potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy stored in a stretched or compressed spring is ___ energy.",
+      "explanation": "",
+      "answer": "Elastic Potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The Work-Energy Theorem states that the net work done on an object is equal to its change in ___",
+      "explanation": "",
+      "answer": "Kinetic Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate of change of momentum with respect to time is equal to the ___",
+      "explanation": "",
+      "answer": "Net Force"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The resistance of an object to change in its rotational motion is called the ___",
+      "explanation": "",
+      "answer": "Moment of Inertia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rotational analog of linear momentum is ___",
+      "explanation": "",
+      "answer": "Angular Momentum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force required to keep an object moving in a circle is called ___ force.",
+      "explanation": "",
+      "answer": "Centripetal"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The acceleration of an object in uniform circular motion is directed towards the ___",
+      "explanation": "",
+      "answer": "Center"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The time taken for one complete revolution of an object is called its ___",
+      "explanation": "",
+      "answer": "Period"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of complete revolutions per unit time is called the ___",
+      "explanation": "",
+      "answer": "Frequency"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The motion of an object back and forth about a fixed point is called ___",
+      "explanation": "",
+      "answer": "Oscillation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The maximum displacement of an oscillating particle from its equilibrium position is the ___",
+      "explanation": "",
+      "answer": "Amplitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Motion where the restoring force is directly proportional to the displacement is ___",
+      "explanation": "",
+      "answer": "Simple Harmonic Motion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The law that states that the total kinetic energy of a system remains constant if no external work is done is the ___",
+      "explanation": "",
+      "answer": "Conservation of Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tendency of an object to return to its original shape after being deformed is ___",
+      "explanation": "",
+      "answer": "Elasticity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The unit of force in the International System of Units (SI) is the ___",
+      "explanation": "",
+      "answer": "Newton"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The unit of work and energy in the SI system is the ___",
+      "explanation": "",
+      "answer": "Joule"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The unit of power in the SI system is the ___",
+      "explanation": "",
+      "answer": "Watt"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate at which work is done is ___",
+      "explanation": "",
+      "answer": "Power"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An object moving in a circle with constant speed has a constant ___",
+      "explanation": "",
+      "answer": "Magnitude of velocity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The product of mass and acceleration is ___",
+      "explanation": "",
+      "answer": "Force"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A force that acts on an object and changes its state of motion is called a ___ force.",
+      "explanation": "",
+      "answer": "Unbalanced"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The state of an object where the net force acting on it is zero is ___",
+      "explanation": "",
+      "answer": "Equilibrium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The law stating that for every action, there is an equal and opposite reaction is Newton's ___ Law.",
+      "explanation": "",
+      "answer": "Third"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gravitational constant is denoted by the symbol ___",
+      "explanation": "",
+      "answer": "G"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force exerted by a fluid on an object immersed in it is ___",
+      "explanation": "",
+      "answer": "Buoyant force"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The pressure exerted by a fluid at rest at a depth h is given by the formula P = rho * g * ___",
+      "explanation": "",
+      "answer": "h"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The principle that states an object immersed in a fluid is buoyed up by a force equal to the weight of the fluid displaced is ___",
+      "explanation": "",
+      "answer": "Archimedes' Principle"
+    }
+  ]
+}

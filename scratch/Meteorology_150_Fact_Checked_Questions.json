@@ -1,0 +1,956 @@
+{
+  "category": "Meteorology (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The lowest layer of the atmosphere, where most weather occurs, is the ___.",
+      "explanation": "The troposphere is the lowest atmospheric layer and contains most atmospheric water vapor and nearly all ordinary weather.",
+      "answer": "Troposphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The layer of the atmosphere containing the ozone layer is the ___",
+      "explanation": "The stratosphere is located above the troposphere and contains the ozone layer which absorbs UV radiation.",
+      "answer": "Stratosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The atmospheric layer where meteors burn up is the ___",
+      "explanation": "The mesosphere is the middle layer of the atmosphere where temperatures drop and friction causes meteors to burn.",
+      "answer": "Mesosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The main atmospheric layer in which auroras commonly occur is the ___.",
+      "explanation": "Auroras commonly occur in the thermosphere, especially within the ionosphere, where charged particles interact with atmospheric gases.",
+      "answer": "Thermosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The outermost layer of the atmosphere is the ___",
+      "explanation": "The exosphere is the final layer of the atmosphere, transitioning into space.",
+      "answer": "Exosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The region of the upper atmosphere containing electrically charged particles that affect radio-wave propagation is the ___.",
+      "explanation": "The ionosphere is an ionized region that overlaps parts of the mesosphere, thermosphere, and exosphere; it is not one of the five main temperature-defined atmospheric layers.",
+      "answer": "Ionosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Fluffy, white, cotton-like clouds often seen on sunny days are ___",
+      "explanation": "Cumulus clouds are low-level clouds that develop vertically due to convection.",
+      "answer": "Cumulus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Thin, wispy, high-altitude clouds made of ice crystals are ___",
+      "explanation": "Cirrus clouds form at high altitudes and appear like delicate strands.",
+      "answer": "Cirrus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Low-level clouds that form a grey or white layer covering the sky like a blanket are ___",
+      "explanation": "Stratus clouds are flat, featureless layers that often bring overcast conditions.",
+      "answer": "Stratus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Towering, dark clouds associated with heavy rain and thunderstorms are ___",
+      "explanation": "Cumulonimbus clouds are dense, towering vertical clouds of development.",
+      "answer": "Cumulonimbus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Small, white, cotton-like patches in the middle of the sky are ___",
+      "explanation": "Altocumulus clouds are mid-level clouds that appear as patches or rounds.",
+      "answer": "Altocumulus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Small, white, rippled patches of high-level clouds are called ___.",
+      "explanation": "Cirrocumulus clouds are high clouds made mostly of ice crystals and often appear as small ripples or grains.",
+      "answer": "Cirrocumulus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cloud term used as a prefix or suffix to indicate rain-bearing cloud forms is ___.",
+      "explanation": "Nimbus means rain-bearing; it appears in names such as nimbostratus and cumulonimbus.",
+      "answer": "Nimbus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure wind speed is an ___",
+      "explanation": "An anemometer measures wind speed, commonly using rotating cups or a propeller.",
+      "answer": "Anemometer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure atmospheric pressure is a ___",
+      "explanation": "Barometers measure the weight of the air above a surface.",
+      "answer": "Barometer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure humidity is a ___",
+      "explanation": "A hygrometer measures the amount of water vapor in the air.",
+      "answer": "Hygrometer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure air temperature is a ___",
+      "explanation": "Thermometers measure the degree of hotness or coldness of the air.",
+      "answer": "Thermometer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure the amount of precipitation is a ___",
+      "explanation": "A rain gauge collects and measures rainfall or snowfall.",
+      "answer": "Rain Gauge"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The weather radar that uses the Doppler effect to estimate the motion of precipitation toward or away from the radar is ___.",
+      "explanation": "Doppler radar measures radial velocity of radar targets such as raindrops; meteorologists use these data to infer wind patterns within storms.",
+      "answer": "Doppler Radar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A line on a map connecting points of equal atmospheric pressure is an ___",
+      "explanation": "Isobars are used to visualize high and low-pressure systems.",
+      "answer": "Isobar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A line on a map connecting points of equal temperature is an ___",
+      "explanation": "Isotherms help meteorologists visualize temperature patterns over large areas.",
+      "answer": "Isotherm"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A line on a map connecting points of equal rainfall is an ___",
+      "explanation": "Isohyets are used to map precipitation distribution.",
+      "answer": "Isohyet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The warming of the central and eastern tropical Pacific Ocean is called ___",
+      "explanation": "El Niño is a recurring climate pattern characterized by warmer-than-average ocean temperatures.",
+      "answer": "El Niño"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cooling of the central and eastern tropical Pacific Ocean is called ___",
+      "explanation": "La Niña is the opposite phase of El Niño, featuring cooler ocean temperatures.",
+      "answer": "La Niña"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Winds that blow from east to west near the equator are called ___",
+      "explanation": "Trade winds are consistent winds caused by the global atmospheric circulation.",
+      "answer": "Trade Winds"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Winds that blow from west to east in the mid-latitudes are called ___",
+      "explanation": "Westerlies are the prevailing winds in the middle latitudes of the Earth.",
+      "answer": "Westerlies"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Winds blowing from the poles toward the equator are called ___",
+      "explanation": "Polar easterlies are found at high latitudes near the poles.",
+      "answer": "Polar Easterlies"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Narrow bands of very strong winds near the tropopause in the upper troposphere or lower stratosphere are called ___.",
+      "explanation": "Jet streams are relatively narrow corridors of strong winds, usually found near the tropopause.",
+      "answer": "Jet Stream"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The deflection of moving objects (including air) due to Earth's rotation is the ___",
+      "explanation": "The Coriolis effect causes winds to curve rather than move in straight lines.",
+      "answer": "Coriolis Effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A region where surface atmospheric pressure is relatively high and air generally sinks is a ___.",
+      "explanation": "High-pressure systems are associated with descending air in the broad circulation, although local weather varies.",
+      "answer": "High Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A region where surface atmospheric pressure is relatively low and air often converges and rises is a ___.",
+      "explanation": "Low-pressure systems commonly feature surface convergence and rising air, which can promote cloud formation.",
+      "answer": "Low Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The heat transfer caused by the movement of fluids (like air or water) is ___",
+      "explanation": "Convection is a primary driver of atmospheric circulation.",
+      "answer": "Convection"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The heat transfer by electromagnetic waves is called ___",
+      "explanation": "Radiation is how the sun heats the Earth's surface.",
+      "answer": "Radiation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The heat transfer by direct contact between molecules is ___",
+      "explanation": "Conduction is the primary way heat moves through solid surfaces.",
+      "answer": "Conduction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A thermodynamic process in which an air parcel exchanges no heat with its surroundings is ___.",
+      "explanation": "In an adiabatic process, an air parcel changes temperature through expansion or compression without exchanging heat with its environment.",
+      "answer": "Adiabatic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The temperature to which air must be cooled, at constant pressure and water-vapor content, to become saturated is the ___.",
+      "explanation": "The dew point is a measure of atmospheric moisture; cooling air to this temperature brings it to saturation.",
+      "answer": "Dew Point"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The percentage ratio of actual water-vapor pressure to saturation vapor pressure at the same temperature is ___.",
+      "explanation": "Relative humidity compares the amount of water vapor present with the saturation amount possible at that temperature.",
+      "answer": "Relative Humidity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mass of water vapor per unit volume of air is ___",
+      "explanation": "Absolute humidity is the total amount of water vapor present.",
+      "answer": "Absolute Humidity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mass of water vapor divided by the total mass of moist air is ___.",
+      "explanation": "Specific humidity is the mass of water vapor per unit mass of moist air.",
+      "answer": "Specific Humidity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of a solid changing directly into a gas is ___",
+      "explanation": "Sublimation occurs when snow or ice turns directly into water vapor.",
+      "answer": "Sublimation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of a gas changing directly into a solid is ___",
+      "explanation": "Deposition is the opposite of sublimation.",
+      "answer": "Deposition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of a gas changing into a liquid is ___",
+      "explanation": "Condensation is what forms clouds and dew.",
+      "answer": "Condensation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of a liquid changing into a gas is ___",
+      "explanation": "Evaporation is how water returns to the atmosphere from bodies of water.",
+      "answer": "Evaporation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which plants release water vapor into the atmosphere is ___",
+      "explanation": "Transpiration is the biological equivalent of evaporation.",
+      "answer": "Transpiration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Any form of water falling from the atmosphere to the ground is ___",
+      "explanation": "Precipitation includes rain, snow, sleet, and hail.",
+      "answer": "Precipitation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "In U.S. weather terminology, small ice pellets formed when melted snow or raindrops refreeze before reaching the ground are called ___.",
+      "explanation": "Sleet consists of ice pellets that form when precipitation refreezes in a sufficiently deep layer of subfreezing air near the surface.",
+      "answer": "Sleet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Balls of ice that fall from clouds during severe thunderstorms are ___",
+      "explanation": "Hail is formed by strong updrafts in cumulonimbus clouds.",
+      "answer": "Hail"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Very light rain consists of tiny droplets and is called ___",
+      "explanation": "Drizzle is a light form of precipitation.",
+      "answer": "Drizzle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cloud that is in contact with the ground is ___",
+      "explanation": "Fog is essentially a low-lying cloud.",
+      "answer": "Fog"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A suspension of tiny water droplets near the ground that reduces visibility less severely than fog is called ___.",
+      "explanation": "Mist is similar to fog but generally produces less reduction in visibility; haze, by contrast, is caused mainly by dry particles.",
+      "answer": "Mist"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Air pollution consisting of a mixture of pollutants, historically associated with smoke and fog, is called ___.",
+      "explanation": "Smog is polluted air; the term originated as a combination of smoke and fog, although modern smog chemistry is more complex.",
+      "answer": "Smog"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A boundary where cold air mass meets warmer air mass is a ___",
+      "explanation": "Cold fronts usually result in sudden temperature drops and thunderstorms.",
+      "answer": "Cold Front"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A boundary where warm air mass meets cooler air mass is a ___",
+      "explanation": "Warm fronts often bring steady, widespread precipitation.",
+      "answer": "Warm Front"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A front where a cold front overtakes a warm front is an ___",
+      "explanation": "Occluded fronts occur when the warm air is lifted entirely off the surface.",
+      "answer": "Occluded Front"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A boundary where the air masses do not move relative to each other is a ___",
+      "explanation": "Stationary fronts can persist for days.",
+      "answer": "Stationary Front"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A system of low pressure with inward-spiraling winds is a ___",
+      "explanation": "A cyclone is a low-pressure system with winds spiraling inward; the direction of rotation depends on the hemisphere because of the Coriolis effect.",
+      "answer": "Cyclone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A system of high pressure with outward-spiraling winds is an ___",
+      "explanation": "Anticyclones typically bring clear, calm weather.",
+      "answer": "Anticyclone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tropical cyclone with sustained winds of at least 74 miles per hour in the Atlantic or northeastern Pacific is a ___.",
+      "explanation": "In the Atlantic and northeastern Pacific, a tropical cyclone is classified as a hurricane when its maximum sustained winds reach at least 74 mph.",
+      "answer": "Hurricane"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tropical cyclone occurring in the Northwest Pacific Ocean is a ___",
+      "explanation": "Typhoons are the local name for hurricanes in the western Pacific.",
+      "answer": "Typhoon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The regional name commonly used for a tropical cyclone in the South Pacific and much of the Indian Ocean is a ___.",
+      "explanation": "The same general type of storm is called a hurricane in the Atlantic and northeastern Pacific, a typhoon in the northwestern Pacific, and a cyclone in the South Pacific and Indian Ocean.",
+      "answer": "Cyclone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A violently rotating column of air in contact with the ground is a ___",
+      "explanation": "Tornadoes are formed by intense atmospheric instability.",
+      "answer": "Tornado"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rotating column of air over a body of water, often appearing as a funnel extending from a cloud, is a ___.",
+      "explanation": "A waterspout is a vortex over water; some are tornadic, while fair-weather waterspouts form by a different process.",
+      "answer": "Waterspout"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A severe thunderstorm with a rotating updraft is a ___",
+      "explanation": "Supercells are responsible for much of the world's severe weather.",
+      "answer": "Supercell"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A storm-scale region of persistent rotation within a supercell thunderstorm is a ___.",
+      "explanation": "A mesocyclone is a rotating region within a thunderstorm, typically associated with a persistent rotating updraft.",
+      "answer": "Mesocyclone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The warming of Earth's surface and lower atmosphere caused when certain gases absorb and re-emit outgoing infrared radiation is the ___.",
+      "explanation": "The natural greenhouse effect warms Earth's surface and lower atmosphere because greenhouse gases absorb and re-emit infrared radiation.",
+      "answer": "Greenhouse Effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The major long-lived human-caused greenhouse gas released in large amounts by burning fossil fuels is ___.",
+      "explanation": "Carbon dioxide is the largest contributor to human-caused greenhouse-gas emissions by total amount; methane and other gases also contribute.",
+      "answer": "Carbon Dioxide"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A very potent greenhouse gas produced by livestock and wetlands is ___",
+      "explanation": "Methane is much more effective at trapping heat than carbon dioxide.",
+      "answer": "Methane"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The most abundant greenhouse gas in the atmosphere is ___",
+      "explanation": "Water vapor is the most abundant greenhouse gas in the atmosphere. Its concentration responds strongly to temperature, so it acts mainly as a feedback in current climate change.",
+      "answer": "Water Vapor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The stratospheric region rich in ozone that absorbs nearly all incoming ultraviolet-C and much ultraviolet-B radiation is the ___.",
+      "explanation": "Stratospheric ozone shields life by absorbing essentially all solar UV-C and much of the harmful UV-B radiation.",
+      "answer": "Ozone Layer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The natural light display seen in the Northern Hemisphere when charged particles excite gases in the upper atmosphere is the ___.",
+      "explanation": "Aurora Borealis, or the northern lights, is produced when energetic charged particles interact with gases in Earth's upper atmosphere.",
+      "answer": "Aurora Borealis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The southern lights are also known as the ___",
+      "explanation": "Aurora Australis, or the southern lights, is the corresponding auroral display around the Southern Hemisphere.",
+      "answer": "Aurora Australis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A warm, dry wind that blows down the Rocky Mountains is a ___",
+      "explanation": "The Chinook is known as a 'snow eater' because it melts snow rapidly.",
+      "answer": "Chinook"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A hot, dusty wind that originates over the Sahara and blows toward the Mediterranean region is the ___.",
+      "explanation": "The Sirocco begins as a hot, dry or dusty wind from the Sahara; after crossing the Mediterranean it can become humid.",
+      "answer": "Sirocco"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A strong, cold north or northwesterly wind that blows through the Rhône Valley toward the Gulf of Lion is the ___.",
+      "explanation": "The Mistral is a cold, often dry northwesterly wind funneled down the Rhône Valley in southern France.",
+      "answer": "Mistral"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A seasonal wind system marked by a major seasonal shift in prevailing wind direction, often accompanied by a wet and dry season, is a ___.",
+      "explanation": "Monsoons involve seasonal changes in prevailing winds and rainfall, influenced by land-sea heating contrasts and large-scale circulation shifts.",
+      "answer": "Monsoon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of air being forced upward by the presence of mountains is ___",
+      "explanation": "Orographic lift often causes clouds and rain on the windward side of mountains.",
+      "answer": "Orographic Lift"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The wind blowing from the sea toward the land during the day is a ___",
+      "explanation": "Sea breezes occur because land heats up faster than water.",
+      "answer": "Sea Breeze"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The wind blowing from the land toward the sea at night is a ___",
+      "explanation": "Land breezes occur because land cools down faster than water.",
+      "answer": "Land Breeze"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate at which air temperature changes with height in the atmosphere is the ___.",
+      "explanation": "The lapse rate describes the change of temperature with altitude; temperature can decrease or increase with height depending on atmospheric conditions.",
+      "answer": "Lapse Rate"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A phenomenon where temperature increases with altitude is called a ___",
+      "explanation": "Temperature inversions can trap pollutants and fog near the ground.",
+      "answer": "Inversion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The amount of water vapor present in a volume of air is ___",
+      "explanation": "Humidity is a key factor in how we perceive temperature.",
+      "answer": "Humidity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The pressure exerted by water vapor in the atmosphere is ___",
+      "explanation": "Vapor pressure is used to calculate relative humidity.",
+      "answer": "Vapor Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "When air reaches its maximum capacity to hold water vapor, it is ___",
+      "explanation": "Air is saturated when it contains the maximum water vapor possible at its current temperature and pressure; relative humidity is then 100 percent.",
+      "answer": "Saturated"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Precipitation that evaporates before reaching the ground is ___",
+      "explanation": "Virga is precipitation that evaporates or, for ice, sublimates before reaching the ground.",
+      "answer": "Virga"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Pouch-like structures that form on the underside of a cloud are ___",
+      "explanation": "Mammatus are rounded, pouch-like cloud features that often form beneath the anvil of a cumulonimbus cloud; they do not by themselves prove a storm is severe.",
+      "answer": "Mammatus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Smooth, lens-shaped clouds that form in standing atmospheric waves, often downwind of mountains, are ___.",
+      "explanation": "Lenticular clouds form when moist air flows over terrain and creates standing waves in which cloud droplets develop.",
+      "answer": "Lenticular Clouds"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Very high clouds in the mesosphere that are most often visible during twilight after sunset or before sunrise are ___.",
+      "explanation": "Noctilucent clouds form near the mesopause and are illuminated while the lower atmosphere is already in darkness.",
+      "answer": "Noctilucent Clouds"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Iridescent polar stratospheric clouds, sometimes called mother-of-pearl clouds, are ___.",
+      "explanation": "Nacreous clouds form in the very cold stratosphere, mainly at high latitudes during winter.",
+      "answer": "Nacreous Clouds"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The long-term pattern and average of weather conditions in a region, usually assessed over decades, is its ___.",
+      "answer": "Climate",
+      "explanation": "Climate describes long-term patterns and averages of temperature, precipitation, and other atmospheric conditions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scientific study of climate and long-term atmospheric patterns is ___.",
+      "answer": "Climatology",
+      "explanation": "Climatology examines climate patterns, variability, and change over long periods."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The horizontal transfer of heat or moisture by the movement of air is called ___.",
+      "answer": "Advection",
+      "explanation": "Advection transports atmospheric properties horizontally through wind."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Incoming solar energy received by Earth's surface is called ___.",
+      "answer": "Insolation",
+      "explanation": "Insolation is incoming solar radiation, often considered in terms of the amount reaching a particular surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fraction of incoming solar radiation reflected by a surface is its ___.",
+      "answer": "Albedo",
+      "explanation": "Albedo measures reflectivity; bright surfaces such as fresh snow generally have high albedo."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy absorbed or released by a substance during a change of state without a temperature change is ___.",
+      "answer": "Latent heat",
+      "explanation": "Latent heat is transferred during phase changes such as evaporation, condensation, freezing, and melting."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The heat energy that changes the temperature of a substance without changing its phase is ___.",
+      "answer": "Sensible heat",
+      "explanation": "Sensible heat changes temperature and can be measured with a thermometer."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Atmospheric pressure corrected to the equivalent value at mean sea level is called ___ pressure.",
+      "answer": "Sea-level pressure",
+      "explanation": "Sea-level pressure allows pressure readings from stations at different elevations to be compared."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The empirical scale that describes wind strength using observed effects on land or sea is the ___ scale.",
+      "answer": "Beaufort",
+      "explanation": "The Beaufort scale classifies wind force using observed conditions, from calm to hurricane-force."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scale used in the United States to rate tornado intensity based on damage indicators is the ___ Fujita scale.",
+      "answer": "Enhanced",
+      "explanation": "The Enhanced Fujita (EF) scale rates tornado intensity from EF0 to EF5 using damage surveys and estimated wind speeds."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A standardized diagram showing coded weather observations at a particular location is a station ___.",
+      "answer": "Model",
+      "explanation": "A station model summarizes observations such as temperature, dew point, pressure, cloud cover, and wind."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A narrow, elongated region in the atmosphere that transports large amounts of water vapor is an atmospheric ___.",
+      "answer": "River",
+      "explanation": "Atmospheric rivers are long, relatively narrow corridors of concentrated water-vapor transport that can produce heavy precipitation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A diagram that plots temperature against pressure or height to show the vertical structure of the atmosphere is a thermodynamic ___.",
+      "answer": "Diagram",
+      "explanation": "Thermodynamic diagrams such as Skew-T log-P charts help meteorologists analyze temperature, moisture, and atmospheric stability."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The east-west atmospheric circulation over the tropical Pacific, linked to trade winds and rising and sinking air, is the ___.",
+      "explanation": "The Walker circulation is an east-west overturning circulation across the tropical Pacific and is closely linked to ENSO.",
+      "answer": "Walker Circulation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tropical circulation cell extending approximately from the equator to 30 degrees latitude is the ___.",
+      "explanation": "The Hadley cell is the tropical overturning circulation; its boundaries vary with season and location.",
+      "answer": "Hadley Cell"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The midlatitude circulation cell, located approximately between 30 and 60 degrees latitude, is the ___.",
+      "explanation": "The Ferrel cell is the midlatitude circulation cell in the idealized three-cell model; its boundaries are approximate.",
+      "answer": "Ferrel Cell"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The high-latitude circulation cell extending approximately from 60 degrees latitude toward the pole is the ___.",
+      "explanation": "The Polar cell is the high-latitude circulation cell in the idealized three-cell model; its boundaries vary.",
+      "answer": "Polar Cell"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The low-pressure belt near the equator where trade winds converge is the ___",
+      "explanation": "The ITCZ is a major driver of global tropical weather.",
+      "answer": "Intertropical Convergence Zone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The belt of relatively high surface pressure commonly found near 30 degrees latitude is the ___.",
+      "explanation": "Subtropical highs are broad high-pressure belts associated with descending air in the Hadley circulation.",
+      "answer": "Subtropical High"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The high-pressure system located in the Arctic is the ___",
+      "explanation": "The Arctic High is a broad, often seasonal high-pressure feature over the Arctic; its strength and position vary.",
+      "answer": "Arctic High"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The high-pressure system located in the Antarctic is the ___",
+      "explanation": "The Antarctic High refers to high pressure over the Antarctic continent, associated with very cold, dense air.",
+      "answer": "Antarctic High"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A storm characterized by lightning and thunder is a ___",
+      "explanation": "Thunderstorms are caused by the rapid upward movement of warm, moist air.",
+      "answer": "Thunderstorm"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The electrical discharge in the atmosphere during a storm is ___",
+      "explanation": "Lightning is caused by the buildup of static electricity in clouds.",
+      "answer": "Lightning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sound produced by the rapid expansion of air heated by a lightning discharge is ___.",
+      "explanation": "Lightning heats the surrounding air extremely rapidly; the expanding air generates the sound wave heard as thunder.",
+      "answer": "Thunder"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small, intense thunderstorm downdraft that produces damaging winds over a limited area is a ___.",
+      "explanation": "A microburst is a concentrated downburst less than about 2.5 miles (4 km) across.",
+      "answer": "Microburst"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small, rotating column of air that forms over a heated surface and may pick up dust is a ___.",
+      "explanation": "A dust devil is a convective vortex that can form on hot, sunny days, usually without a thunderstorm.",
+      "answer": "Dust Devil"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rotating, funnel-shaped column of air extending from a cloud base but not in contact with the ground is a ___.",
+      "explanation": "A funnel cloud is a rotating column extending from a cloud base; if it makes contact with the ground, it is classified as a tornado.",
+      "answer": "Funnel cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A relatively weak tornado that forms from a developing cloud's boundary-layer rotation rather than a mesocyclone is a ___.",
+      "explanation": "A landspout is a non-mesocyclonic tornado that develops from near-surface rotation stretched upward by a growing convective cloud.",
+      "answer": "Landspout"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Soft, white pellets formed when supercooled water droplets freeze onto falling snow crystals are called ___.",
+      "explanation": "Graupel, also called soft hail or snow pellets, forms when supercooled droplets rime onto snow crystals; it is distinct from layered hailstones.",
+      "answer": "Graupel"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cluster or aggregate of ice crystals that falls from a cloud is a ___.",
+      "explanation": "A snowflake is an ice crystal or, commonly, an aggregate of ice crystals that forms in cold clouds.",
+      "answer": "Snowflake"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the atmosphere and its phenomena is ___",
+      "explanation": "Meteorology is the scientific study of weather and climate.",
+      "answer": "Meteorology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large body of air with relatively uniform temperature and moisture characteristics over a broad area is an ___.",
+      "answer": "Air mass",
+      "explanation": "An air mass acquires characteristic temperature and moisture properties from its source region."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force that results from differences in atmospheric pressure and accelerates air from high toward low pressure is the ___.",
+      "answer": "Pressure-gradient force",
+      "explanation": "The pressure-gradient force is directed from higher toward lower pressure and is a primary driver of wind."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The general inward flow of air toward a region is called ___.",
+      "answer": "Convergence",
+      "explanation": "Horizontal convergence occurs when more air flows into a region than flows out; it is often associated with rising motion."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The general outward flow of air from a region is called ___.",
+      "answer": "Divergence",
+      "explanation": "Horizontal divergence occurs when air flows outward from a region; at the surface it can be associated with sinking air."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An elongated area of relatively high atmospheric pressure is a ___.",
+      "answer": "Ridge",
+      "explanation": "A ridge is an elongated extension of high pressure on a weather map."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An elongated area of relatively low atmospheric pressure is a ___.",
+      "answer": "Trough",
+      "explanation": "A trough is an elongated region of relatively low pressure."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A boundary separating moist air from much drier air, often marked by a sharp change in dew point, is a ___.",
+      "answer": "Dryline",
+      "explanation": "A dryline is a boundary between contrasting air masses, especially moist and dry air, and can help initiate thunderstorms."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The altitude at which a rising unsaturated air parcel first becomes saturated is the lifting condensation ___.",
+      "answer": "Level",
+      "explanation": "The lifting condensation level is the approximate cloud-base height for a rising parcel when it reaches saturation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The average rate at which unsaturated rising air cools adiabatically is the dry adiabatic lapse ___.",
+      "answer": "Rate",
+      "explanation": "The dry adiabatic lapse rate is about 9.8 °C per kilometer for an unsaturated air parcel."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variable rate at which saturated rising air cools adiabatically, generally slower than the dry rate, is the moist adiabatic lapse ___.",
+      "answer": "Rate",
+      "explanation": "The moist adiabatic lapse rate varies with temperature and moisture because condensation releases latent heat."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary between the troposphere and stratosphere is the ___.",
+      "answer": "Tropopause",
+      "explanation": "The tropopause marks the transition between the troposphere and stratosphere and is often near the level where the temperature lapse rate changes sharply."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary between the stratosphere and mesosphere is the ___.",
+      "answer": "Stratopause",
+      "explanation": "The stratopause is the transition region near the top of the stratosphere."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary between the mesosphere and thermosphere is the ___.",
+      "answer": "Mesopause",
+      "explanation": "The mesopause is near the coldest temperatures in Earth's atmosphere."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The lowest part of the atmosphere, directly influenced by friction with Earth's surface, is the planetary boundary ___.",
+      "answer": "Layer",
+      "explanation": "The planetary boundary layer responds to surface heating, cooling, and friction and often changes depth during the day."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An instrument that indicates the direction from which the wind is blowing is a wind ___.",
+      "answer": "Vane",
+      "explanation": "A wind vane aligns with the wind and indicates its direction of origin."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An instrument that determines relative humidity using wet-bulb and dry-bulb thermometers is a ___.",
+      "answer": "Psychrometer",
+      "explanation": "A psychrometer estimates humidity from the temperature difference between wet- and dry-bulb thermometers."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A balloon-borne instrument package that measures upper-air conditions such as temperature, pressure, and humidity is a ___.",
+      "answer": "Radiosonde",
+      "explanation": "A radiosonde is carried aloft by a weather balloon and transmits atmospheric measurements."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Liquid precipitation that freezes on contact with a surface at or below freezing is ___.",
+      "answer": "Freezing rain",
+      "explanation": "Freezing rain falls as liquid supercooled drops and freezes when it contacts cold surfaces."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A deposit of ice crystals that forms on exposed surfaces when water vapor changes directly to ice is ___.",
+      "answer": "Frost",
+      "explanation": "Frost forms by deposition of water vapor onto surfaces that are at or below freezing."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Tiny liquid water droplets that condense on cool surfaces near the ground are called ___.",
+      "answer": "Dew",
+      "explanation": "Dew forms when a surface cools to or below the dew point and water vapor condenses on it."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An apparent-temperature index that combines air temperature and humidity to describe how hot it feels is the ___.",
+      "answer": "Heat index",
+      "explanation": "The heat index estimates how hot conditions feel to the human body when humidity is considered along with air temperature."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An apparent-temperature measure that combines air temperature and wind speed to describe heat loss from exposed skin is the ___.",
+      "answer": "Wind chill",
+      "explanation": "Wind chill describes how cold it feels due to the combined effects of air temperature and wind."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A dry region on the downwind side of a mountain range caused by descending, warming air is a rain ___.",
+      "answer": "Shadow",
+      "explanation": "A rain shadow forms because moist air loses much of its moisture on the windward side and descends drier on the lee side."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A colored arc produced when sunlight is refracted, reflected, and dispersed in water droplets is a ___.",
+      "answer": "Rainbow",
+      "explanation": "Rainbows form through refraction, internal reflection, and dispersion of sunlight in water droplets."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A ring of light around the Sun or Moon caused by refraction through ice crystals is a ___.",
+      "answer": "Halo",
+      "explanation": "Halos commonly form when light is refracted by ice crystals in high, thin clouds."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A line or band of thunderstorms that often forms along or ahead of a cold front is a squall ___.",
+      "answer": "Line",
+      "explanation": "A squall line is an organized line of thunderstorms that can produce heavy rain and strong winds."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A low, wedge-shaped cloud that forms along the leading edge of a thunderstorm's gust front is a shelf ___.",
+      "answer": "Cloud",
+      "explanation": "Shelf clouds form along gust fronts as cooler outflow lifts warm, moist air."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A localized lowering of a thunderstorm cloud base, often associated with a strong updraft, is a wall ___.",
+      "answer": "Cloud",
+      "explanation": "A wall cloud is a localized lowering beneath a thunderstorm, sometimes associated with rotation and tornado development."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A strong downdraft from a thunderstorm that produces damaging winds at or near the ground is a ___.",
+      "answer": "Downburst",
+      "explanation": "A downburst is a strong descending air current that spreads outward on reaching the ground; microbursts are smaller downbursts."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A prolonged period of unusually hot weather relative to the normal climate of a region is a heat ___.",
+      "answer": "Wave",
+      "explanation": "A heat wave is a period of unusually hot weather, with formal thresholds varying by region and climate."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A brief, sudden increase in wind speed that usually lasts only a short time is a ___.",
+      "answer": "Gust",
+      "explanation": "A gust is a short-lived increase in wind speed, unlike a sustained change in the prevailing wind."
+    }
+  ],
+  "version": "Fact-checked and expanded",
+  "total_questions": 150,
+  "notes": [
+    "Final bank contains exactly 150 identification questions.",
+    "Question wording, answers, and explanations were reviewed for scientific accuracy and clarity.",
+    "Repeated concepts in the source (including duplicate waterspout and hail items) were replaced with distinct meteorological concepts.",
+    "Several original entries about biomes, landforms, and ocean currents were replaced because they were not directly meteorology identification topics.",
+    "Atmospheric circulation-cell boundaries and other climatological thresholds are approximate and may vary by season and location."
+  ],
+  "references": [
+    {
+      "organization": "NASA Science",
+      "title": "Carruthers Atmospheric Layers Animation",
+      "url": "https://science.nasa.gov/svs/carruthers-atmospheric-layers-animation/"
+    },
+    {
+      "organization": "NASA Science",
+      "title": "The Heliopedia – Upper atmosphere and ionosphere",
+      "url": "https://science.nasa.gov/reference/the-heliopedia/"
+    },
+    {
+      "organization": "NOAA",
+      "title": "Global Atmospheric Circulations",
+      "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations"
+    },
+    {
+      "organization": "National Weather Service",
+      "title": "Weather Glossary",
+      "url": "https://www.weather.gov/key/glossary"
+    },
+    {
+      "organization": "National Weather Service",
+      "title": "Full Weather Glossary",
+      "url": "https://www.weather.gov/otx/full_weather_glossary"
+    },
+    {
+      "organization": "NOAA Weather Prediction Center",
+      "title": "Description of Surface Fronts and Boundaries",
+      "url": "https://www.wpc.ncep.noaa.gov/html/fntcodestxt.html"
+    },
+    {
+      "organization": "PAGASA",
+      "title": "Meteorological Terms",
+      "url": "https://www.pagasa.dost.gov.ph/learning-tools/meteorological-terms"
+    },
+    {
+      "organization": "Met Office",
+      "title": "Global Circulation Patterns",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/global-circulation-patterns"
+    }
+  ]
+}

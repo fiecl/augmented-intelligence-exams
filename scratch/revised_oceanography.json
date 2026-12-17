@@ -1,0 +1,659 @@
+{
+  "category": "Oceanography (identification)",
+  "version": "Revised and fact-checked",
+  "total_questions": 100,
+  "notes": [
+    "Questions are written as unique identification items; repeated or near-repeated items from the submitted bank were removed or replaced.",
+    "Answers and explanations were reviewed for scientific accuracy. Some original claims were corrected or replaced where the wording was misleading.",
+    "Ocean depth and pelagic-zone boundaries are approximate and may vary slightly among references."
+  ],
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The amount of dissolved salts in seawater is called ___.",
+      "answer": "Salinity",
+      "explanation": "Salinity describes the concentration of dissolved salts in water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The average salinity of open-ocean seawater is approximately ___ parts per thousand (ppt).",
+      "answer": "35 ppt",
+      "explanation": "Open-ocean surface salinity commonly averages about 35 parts per thousand, though it varies by location."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which water changes from liquid to vapor at the ocean surface is ___.",
+      "answer": "Evaporation",
+      "explanation": "Evaporation removes water but leaves most dissolved salts behind."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The addition of freshwater to the ocean through rain is called ___.",
+      "answer": "Precipitation",
+      "explanation": "Rain adds freshwater and can lower surface salinity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The removal of salt from seawater to produce freshwater is called ___.",
+      "answer": "Desalination",
+      "explanation": "Desalination removes dissolved salts and other minerals from seawater."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The measure of how acidic or alkaline seawater is is its ___.",
+      "answer": "pH",
+      "explanation": "pH expresses hydrogen-ion activity; lower pH means greater acidity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The long-term decrease in ocean pH caused mainly by absorbed atmospheric carbon dioxide is ___.",
+      "answer": "Ocean acidification",
+      "explanation": "Dissolved carbon dioxide reacts in seawater and changes carbonate chemistry."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gas absorbed by seawater that is the main driver of ocean acidification is ___.",
+      "answer": "Carbon dioxide (CO₂)",
+      "explanation": "The ocean takes up a substantial fraction of human-emitted carbon dioxide."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The dissolved chemical ions used by corals and many shell-forming organisms to build calcium carbonate structures are ___.",
+      "answer": "Carbonate ions",
+      "explanation": "Lower carbonate-ion availability can make calcification more difficult."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of ocean water from one place to another is called an ocean ___.",
+      "answer": "Current",
+      "explanation": "Ocean currents transport water, heat, salt, and nutrients."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The surface currents driven primarily by prevailing winds are called ___ currents.",
+      "answer": "Wind-driven surface",
+      "explanation": "Winds transfer momentum to the ocean surface and drive large-scale currents."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The deep and global circulation driven by differences in temperature and salinity is called ___ circulation.",
+      "answer": "Thermohaline",
+      "explanation": "Temperature and salinity affect seawater density and help drive this circulation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large circular system of ocean currents is a ___.",
+      "answer": "Gyre",
+      "explanation": "Major ocean gyres are shaped by global wind patterns, Earth's rotation, and continental boundaries."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The upward movement of cold, nutrient-rich deep water toward the surface is ___.",
+      "answer": "Upwelling",
+      "explanation": "Upwelling brings nutrients into sunlit waters and often supports high productivity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The downward movement of surface water into deeper layers is ___.",
+      "answer": "Downwelling",
+      "explanation": "Downwelling transports surface water and dissolved materials to depth."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The apparent deflection of moving air and water caused by Earth's rotation is the ___ effect.",
+      "answer": "Coriolis",
+      "explanation": "The Coriolis effect deflects motion to the right in the Northern Hemisphere and left in the Southern Hemisphere."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The wind-driven net transport of surface water at an angle to the wind is called ___ transport.",
+      "answer": "Ekman",
+      "explanation": "Ekman transport results from wind stress, Earth's rotation, and friction."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small, rotating circular current feature within the ocean is an ___.",
+      "answer": "Eddy",
+      "explanation": "Eddies are rotating water masses that can transport heat and nutrients."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The warm current flowing northward along the eastern coast of North America is the ___.",
+      "answer": "Gulf Stream",
+      "explanation": "The Gulf Stream is a strong western boundary current in the North Atlantic."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cold current flowing southward along the west coast of South America is the ___.",
+      "answer": "Peru (Humboldt) Current",
+      "explanation": "This eastern boundary current is associated with coastal upwelling."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The periodic rise and fall of sea level caused mainly by the gravitational effects of the Moon and Sun is called a ___.",
+      "answer": "Tide",
+      "explanation": "Tides are long-period changes in sea level."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Tides with the greatest tidal range, occurring near new and full moons, are ___ tides.",
+      "answer": "Spring tides",
+      "explanation": "During spring tides, lunar and solar tidal effects reinforce one another."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Tides with the smallest tidal range, occurring near the first and third quarter moons, are ___ tides.",
+      "answer": "Neap tides",
+      "explanation": "During neap tides, lunar and solar tidal effects partially offset one another."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The horizontal movement of water associated with the rising and falling tide is a tidal ___.",
+      "answer": "Current",
+      "explanation": "Tidal currents are especially important in coastal areas, bays, and estuaries."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The primary astronomical body responsible for Earth's tides is the ___.",
+      "answer": "Moon",
+      "explanation": "The Moon has the largest tidal influence because of its proximity to Earth."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy source that generates most ordinary ocean surface waves is ___.",
+      "answer": "Wind",
+      "explanation": "Wind transfers energy to the ocean surface through friction."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The uninterrupted distance over which wind blows across water is called ___.",
+      "answer": "Fetch",
+      "explanation": "Fetch is one factor that influences the size of wind-generated waves."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The time between the passage of two successive wave crests is the wave ___.",
+      "answer": "Period",
+      "explanation": "Wave period is measured in seconds."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The horizontal distance between two successive wave crests is the ___.",
+      "answer": "Wavelength",
+      "explanation": "Wavelength is the distance between equivalent points on adjacent waves."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The highest point of a wave is its ___.",
+      "answer": "Crest",
+      "explanation": "The crest is the uppermost part of a surface wave."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The lowest point between two wave crests is the ___.",
+      "answer": "Trough",
+      "explanation": "The trough is the lowest part of a surface wave."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The vertical distance from a wave's trough to its crest is its wave ___.",
+      "answer": "Height",
+      "explanation": "Wave height is measured from trough to crest."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Long-period waves that have traveled away from the storm that generated them are called ___.",
+      "answer": "Swells",
+      "explanation": "Swells are more organized waves that can travel long distances from their source."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which waves become unstable and collapse in shallow water is called wave ___.",
+      "answer": "Breaking",
+      "explanation": "Waves commonly break as they become too steep in shallow water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The zone where waves break near the shore is called the ___.",
+      "answer": "Surf zone",
+      "explanation": "The surf zone is the area between the outermost breaking waves and the shore."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The bending of waves as different parts of a wave crest move at different speeds in shallow water is ___.",
+      "answer": "Wave refraction",
+      "explanation": "Refraction changes wave direction as water depth changes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A wave generated by the displacement of a large volume of water, often by an undersea earthquake, is a ___.",
+      "answer": "Tsunami",
+      "explanation": "Tsunamis are commonly generated by seafloor displacement, though landslides and volcanic activity can also cause them."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary between the sunlit surface ocean and the deeper region receiving too little light for photosynthesis is near the base of the ___.",
+      "answer": "Photic zone",
+      "explanation": "The photic zone receives enough sunlight to support photosynthesis."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean region where sunlight is insufficient for photosynthesis is the ___ zone.",
+      "answer": "Aphotic",
+      "explanation": "The aphotic zone lies below the depth of sufficient sunlight for photosynthesis."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The depth at which photosynthesis and respiration by a plant or phytoplankton population balance is the ___.",
+      "answer": "Compensation depth",
+      "explanation": "At the compensation depth, net photosynthetic production is approximately zero."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The upper ocean layer that is relatively uniform in temperature due to wind mixing is the ___.",
+      "answer": "Mixed layer",
+      "explanation": "Wind and waves mix the surface layer, often making its temperature relatively uniform."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean layer where temperature decreases rapidly with depth is the ___.",
+      "answer": "Thermocline",
+      "explanation": "A thermocline is a zone of strong vertical temperature gradient."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean layer where salinity changes rapidly with depth is the ___.",
+      "answer": "Halocline",
+      "explanation": "A halocline is a zone of strong vertical salinity gradient."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean layer where water density changes rapidly with depth is the ___.",
+      "answer": "Pycnocline",
+      "explanation": "A pycnocline is a zone of strong vertical density gradient."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The open-ocean ecological region consisting of the water column is the ___ zone.",
+      "answer": "Pelagic",
+      "explanation": "Pelagic refers to the water column rather than the seafloor."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ecological region associated with the ocean floor is the ___ zone.",
+      "answer": "Benthic",
+      "explanation": "Benthic habitats occur on, in, or near the seafloor."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Organisms that drift with currents and have limited ability to swim against them are called ___.",
+      "answer": "Plankton",
+      "explanation": "Plankton include photosynthetic organisms and drifting animals."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Small photosynthetic organisms drifting in the water column are called ___.",
+      "answer": "Phytoplankton",
+      "explanation": "Phytoplankton are major marine primary producers."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Drifting animal plankton are called ___.",
+      "answer": "Zooplankton",
+      "explanation": "Zooplankton include small animals and larval stages of larger animals."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Animals that swim actively and can move independently of currents are called ___.",
+      "answer": "Nekton",
+      "explanation": "Fish, squid, and marine mammals are examples of nekton."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Organisms that live on or in the seafloor are called ___.",
+      "answer": "Benthos",
+      "explanation": "Benthos include bottom-dwelling animals, plants, and microbes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total rate at which producers create organic matter through photosynthesis or chemosynthesis is primary ___.",
+      "answer": "Productivity",
+      "explanation": "Primary productivity is the formation of organic matter by autotrophs."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sinking mixture of dead organisms, fecal pellets, and other organic particles in the ocean is often called marine ___.",
+      "answer": "Snow",
+      "explanation": "Marine snow transports organic matter from surface waters toward the deep sea."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which organisms convert light energy into chemical energy is ___.",
+      "answer": "Photosynthesis",
+      "explanation": "Marine phytoplankton use photosynthesis to produce organic matter and oxygen."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which some microbes produce organic matter using chemical energy rather than sunlight is ___.",
+      "answer": "Chemosynthesis",
+      "explanation": "Chemosynthesis supports ecosystems such as some deep-sea hydrothermal vent communities."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The nutrient that commonly limits phytoplankton growth in many regions of the open ocean is ___.",
+      "answer": "Nitrogen",
+      "explanation": "Nitrogen availability often limits marine primary production, though other nutrients can limit it in some regions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A major nutrient required for the growth of marine phytoplankton and often supplied by upwelling is ___.",
+      "answer": "Nitrate",
+      "explanation": "Nitrate is a biologically available form of nitrogen."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The dissolved gas required by most marine animals for aerobic respiration is ___.",
+      "answer": "Oxygen",
+      "explanation": "Dissolved oxygen supports aerobic metabolism in marine organisms."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A region of ocean water with very low dissolved oxygen is called an oxygen- minimum zone or ___.",
+      "answer": "OMZ",
+      "explanation": "Oxygen-minimum zones develop where oxygen consumption outpaces resupply."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branch of oceanography that studies ocean water motion, waves, and physical properties is ___ oceanography.",
+      "answer": "Physical",
+      "explanation": "Physical oceanography examines ocean circulation, waves, tides, and related properties."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branch of oceanography concerned with seawater composition and chemical processes is ___ oceanography.",
+      "answer": "Chemical",
+      "explanation": "Chemical oceanography studies dissolved substances, gases, nutrients, and chemical cycles."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branch of oceanography that studies marine organisms and ecosystems is ___ oceanography.",
+      "answer": "Biological",
+      "explanation": "Biological oceanography focuses on marine life and ecosystem processes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The creation of new oceanic crust at a mid-ocean ridge is called seafloor ___.",
+      "answer": "Spreading",
+      "explanation": "Magma rises at divergent plate boundaries and solidifies to form new oceanic crust."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which one tectonic plate descends beneath another is ___.",
+      "answer": "Subduction",
+      "explanation": "Subduction commonly occurs at convergent plate boundaries and can form deep-ocean trenches."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An underwater mountain chain formed at a divergent plate boundary is a mid-ocean ___.",
+      "answer": "Ridge",
+      "explanation": "Mid-ocean ridges mark major sites of oceanic crust formation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A long, narrow, very deep depression in the seafloor formed commonly at a subduction zone is an ocean ___.",
+      "answer": "Trench",
+      "explanation": "Ocean trenches are among the deepest features of the seafloor."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A broad, relatively flat region of deep-ocean floor is an abyssal ___.",
+      "answer": "Plain",
+      "explanation": "Abyssal plains are commonly covered by fine-grained sediment."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The submerged, gently sloping edge of a continent extending from the shoreline is the continental ___.",
+      "answer": "Shelf",
+      "explanation": "The continental shelf is the shallow, submerged extension of a continent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The steep descent from the continental shelf toward the deep ocean basin is the continental ___.",
+      "answer": "Slope",
+      "explanation": "The continental slope connects the shelf to deeper parts of the basin."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sediment-covered region commonly found between the continental slope and abyssal plain is the continental ___.",
+      "answer": "Rise",
+      "explanation": "The continental rise often forms from accumulated sediment at the base of the slope."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of sediments and their formation, transport, and deposition is ___.",
+      "answer": "Sedimentology",
+      "explanation": "Sedimentology examines sediment origin, movement, and accumulation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The accumulation and settling of sediment on the seafloor is called ___.",
+      "answer": "Sedimentation",
+      "explanation": "Sedimentation gradually builds layers of seafloor deposits."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The deepest known location in the ocean is Challenger Deep in the ___ Trench.",
+      "answer": "Mariana",
+      "explanation": "Challenger Deep lies in the Mariana Trench in the western Pacific."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The approximate depth of Challenger Deep commonly cited from pressure-based measurements is about ___ meters.",
+      "answer": "10,935 meters",
+      "explanation": "A 2021 study reported 10,935 ± 6 meters; depth estimates vary with measurement methods."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The largest ocean basin on Earth is the ___ Ocean.",
+      "answer": "Pacific",
+      "explanation": "The Pacific is both the largest and deepest ocean basin."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean basin between the Americas and Europe and Africa is the ___ Ocean.",
+      "answer": "Atlantic",
+      "explanation": "The Atlantic lies between the Americas and Europe/Africa."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean basin largely between Africa, Asia, and Australia is the ___ Ocean.",
+      "answer": "Indian",
+      "explanation": "The Indian Ocean is bounded by Africa, Asia, Australia, and the Southern Ocean."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ocean surrounding Antarctica is the ___ Ocean.",
+      "answer": "Southern",
+      "explanation": "The Southern Ocean encircles Antarctica."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The periodic warming of the central and eastern equatorial Pacific associated with weakened trade winds is ___.",
+      "answer": "El Niño",
+      "explanation": "El Niño is the warm phase of the El Niño–Southern Oscillation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The periodic cooling of the central and eastern equatorial Pacific associated with stronger trade winds is ___.",
+      "answer": "La Niña",
+      "explanation": "La Niña is the cool phase of the El Niño–Southern Oscillation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The coupled ocean-atmosphere climate pattern that includes El Niño and La Niña is the El Niño–Southern ___.",
+      "answer": "Oscillation (ENSO)",
+      "explanation": "ENSO describes interacting changes in tropical Pacific ocean temperatures and atmospheric circulation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The large-scale global movement of surface and deep ocean water is sometimes called the global ocean ___.",
+      "answer": "Conveyor belt",
+      "explanation": "This simplified term describes linked surface and deep circulation pathways."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The main source of energy that warms Earth's ocean surface is incoming solar ___.",
+      "answer": "Radiation",
+      "explanation": "Solar radiation is the primary energy input to the ocean surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gradual increase in water density with depth in much of the ocean is mainly associated with changes in temperature and ___.",
+      "answer": "Salinity",
+      "explanation": "Both temperature and salinity influence seawater density."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The force per unit area exerted by the weight of overlying seawater is hydrostatic ___.",
+      "answer": "Pressure",
+      "explanation": "Pressure increases with depth because of the weight of the water above."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument commonly used to measure seawater conductivity, temperature, and depth is a ___.",
+      "answer": "CTD",
+      "explanation": "A CTD records conductivity, temperature, and pressure from which salinity and depth can be determined."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure ocean depth by timing reflected sound pulses is an echo ___.",
+      "answer": "Sounder",
+      "explanation": "An echo sounder estimates depth from the travel time of acoustic signals."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mapping of ocean depth and seafloor topography is called ___.",
+      "answer": "Bathymetry",
+      "explanation": "Bathymetry describes underwater depth and terrain."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A partially enclosed coastal body of water where freshwater mixes with seawater is an ___.",
+      "answer": "Estuary",
+      "explanation": "Estuaries are productive transition zones between rivers and the sea."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A marine ecosystem built primarily by reef-building corals and their symbiotic algae is a coral ___.",
+      "answer": "Reef",
+      "explanation": "Reef-building corals deposit calcium carbonate skeletons."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The symbiotic photosynthetic algae living in many reef-building corals are commonly called ___.",
+      "answer": "Zooxanthellae",
+      "explanation": "These dinoflagellate symbionts provide corals with photosynthetic products."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The loss of symbiotic algae or their pigments from corals, often under heat stress, is coral ___.",
+      "answer": "Bleaching",
+      "explanation": "Bleaching makes coral tissue appear pale and can threaten coral health."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gradual wearing away and transport of coastal rock or sediment is coastal ___.",
+      "answer": "Erosion",
+      "explanation": "Waves, currents, tides, and storms can erode coastlines."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary between two water masses with different temperature or salinity properties is an oceanic ___.",
+      "answer": "Front",
+      "explanation": "Ocean fronts separate water masses and can concentrate nutrients and organisms."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which carbon moves between the atmosphere, ocean, organisms, and seafloor is the marine carbon ___.",
+      "answer": "Cycle",
+      "explanation": "The ocean is a major reservoir and regulator in the global carbon cycle."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The biological process in which organic matter sinks from the surface ocean and carries carbon to depth is the biological carbon ___.",
+      "answer": "Pump",
+      "explanation": "The biological pump transfers carbon from surface waters into the ocean interior."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The region of the ocean below about 1,000 meters, where sunlight does not penetrate, is generally part of the ___ zone.",
+      "answer": "Bathypelagic",
+      "explanation": "The bathypelagic zone is commonly defined as roughly 1,000–4,000 meters."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The pelagic zone from roughly 200 to 1,000 meters is the ___ zone.",
+      "answer": "Mesopelagic",
+      "explanation": "The mesopelagic is the twilight zone, receiving dim sunlight but not enough for photosynthesis."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The pelagic zone from roughly 4,000 to 6,000 meters is the ___ zone.",
+      "answer": "Abyssopelagic",
+      "explanation": "The abyssopelagic zone occupies deep abyssal waters."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The pelagic zone deeper than roughly 6,000 meters, associated with ocean trenches, is the ___ zone.",
+      "answer": "Hadopelagic",
+      "explanation": "The hadopelagic zone occurs in the deepest trench environments."
+    }
+  ],
+  "references": [
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "What is a current?",
+      "url": "https://oceanservice.noaa.gov/facts/current.html"
+    },
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "What is upwelling?",
+      "url": "https://oceanservice.noaa.gov/facts/upwelling.html"
+    },
+    {
+      "organization": "NOAA JetStream",
+      "title": "Waves",
+      "url": "https://www.noaa.gov/jetstream/ocean/waves"
+    },
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "What's the difference between a tide and a current?",
+      "url": "https://oceanservice.noaa.gov/facts/tidescurrents.html"
+    },
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "What is ocean acidification?",
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html"
+    },
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "Why does the ocean get colder at depth?",
+      "url": "https://oceanservice.noaa.gov/facts/coldocean.html"
+    },
+    {
+      "organization": "NOAA Ocean Service",
+      "title": "How deep is the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "organization": "NOAA Ocean Exploration",
+      "title": "Seafloor Mapping",
+      "url": "https://oceanexplorer.noaa.gov/explainers/mapping/"
+    },
+    {
+      "organization": "NOAA Education",
+      "title": "Ocean acidification",
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification"
+    }
+  ]
+}

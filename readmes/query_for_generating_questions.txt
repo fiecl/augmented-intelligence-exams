@@ -1,0 +1,26 @@
+PROMPT 1:
+Can you create 150 UNIQUE QUESTIONS and ANSWERS of the for topic: <INSERT TOPIC> (identification) based on a sample json format below (sample is only for reference, so use actual topic!)?
+
+{
+  "category": "Physics - Classical Mechanics (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate of change of velocity with respect to time is called ___",
+      "explanation": "",
+      "answer": "Acceleration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Newton's Second Law states that the net force acting on an object is equal to the product of its mass and its ___",
+      "explanation": "",
+      "answer": "Acceleration"
+    }
+  ]
+}
+
+PROMPT 2: 
+Okay can you try to add more questions then that you haven't of the same form?
+
+PROMPT 3:
+Can you please fact check the answers, and try to add questions such that overall is 100 questions. (make sure questions are unique)
