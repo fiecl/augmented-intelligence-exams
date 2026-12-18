@@ -1,0 +1,905 @@
+{
+  "category": "Astronomy (Identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the name of the star at the center of our planetary system?",
+      "explanation": "The Sun is the star whose gravity holds the solar system together and whose energy supports life on Earth.",
+      "answer": "Sun"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet is the largest in the solar system?",
+      "explanation": "Jupiter is the largest planet by both diameter and mass in the solar system.",
+      "answer": "Jupiter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet is commonly called the Red Planet?",
+      "explanation": "Iron minerals in Martian surface dust give the planet its reddish appearance.",
+      "answer": "Mars"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet follows the shortest orbit around the Sun?",
+      "explanation": "Mercury is the closest planet to the Sun and completes an orbit in about 88 Earth days.",
+      "answer": "Mercury"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet has the highest average surface temperature?",
+      "explanation": "Venus has an extremely dense carbon-dioxide atmosphere that produces a powerful greenhouse effect.",
+      "answer": "Venus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet is especially famous for its extensive and bright ring system?",
+      "explanation": "Saturn's rings consist mainly of countless pieces of ice and rocky material.",
+      "answer": "Saturn"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What galaxy contains the Sun and the solar system?",
+      "explanation": "The Milky Way is the galaxy in which our solar system resides.",
+      "answer": "Milky Way"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What unit measures the distance light travels in one year?",
+      "explanation": "A light-year is a unit of distance, approximately 9.46 trillion kilometers.",
+      "answer": "Light-year"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes a large body that orbits a star and meets the accepted planetary criteria?",
+      "explanation": "A planet orbits a star, is nearly round due to its gravity, and has cleared its orbital neighborhood under the IAU definition for the solar system.",
+      "answer": "Planet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the region beyond Neptune containing many icy small bodies called?",
+      "explanation": "The Kuiper Belt is a broad region beyond Neptune that contains icy bodies, including Pluto.",
+      "answer": "Kuiper Belt"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a vast cloud of gas and dust in space called?",
+      "explanation": "Nebulae are interstellar clouds where stars may form or material from stars may collect.",
+      "answer": "Nebula"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process releases energy when light atomic nuclei combine inside a star?",
+      "explanation": "In the Sun, hydrogen nuclei fuse into helium and release energy.",
+      "answer": "Nuclear fusion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the explosive stellar event that can occur when a massive star dies?",
+      "explanation": "A supernova is a powerful stellar explosion that can disperse newly formed elements into space.",
+      "answer": "Supernova"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What cosmological model describes the early hot, dense state and expansion of the universe?",
+      "explanation": "The Big Bang model explains the universe's evolution from an early hot, dense state; it is not an explosion into pre-existing space.",
+      "answer": "Big Bang model"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What object has gravity so strong that not even light can escape from within its event horizon?",
+      "explanation": "A black hole is a region of spacetime whose event horizon marks the boundary beyond which escape is impossible.",
+      "answer": "Black hole"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the closest point to the Sun in an object's orbit called?",
+      "explanation": "Perihelion is the point in a solar orbit at which an object is nearest the Sun.",
+      "answer": "Perihelion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the farthest point from the Sun in an object's orbit called?",
+      "explanation": "Aphelion is the point in a solar orbit at which an object is farthest from the Sun.",
+      "answer": "Aphelion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the curved path followed by a body around another body under gravity?",
+      "explanation": "An orbit is the gravitationally governed path of one object around another.",
+      "answer": "Orbit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a natural object that revolves around a planet called?",
+      "explanation": "A natural satellite is a naturally occurring body, such as Earth's Moon, that orbits a planet or dwarf planet.",
+      "answer": "Natural satellite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest moon in the solar system?",
+      "explanation": "Ganymede is a moon of Jupiter and is larger in diameter than the planet Mercury.",
+      "answer": "Ganymede"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which Saturnian moon has a thick atmosphere and lakes of liquid hydrocarbons?",
+      "explanation": "Titan has a dense nitrogen-rich atmosphere and surface lakes and seas of methane and ethane.",
+      "answer": "Titan"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which moon of Jupiter has the most volcanically active surface known?",
+      "explanation": "Jupiter's tidal forces heat Io's interior and drive intense volcanic activity.",
+      "answer": "Io"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which moon of Jupiter is known for strong evidence of a global subsurface ocean?",
+      "explanation": "Observations indicate that Europa likely has a salty ocean beneath its icy crust.",
+      "answer": "Europa"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which famous comet has an orbital period of roughly 76 years?",
+      "explanation": "Halley's Comet is a periodic comet that returns to the inner solar system approximately every 76 years.",
+      "answer": "Halley's Comet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are rocky or metallic bodies that orbit the Sun, especially concentrated between Mars and Jupiter?",
+      "explanation": "Asteroids are small rocky or metallic bodies; many occupy the main asteroid belt.",
+      "answer": "Asteroids"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a natural fragment from space that survives passage through the atmosphere and reaches the ground?",
+      "explanation": "A meteoroid that reaches Earth's surface is called a meteorite.",
+      "answer": "Meteorite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the visible streak of light produced when a meteoroid enters an atmosphere?",
+      "explanation": "A meteor is the luminous phenomenon caused by a meteoroid heating and exciting atmospheric gases.",
+      "answer": "Meteor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What model places the Sun near the center of the solar system, with planets orbiting it?",
+      "explanation": "The heliocentric model describes the planets, including Earth, as orbiting the Sun.",
+      "answer": "Heliocentric model"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the tilt of a planet's rotational axis relative to the perpendicular to its orbital plane called?",
+      "explanation": "Axial tilt influences a planet's seasons and the distribution of sunlight over its surface.",
+      "answer": "Axial tilt"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the time when the Sun crosses the celestial equator, making day and night nearly equal in length?",
+      "explanation": "An equinox occurs twice each year when the Sun crosses the celestial equator.",
+      "answer": "Equinox"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the event when the Sun reaches its greatest northward or southward position in the sky for the year?",
+      "explanation": "A solstice marks the longest or shortest daylight period of the year in a hemisphere.",
+      "answer": "Solstice"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What measurement describes how bright a celestial object appears from Earth?",
+      "explanation": "Apparent magnitude measures observed brightness and depends on both intrinsic luminosity and distance.",
+      "answer": "Apparent magnitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What measure describes a star's apparent brightness if placed at a standard distance of 10 parsecs?",
+      "explanation": "Absolute magnitude allows intrinsic brightness comparisons by standardizing distance.",
+      "answer": "Absolute magnitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the brightest star in Earth's night sky, excluding the Sun?",
+      "explanation": "Sirius, in Canis Major, is the brightest star in the night sky as seen from Earth.",
+      "answer": "Sirius"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What compact stellar remnant remains after a low- or intermediate-mass star sheds its outer layers?",
+      "explanation": "A white dwarf is the hot, dense remnant core left after a star like the Sun reaches the end of its life.",
+      "answer": "White dwarf"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What extremely dense stellar remnant is composed mostly of neutrons?",
+      "explanation": "A neutron star can form when the core of a massive star collapses during a supernova.",
+      "answer": "Neutron star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes a planet orbiting a star other than the Sun?",
+      "explanation": "An exoplanet is a planet beyond our solar system that orbits another star.",
+      "answer": "Exoplanet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the orbital region around a star where surface liquid water could exist on a suitable planet?",
+      "explanation": "The habitable zone depends on stellar energy and planetary conditions; being in it does not guarantee life.",
+      "answer": "Habitable zone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of galaxy has a flattened disk, central bulge, and spiral arms?",
+      "explanation": "Spiral galaxies have rotating disks with spiral structures containing stars, gas, and dust.",
+      "answer": "Spiral galaxy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of galaxy has a smooth, rounded or elongated shape and little organized structure?",
+      "explanation": "Elliptical galaxies range from nearly spherical to elongated and generally contain relatively little cool gas and dust.",
+      "answer": "Elliptical galaxy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes a galaxy with no clear spiral or elliptical structure?",
+      "explanation": "Irregular galaxies lack the well-defined structure typical of spiral and elliptical galaxies.",
+      "answer": "Irregular galaxy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the currently accepted name for the large-scale structure that includes the Milky Way and many neighboring galaxy groups?",
+      "explanation": "Laniakea is the supercluster-scale region of galaxies associated with the Milky Way's large-scale flow.",
+      "answer": "Laniakea Supercluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What name is given to the unknown component inferred to drive the universe's accelerated expansion?",
+      "explanation": "Dark energy is the name given to the component associated with the observed accelerated expansion of the universe.",
+      "answer": "Dark energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What invisible form of matter is inferred from gravitational effects on galaxies and cosmic structure?",
+      "explanation": "Dark matter does not emit or absorb light in the usual way but is inferred from its gravitational influence.",
+      "answer": "Dark matter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What was the first artificial satellite placed into Earth orbit?",
+      "explanation": "The Soviet Union launched Sputnik 1 in 1957, beginning the space age.",
+      "answer": "Sputnik 1"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Who became the first human to travel into space and orbit Earth?",
+      "explanation": "Soviet cosmonaut Yuri Gagarin completed the first human spaceflight in 1961.",
+      "answer": "Yuri Gagarin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What NASA space telescope launched in 1990 and became famous for detailed observations of the universe?",
+      "explanation": "The Hubble Space Telescope observes primarily in visible, ultraviolet, and near-infrared wavelengths.",
+      "answer": "Hubble Space Telescope"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which space telescope launched in 2021 is designed to observe mainly in infrared wavelengths?",
+      "explanation": "The James Webb Space Telescope studies early galaxies, star formation, exoplanets, and other targets in infrared light.",
+      "answer": "James Webb Space Telescope"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which mission first landed humans on the Moon in 1969?",
+      "explanation": "Apollo 11 carried Neil Armstrong and Buzz Aldrin to the lunar surface while Michael Collins orbited above.",
+      "answer": "Apollo 11"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What pair of NASA spacecraft launched in 1977 explored the outer planets and later entered interstellar space?",
+      "explanation": "Voyager 1 and Voyager 2 conducted landmark outer-planet flybys and later crossed the heliopause.",
+      "answer": "Voyager probes"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the broad region of small rocky bodies between Mars and Jupiter called?",
+      "explanation": "The main asteroid belt lies between the orbits of Mars and Jupiter.",
+      "answer": "Main asteroid belt"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What rotating neutron star produces beams of radiation observed as regular pulses?",
+      "explanation": "A pulsar's radiation beams sweep past Earth as the neutron star rotates, producing periodic pulses.",
+      "answer": "Pulsar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a neutron star with an exceptionally powerful magnetic field called?",
+      "explanation": "Magnetars are neutron stars whose magnetic fields are extraordinarily strong.",
+      "answer": "Magnetar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the expanded, cool outer phase of a Sun-like star late in its evolution?",
+      "explanation": "A star becomes a red giant after it exhausts hydrogen in its core and its outer layers expand.",
+      "answer": "Red giant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What distance from a planet is the theoretical boundary inside which tidal forces can disrupt a self-gravitating satellite?",
+      "explanation": "Inside the Roche limit, tidal forces can overcome the satellite's self-gravity under appropriate conditions.",
+      "answer": "Roche limit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What boundary around a black hole marks the point beyond which escape is impossible?",
+      "explanation": "The event horizon is a causal boundary, not a solid surface.",
+      "answer": "Event horizon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a giant planet orbiting extremely close to its host star commonly called?",
+      "explanation": "Hot Jupiters are gas-giant exoplanets with very short orbital periods because they orbit close to their stars.",
+      "answer": "Hot Jupiter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which astronomer provided key observational evidence that galaxies are moving away from one another as the universe expands?",
+      "explanation": "Edwin Hubble's observations helped establish the relationship between galaxy distance and recession speed.",
+      "answer": "Edwin Hubble"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What faint radiation fills the universe and is interpreted as relic light from the early universe?",
+      "explanation": "The cosmic microwave background is radiation released when the early universe became transparent, about 380,000 years after the Big Bang.",
+      "answer": "Cosmic microwave background"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What extremely luminous active galactic nucleus is powered by matter accreting onto a supermassive black hole?",
+      "explanation": "A quasar can outshine the combined stars of its host galaxy as material heats in the accretion process.",
+      "answer": "Quasar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What science studies celestial objects and phenomena beyond Earth's atmosphere?",
+      "explanation": "Astronomy observes and studies objects and phenomena in space.",
+      "answer": "Astronomy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What branch of science investigates the origin, evolution, and large-scale structure of the universe?",
+      "explanation": "Cosmology studies the universe as a whole, including its history and large-scale properties.",
+      "answer": "Cosmology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What field applies physics to explain the nature of stars, galaxies, and other astronomical objects?",
+      "explanation": "Astrophysics uses physical principles to understand astronomical objects and processes.",
+      "answer": "Astrophysics"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What apparent rapid fluctuation in a star's brightness or position is caused by Earth's turbulent atmosphere?",
+      "explanation": "Atmospheric turbulence causes point-like astronomical sources to appear to twinkle.",
+      "answer": "Astronomical scintillation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What band of constellations lies along the apparent annual path of the Sun across the sky?",
+      "explanation": "The zodiac is the belt of sky along the ecliptic, traditionally divided into twelve signs.",
+      "answer": "Zodiac"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What event occurs when one celestial body moves into the shadow of another or blocks its light?",
+      "explanation": "An eclipse occurs when celestial bodies align so that one blocks light or enters another's shadow.",
+      "answer": "Eclipse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What natural light display near Earth's polar regions is caused by charged particles interacting with the upper atmosphere?",
+      "explanation": "Auroras occur when energetic particles interact with gases in Earth's upper atmosphere.",
+      "answer": "Aurora"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet rotates on its side, with an axial tilt of about 98 degrees?",
+      "explanation": "Uranus has an extreme axial tilt, making its rotation axis nearly parallel to its orbital plane.",
+      "answer": "Uranus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which chemical element is the most abundant in the universe?",
+      "explanation": "Hydrogen is the most abundant element in the universe and the main fuel of ordinary stars.",
+      "answer": "Hydrogen"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which element is the second most abundant in the universe?",
+      "explanation": "Helium is the second most abundant element and is produced in stars and in the early universe.",
+      "answer": "Helium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent shift of spectral lines toward longer wavelengths called?",
+      "explanation": "Redshift occurs when light is shifted toward longer wavelengths, often due to relative motion or cosmic expansion.",
+      "answer": "Redshift"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent shift of spectral lines toward shorter wavelengths called?",
+      "explanation": "Blueshift occurs when light is shifted toward shorter wavelengths.",
+      "answer": "Blueshift"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What describes the change in observed wavelength due to relative motion between a source and an observer?",
+      "explanation": "The Doppler effect changes the observed wavelength or frequency when the source and observer move relative to each other.",
+      "answer": "Doppler effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the spectral class of very hot, blue stars at the hottest end of the standard sequence?",
+      "explanation": "O-type stars have very high surface temperatures and appear blue.",
+      "answer": "O-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the long, stable stage in which a star fuses hydrogen into helium in its core?",
+      "explanation": "Most of a star's lifetime is spent on the main sequence, steadily fusing hydrogen in its core.",
+      "answer": "Main sequence"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the central region of a galaxy where stars and gas are concentrated called?",
+      "explanation": "The galactic center is the central region of a galaxy and may host a supermassive black hole.",
+      "answer": "Galactic center"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the study of how stars change over time called?",
+      "explanation": "Stellar evolution describes the life cycle of stars from formation through their final states.",
+      "answer": "Stellar evolution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What category includes round bodies orbiting the Sun that have not cleared their orbital neighborhoods?",
+      "explanation": "A dwarf planet orbits the Sun and is nearly round but has not cleared its orbital neighborhood and is not a moon.",
+      "answer": "Dwarf planet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which dwarf planet was reclassified from the ninth planet in 2006?",
+      "explanation": "The International Astronomical Union classified Pluto as a dwarf planet in 2006.",
+      "answer": "Pluto"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What icy bodies with tails when heated near the Sun are common in the outer solar system?",
+      "explanation": "Comets contain ice, dust, and rocky material; solar heating releases gas and dust to form comae and tails.",
+      "answer": "Comets"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What persistent giant anticyclonic storm is observed in Jupiter's atmosphere?",
+      "explanation": "Jupiter's Great Red Spot is a long-lived storm larger than Earth.",
+      "answer": "Great Red Spot"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which exoplanet was the first discovered orbiting a Sun-like star, announced in 1995?",
+      "explanation": "51 Pegasi b was the first exoplanet discovered around a main-sequence Sun-like star.",
+      "answer": "51 Pegasi b"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What category describes planets made primarily of rock and metal?",
+      "explanation": "Mercury, Venus, Earth, and Mars are terrestrial planets with solid rocky surfaces.",
+      "answer": "Terrestrial planet"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class of giant planet is composed mainly of hydrogen and helium, like Jupiter and Saturn?",
+      "explanation": "Jupiter and Saturn are gas giants dominated by hydrogen and helium.",
+      "answer": "Gas giant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class includes Uranus and Neptune, which contain substantial water, ammonia, and methane ices?",
+      "explanation": "Uranus and Neptune are ice giants with interiors rich in substances astronomers call ices.",
+      "answer": "Ice giant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What galaxy hosts the supermassive black hole known as M87*?",
+      "explanation": "Messier 87 is a giant elliptical galaxy whose central black hole was imaged by the Event Horizon Telescope.",
+      "answer": "Messier 87"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of eclipse occurs when the Moon passes between Earth and the Sun?",
+      "explanation": "A solar eclipse occurs when the Moon blocks some or all of the Sun from a location on Earth.",
+      "answer": "Solar eclipse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of eclipse occurs when Earth passes between the Sun and the Moon?",
+      "explanation": "A lunar eclipse occurs when the Moon moves into Earth's shadow.",
+      "answer": "Lunar eclipse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phase of the solar cycle features relatively few sunspots and lower solar activity?",
+      "explanation": "Solar minimum is the quietest phase of the Sun's roughly 11-year activity cycle.",
+      "answer": "Solar minimum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phase of the solar cycle features many sunspots and increased solar activity?",
+      "explanation": "Solar maximum is the most active phase of the Sun's roughly 11-year cycle.",
+      "answer": "Solar maximum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class contains very cool, red stars, including the most common stars in the Milky Way?",
+      "explanation": "M-type stars are cool and red; red dwarfs are the most numerous stars in the Milky Way.",
+      "answer": "M-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What quantity measures the total energy emitted by a star per unit time?",
+      "explanation": "Luminosity is a star's intrinsic energy output, unlike apparent brightness measured from Earth.",
+      "answer": "Luminosity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a moon or other small body that becomes gravitationally bound after being captured by a planet called?",
+      "explanation": "A captured satellite is an object that became bound to a planet's gravity rather than forming with it in place.",
+      "answer": "Captured satellite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the motion of a planet around the Sun called?",
+      "explanation": "A planet's revolution is its orbital motion around the Sun.",
+      "answer": "Revolution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the spinning of a planet around its own axis called?",
+      "explanation": "Rotation is the turning of a body around its internal axis.",
+      "answer": "Rotation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What fundamental interaction keeps planets and moons in their orbits?",
+      "explanation": "Gravity is the attractive interaction between masses and governs orbital motion.",
+      "answer": "Gravity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the distance between Earth and the Sun used as a unit in astronomy?",
+      "explanation": "One astronomical unit is about 150 million kilometers, the mean Earth-Sun distance.",
+      "answer": "Astronomical unit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the compact, hot object formed when a protostar begins sustained hydrogen fusion?",
+      "explanation": "A star enters the main sequence once sustained hydrogen fusion begins in its core.",
+      "answer": "Newly formed main-sequence star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the outflow of particles from the Sun called?",
+      "explanation": "The solar wind is a continuous stream of charged particles flowing outward from the Sun.",
+      "answer": "Solar wind"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is an exceptionally luminous, massive star larger than a typical giant called?",
+      "explanation": "Supergiants are highly luminous stars with enormous radii and high masses or evolved massive-star properties.",
+      "answer": "Supergiant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What method detects an exoplanet by measuring periodic shifts in its star's spectral lines?",
+      "explanation": "A planet's gravity causes its host star to wobble, producing measurable Doppler shifts in the star's spectrum.",
+      "answer": "Radial velocity method"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What method finds an exoplanet by measuring a slight dip in a star's brightness as the planet crosses its disk?",
+      "explanation": "A transit produces a small, recurring decrease in the observed brightness of a star.",
+      "answer": "Transit method"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a gravitationally bound collection of galaxies called when it contains many member galaxies?",
+      "explanation": "Galaxy clusters contain many galaxies bound together by gravity, along with hot gas and dark matter.",
+      "answer": "Galaxy cluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the approximate age of the universe according to modern measurements?",
+      "explanation": "Measurements of the cosmic microwave background and other evidence indicate an age of about 13.8 billion years.",
+      "answer": "13.8 billion years"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What parameter describes the present-day rate of cosmic expansion?",
+      "explanation": "The Hubble constant relates a galaxy's recession speed to its distance in the nearby universe.",
+      "answer": "Hubble constant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are the hypothetical first generation of stars, formed from nearly pristine hydrogen and helium, called?",
+      "explanation": "Population III stars are theorized to have formed from primordial material before significant heavy-element enrichment.",
+      "answer": "Population III stars"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What technique analyzes the spectrum of light to infer an object's chemical composition and physical properties?",
+      "explanation": "Spectroscopy separates light by wavelength, revealing information such as chemical composition, temperature, and motion.",
+      "answer": "Spectroscopy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes the compact object left behind after a star's final evolutionary stage?",
+      "explanation": "A stellar remnant may be a white dwarf, neutron star, or black hole, depending largely on the star's initial mass.",
+      "answer": "Stellar remnant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the broad category for a star substantially larger and more luminous than the Sun?",
+      "explanation": "Giant stars have expanded outer layers and are more luminous than main-sequence stars of similar temperature.",
+      "answer": "Giant star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process creates elements by nuclear reactions in stars and stellar explosions?",
+      "explanation": "Stellar nucleosynthesis forms many elements through fusion and other nuclear processes in stars and explosive events.",
+      "answer": "Stellar nucleosynthesis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the point in an elliptical orbit where an object is nearest Earth called?",
+      "explanation": "Perigee is the point in an Earth-centered orbit closest to Earth.",
+      "answer": "Perigee"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the imaginary line where Earth's orbital plane intersects the celestial sphere called?",
+      "explanation": "The ecliptic is the apparent annual path of the Sun against the background stars, corresponding to Earth's orbital plane.",
+      "answer": "Ecliptic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent shift in a nearby star's position against distant background stars due to Earth's orbit called?",
+      "explanation": "Stellar parallax is used to measure distances to nearby stars from the change in viewing position over Earth's orbit.",
+      "answer": "Stellar parallax"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What unit of distance is defined by a parallax angle of one arcsecond?",
+      "explanation": "One parsec is about 3.26 light-years and is defined through the geometry of stellar parallax.",
+      "answer": "Parsec"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent celestial sphere coordinate measured eastward along the celestial equator called?",
+      "explanation": "Right ascension is the celestial coordinate analogous to longitude on Earth.",
+      "answer": "Right ascension"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the celestial coordinate measured north or south of the celestial equator called?",
+      "explanation": "Declination is the celestial coordinate analogous to latitude on Earth.",
+      "answer": "Declination"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the imaginary great circle on the sky directly above Earth's equator called?",
+      "explanation": "The celestial equator is Earth's equator projected onto the celestial sphere.",
+      "answer": "Celestial equator"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent daily circular motion of stars caused primarily by Earth's rotation called?",
+      "explanation": "Diurnal motion is the apparent daily movement of celestial objects across the sky due to Earth's rotation.",
+      "answer": "Diurnal motion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the region dominated by the Sun's magnetic field and solar wind called?",
+      "explanation": "The heliosphere is the vast bubble formed by the solar wind as it interacts with interstellar space.",
+      "answer": "Heliosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the outer boundary of the heliosphere where the solar wind is stopped by interstellar pressure called?",
+      "explanation": "The heliopause marks the boundary between the solar wind environment and the surrounding interstellar medium.",
+      "answer": "Heliopause"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the rotating disk of gas and dust around a young star from which planets may form called?",
+      "explanation": "Dust and gas in a protoplanetary disk can collide and accumulate into planetesimals and planets.",
+      "answer": "Protoplanetary disk"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a small solid body that is a building block in the formation of planets called?",
+      "explanation": "Planetesimals are solid bodies that can collide and accrete to form larger planetary embryos.",
+      "answer": "Planetesimal"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the early stage of a star formed as a collapsing cloud heats up before sustained hydrogen fusion begins?",
+      "explanation": "A protostar forms as gravity contracts a dense region of a molecular cloud.",
+      "answer": "Protostar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the dense, cold cloud of molecular gas and dust in which stars form called?",
+      "explanation": "Molecular clouds provide the cold, dense material from which stars and stellar clusters form.",
+      "answer": "Molecular cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the region of a nebula where stars are actively forming often called?",
+      "explanation": "A stellar nursery is a region rich in gas and dust where new stars are born.",
+      "answer": "Stellar nursery"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the visible surface layer of the Sun called?",
+      "explanation": "The photosphere is the layer from which most of the Sun's visible light escapes.",
+      "answer": "Photosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the Sun's outer atmosphere, visible as a halo during a total solar eclipse, called?",
+      "explanation": "The corona is the Sun's extremely hot, tenuous outer atmosphere.",
+      "answer": "Corona"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the thin layer of the Sun above the photosphere and below the corona called?",
+      "explanation": "The chromosphere is a reddish layer of the solar atmosphere visible during a total solar eclipse.",
+      "answer": "Chromosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a sudden, intense release of energy and radiation from the Sun's atmosphere called?",
+      "explanation": "Solar flares are eruptions of energy associated with changes in the Sun's magnetic field.",
+      "answer": "Solar flare"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a large eruption of plasma and magnetic field from the Sun called?",
+      "explanation": "A coronal mass ejection sends a large cloud of magnetized solar material into space.",
+      "answer": "Coronal mass ejection"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the dark, relatively cool region on the Sun's visible surface associated with magnetic activity called?",
+      "explanation": "Sunspots appear darker because they are cooler than the surrounding photosphere.",
+      "answer": "Sunspot"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the roughly 11-year variation in the number of sunspots and solar activity called?",
+      "explanation": "The solar cycle tracks changes in the Sun's magnetic activity, including sunspot numbers.",
+      "answer": "Solar cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the tendency of a rotating body's axis to remain pointed in nearly the same direction in space called?",
+      "explanation": "Axial precession is the slow change in the direction of a body's rotation axis.",
+      "answer": "Axial precession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent backward movement of a planet against the background stars called?",
+      "explanation": "Retrograde motion is an apparent reversal in a planet's usual eastward motion, caused by relative orbital motion.",
+      "answer": "Retrograde motion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the point in an orbit where an object is farthest from the body it revolves around called generically?",
+      "explanation": "Apoapsis is the generic term for the farthest point in an orbit around any primary body.",
+      "answer": "Apoapsis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the measure of how stretched or circular an orbit is called?",
+      "explanation": "Eccentricity quantifies an orbit's shape; zero describes a circle and values below one describe ellipses.",
+      "answer": "Orbital eccentricity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the time required for a planet to complete one orbit around its star called?",
+      "explanation": "An orbital period is the time taken to complete one revolution around the object being orbited.",
+      "answer": "Orbital period"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the average speed and direction of a body along its path around another body described as?",
+      "explanation": "Orbital velocity is the velocity of an object as it travels along its orbit.",
+      "answer": "Orbital velocity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the point in an orbit where an object crosses the plane of reference from south to north called?",
+      "explanation": "The ascending node is where an orbiting body crosses its reference plane moving northward.",
+      "answer": "Ascending node"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the point in an orbit where an object crosses the reference plane from north to south called?",
+      "explanation": "The descending node is where an orbiting body crosses its reference plane moving southward.",
+      "answer": "Descending node"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the angle between an object's orbital plane and a reference plane called?",
+      "explanation": "Orbital inclination measures the tilt of an orbit relative to a chosen reference plane.",
+      "answer": "Orbital inclination"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the closest star to the Sun?",
+      "explanation": "Proxima Centauri is a red dwarf star in the Alpha Centauri system, about 4.2 light-years away.",
+      "answer": "Proxima Centauri"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the nearest large spiral galaxy to the Milky Way?",
+      "explanation": "The Andromeda Galaxy is the nearest major spiral galaxy to the Milky Way.",
+      "answer": "Andromeda Galaxy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the name of the supermassive black hole at the center of the Milky Way?",
+      "explanation": "Sagittarius A* is the compact radio source associated with the Milky Way's central supermassive black hole.",
+      "answer": "Sagittarius A*"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the name of the nearest major satellite galaxy to the Milky Way visible from the Southern Hemisphere?",
+      "explanation": "The Large Magellanic Cloud is a nearby dwarf galaxy and satellite of the Milky Way.",
+      "answer": "Large Magellanic Cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the name of the smaller companion galaxy to the Large Magellanic Cloud?",
+      "explanation": "The Small Magellanic Cloud is a nearby dwarf irregular galaxy that interacts gravitationally with the Milky Way and Large Magellanic Cloud.",
+      "answer": "Small Magellanic Cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of galaxy is the Milky Way classified as?",
+      "explanation": "The Milky Way has a central bar-shaped structure and spiral arms.",
+      "answer": "Barred spiral galaxy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a dense, roughly spherical collection of very old stars orbiting a galaxy called?",
+      "explanation": "Globular clusters contain tightly packed, often ancient stars and orbit the halos of galaxies.",
+      "answer": "Globular cluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a loose grouping of relatively young stars that formed from the same molecular cloud called?",
+      "explanation": "Open clusters are groups of stars loosely bound by gravity and commonly found in galactic disks.",
+      "answer": "Open cluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the diagram plotting stellar luminosity against surface temperature called?",
+      "explanation": "The H-R diagram reveals relationships among stellar temperature, luminosity, and evolutionary stage.",
+      "answer": "Hertzsprung-Russell diagram"
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "category": "Ecology (Identification)",
+  "metadata": {
+    "question_count": 150,
+    "format": "IDENTIFICATION (definition-only prompts; no repeated instruction prefix)",
+    "uniqueness": "Question prompts and normalized answers are unique.",
+    "fact_check_note": "Definitions reviewed against OpenStax Biology 2e ecology chapters and core ecological terminology. Simplified teaching models are identified as such where relevant."
+  },
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scientific study of interactions among organisms and between organisms and their environment.",
+      "explanation": "The scientific study of interactions among organisms and between organisms and their environment.",
+      "answer": "Ecology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A community of organisms together with the nonliving environment with which it interacts.",
+      "explanation": "A community of organisms together with the nonliving environment with which it interacts.",
+      "answer": "Ecosystem"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "All populations of different species living and interacting in a particular area.",
+      "explanation": "All populations of different species living and interacting in a particular area.",
+      "answer": "Community"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Individuals of the same species living in the same area at the same time.",
+      "explanation": "Individuals of the same species living in the same area at the same time.",
+      "answer": "Population"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The global sum of all ecosystems and the parts of Earth where life exists.",
+      "explanation": "The global sum of all ecosystems and the parts of Earth where life exists.",
+      "answer": "Biosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A nonliving physical or chemical component of an environment, such as temperature or salinity.",
+      "explanation": "A nonliving physical or chemical component of an environment, such as temperature or salinity.",
+      "answer": "Abiotic factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A living component of an ecosystem, including organisms and their interactions.",
+      "explanation": "A living component of an ecosystem, including organisms and their interactions.",
+      "answer": "Biotic factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The natural place or environment in which an organism lives.",
+      "explanation": "The natural place or environment in which an organism lives.",
+      "answer": "Habitat"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The functional role of a species, including its resource use and interactions with its environment.",
+      "explanation": "The functional role of a species, including its resource use and interactions with its environment.",
+      "answer": "Ecological niche"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variety of life at genetic, species, and ecosystem levels.",
+      "explanation": "The variety of life at genetic, species, and ecosystem levels.",
+      "answer": "Biodiversity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of different species present in a community.",
+      "explanation": "The number of different species present in a community.",
+      "answer": "Species richness"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degree to which individuals are distributed equally among species in a community.",
+      "explanation": "The degree to which individuals are distributed equally among species in a community.",
+      "answer": "Species evenness"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species naturally restricted to a particular geographic region.",
+      "explanation": "A species naturally restricted to a particular geographic region.",
+      "answer": "Endemic species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A non-native species that spreads and causes ecological, economic, or other harm.",
+      "explanation": "A non-native species that spreads and causes ecological, economic, or other harm.",
+      "answer": "Invasive species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species whose ecological effect is disproportionately large relative to its abundance.",
+      "explanation": "A species whose ecological effect is disproportionately large relative to its abundance.",
+      "answer": "Keystone species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species that creates or defines habitat and strongly shapes community structure.",
+      "explanation": "A species that creates or defines habitat and strongly shapes community structure.",
+      "answer": "Foundation species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that physically modifies its environment, changing habitat conditions for other species.",
+      "explanation": "An organism that physically modifies its environment, changing habitat conditions for other species.",
+      "answer": "Ecosystem engineer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species whose presence, absence, or condition provides information about environmental quality.",
+      "explanation": "A species whose presence, absence, or condition provides information about environmental quality.",
+      "answer": "Indicator species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that produces organic compounds from inorganic substances using light or chemical energy.",
+      "explanation": "An organism that produces organic compounds from inorganic substances using light or chemical energy.",
+      "answer": "Autotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that obtains energy and carbon by consuming organic matter.",
+      "explanation": "An organism that obtains energy and carbon by consuming organic matter.",
+      "answer": "Heterotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that uses light energy to synthesize organic compounds from inorganic carbon.",
+      "explanation": "An organism that uses light energy to synthesize organic compounds from inorganic carbon.",
+      "answer": "Photoautotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that uses energy from inorganic chemical reactions to fix carbon.",
+      "explanation": "An organism that uses energy from inorganic chemical reactions to fix carbon.",
+      "answer": "Chemoautotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of light energy into chemical energy stored in organic molecules.",
+      "explanation": "The conversion of light energy into chemical energy stored in organic molecules.",
+      "answer": "Photosynthesis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which cells release usable energy from organic molecules, commonly producing ATP.",
+      "explanation": "The process by which cells release usable energy from organic molecules, commonly producing ATP.",
+      "answer": "Cellular respiration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An autotrophic organism that forms the base of a food web.",
+      "explanation": "An autotrophic organism that forms the base of a food web.",
+      "answer": "Primary producer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that feeds directly on primary producers.",
+      "explanation": "An organism that feeds directly on primary producers.",
+      "answer": "Primary consumer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A consumer that feeds on primary consumers.",
+      "explanation": "A consumer that feeds on primary consumers.",
+      "answer": "Secondary consumer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A consumer that feeds on secondary consumers.",
+      "explanation": "A consumer that feeds on secondary consumers.",
+      "answer": "Tertiary consumer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A predator at the top of a particular food web with no regular natural predators there.",
+      "explanation": "A predator at the top of a particular food web with no regular natural predators there.",
+      "answer": "Apex predator"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A linear sequence showing the transfer of energy and nutrients as organisms eat one another.",
+      "explanation": "A linear sequence showing the transfer of energy and nutrients as organisms eat one another.",
+      "answer": "Food chain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A network of interconnected food chains in an ecosystem.",
+      "explanation": "A network of interconnected food chains in an ecosystem.",
+      "answer": "Food web"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The feeding position an organism occupies in a food chain or food web.",
+      "explanation": "The feeding position an organism occupies in a food chain or food web.",
+      "answer": "Trophic level"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism, such as many fungi and bacteria, that chemically breaks down dead organic matter.",
+      "explanation": "An organism, such as many fungi and bacteria, that chemically breaks down dead organic matter.",
+      "answer": "Decomposer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that ingests dead organic material and fragments it.",
+      "explanation": "An organism that ingests dead organic material and fragments it.",
+      "answer": "Detritivore"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Dead organic material, including fallen leaves, remains, and waste.",
+      "explanation": "Dead organic material, including fallen leaves, remains, and waste.",
+      "answer": "Detritus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total mass of living organic matter in a specified area or trophic level.",
+      "explanation": "The total mass of living organic matter in a specified area or trophic level.",
+      "answer": "Biomass"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total rate at which producers capture energy and fix carbon before subtracting their respiration.",
+      "explanation": "The total rate at which producers capture energy and fix carbon before subtracting their respiration.",
+      "answer": "Gross primary productivity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate of producer biomass or energy accumulation after subtracting producers' own respiration.",
+      "explanation": "The rate of producer biomass or energy accumulation after subtracting producers' own respiration.",
+      "answer": "Net primary productivity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rate at which consumers generate new biomass.",
+      "explanation": "The rate at which consumers generate new biomass.",
+      "answer": "Secondary production"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fraction of energy or production transferred from one trophic level to the next.",
+      "explanation": "The fraction of energy or production transferred from one trophic level to the next.",
+      "answer": "Ecological efficiency"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A diagram showing energy available at successive trophic levels.",
+      "explanation": "A diagram showing energy available at successive trophic levels.",
+      "answer": "Pyramid of energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A diagram comparing the total living mass at successive trophic levels.",
+      "explanation": "A diagram comparing the total living mass at successive trophic levels.",
+      "answer": "Pyramid of biomass"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A diagram comparing the number of organisms at successive trophic levels.",
+      "explanation": "A diagram comparing the number of organisms at successive trophic levels.",
+      "answer": "Pyramid of numbers"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The increase in concentration of certain persistent substances at higher trophic levels.",
+      "explanation": "The increase in concentration of certain persistent substances at higher trophic levels.",
+      "answer": "Biomagnification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The buildup of a substance within an individual organism over time when uptake exceeds elimination.",
+      "explanation": "The buildup of a substance within an individual organism over time when uptake exceeds elimination.",
+      "answer": "Bioaccumulation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An interaction in which both participating species benefit.",
+      "explanation": "An interaction in which both participating species benefit.",
+      "answer": "Mutualism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An interaction in which one species benefits while the other is neither helped nor harmed.",
+      "explanation": "An interaction in which one species benefits while the other is neither helped nor harmed.",
+      "answer": "Commensalism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An interaction in which a parasite benefits while harming its host.",
+      "explanation": "An interaction in which a parasite benefits while harming its host.",
+      "answer": "Parasitism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An interaction in which one organism captures and consumes another.",
+      "explanation": "An interaction in which one organism captures and consumes another.",
+      "answer": "Predation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The consumption of plant or algal tissues by animals.",
+      "explanation": "The consumption of plant or algal tissues by animals.",
+      "answer": "Herbivory"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Competition among individuals of the same species for limited resources.",
+      "explanation": "Competition among individuals of the same species for limited resources.",
+      "answer": "Intraspecific competition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Competition between individuals of different species for limited resources.",
+      "explanation": "Competition between individuals of different species for limited resources.",
+      "answer": "Interspecific competition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The principle that species with identical niches cannot coexist indefinitely under constant conditions.",
+      "explanation": "The principle that species with identical niches cannot coexist indefinitely under constant conditions.",
+      "answer": "Competitive exclusion principle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of shared resources among species in ways that reduce direct competition.",
+      "explanation": "The division of shared resources among species in ways that reduce direct competition.",
+      "answer": "Resource partitioning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A defensive resemblance in which a harmless species resembles a harmful or unpalatable species.",
+      "explanation": "A defensive resemblance in which a harmless species resembles a harmful or unpalatable species.",
+      "answer": "Batesian mimicry"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Warning coloration or signaling that advertises toxicity, danger, or unpalatability.",
+      "explanation": "Warning coloration or signaling that advertises toxicity, danger, or unpalatability.",
+      "answer": "Aposematism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of births in a population per unit time.",
+      "explanation": "The number of births in a population per unit time.",
+      "answer": "Natality"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of deaths in a population per unit time.",
+      "explanation": "The number of deaths in a population per unit time.",
+      "answer": "Mortality"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of individuals into a population.",
+      "explanation": "The movement of individuals into a population.",
+      "answer": "Immigration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of individuals out of a population.",
+      "explanation": "The movement of individuals out of a population.",
+      "answer": "Emigration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of individuals per unit area or volume.",
+      "explanation": "The number of individuals per unit area or volume.",
+      "answer": "Population density"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The spatial pattern in which individuals are distributed within a population.",
+      "explanation": "The spatial pattern in which individuals are distributed within a population.",
+      "answer": "Population dispersion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A population spacing pattern in which individuals occur in groups or patches.",
+      "explanation": "A population spacing pattern in which individuals occur in groups or patches.",
+      "answer": "Clumped dispersion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A population spacing pattern in which individuals are spaced at relatively regular intervals.",
+      "explanation": "A population spacing pattern in which individuals are spaced at relatively regular intervals.",
+      "answer": "Uniform dispersion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A population spacing pattern in which individual locations are independent and unpredictable.",
+      "explanation": "A population spacing pattern in which individual locations are independent and unpredictable.",
+      "answer": "Random dispersion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The population size an environment can sustain over time under prevailing conditions.",
+      "explanation": "The population size an environment can sustain over time under prevailing conditions.",
+      "answer": "Carrying capacity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Population growth in which the rate accelerates under idealized unlimited-resource conditions.",
+      "explanation": "Population growth in which the rate accelerates under idealized unlimited-resource conditions.",
+      "answer": "Exponential growth"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Population growth that slows as the population approaches carrying capacity.",
+      "explanation": "Population growth that slows as the population approaches carrying capacity.",
+      "answer": "Logistic growth"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The maximum per-capita rate of population increase under ideal conditions, commonly symbolized by r.",
+      "explanation": "The maximum per-capita rate of population increase under ideal conditions, commonly symbolized by r.",
+      "answer": "Intrinsic rate of increase"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A graph showing the proportion of a cohort surviving to different ages.",
+      "explanation": "A graph showing the proportion of a cohort surviving to different ages.",
+      "answer": "Survivorship curve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pattern with high survival through early and middle life followed by higher mortality in old age.",
+      "explanation": "A pattern with high survival through early and middle life followed by higher mortality in old age.",
+      "answer": "Type I survivorship"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pattern in which the risk of mortality is approximately constant across ages.",
+      "explanation": "A pattern in which the risk of mortality is approximately constant across ages.",
+      "answer": "Type II survivorship"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pattern with very high early-life mortality and greater survival among individuals reaching adulthood.",
+      "explanation": "A pattern with very high early-life mortality and greater survival among individuals reaching adulthood.",
+      "answer": "Type III survivorship"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A population-regulating factor whose effect generally becomes stronger as population density increases.",
+      "explanation": "A population-regulating factor whose effect generally becomes stronger as population density increases.",
+      "answer": "Density-dependent factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A population-regulating factor that affects populations regardless of their density.",
+      "explanation": "A population-regulating factor that affects populations regardless of their density.",
+      "answer": "Density-independent factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of population size, structure, distribution, and change.",
+      "explanation": "The study of population size, structure, distribution, and change.",
+      "answer": "Population ecology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The exchange of alleles among populations through migration and reproduction.",
+      "explanation": "The exchange of alleles among populations through migration and reproduction.",
+      "answer": "Gene flow"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Random changes in allele frequencies, especially influential in small populations.",
+      "explanation": "Random changes in allele frequencies, especially influential in small populations.",
+      "answer": "Genetic drift"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A form of genetic drift that occurs when a new population is established by a small number of individuals.",
+      "explanation": "A form of genetic drift that occurs when a new population is established by a small number of individuals.",
+      "answer": "Founder effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A sharp reduction in population size that can cause loss of genetic variation through drift.",
+      "explanation": "A sharp reduction in population size that can cause loss of genetic variation through drift.",
+      "answer": "Bottleneck effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which heritable traits associated with greater reproductive success become more common.",
+      "explanation": "The process in which heritable traits associated with greater reproductive success become more common.",
+      "answer": "Natural selection"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A heritable trait shaped by natural selection that improves performance in a particular environment.",
+      "explanation": "A heritable trait shaped by natural selection that improves performance in a particular environment.",
+      "answer": "Adaptation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The evolutionary formation of new species.",
+      "explanation": "The evolutionary formation of new species.",
+      "answer": "Speciation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Separation of populations by physical barriers that restrict gene flow.",
+      "explanation": "Separation of populations by physical barriers that restrict gene flow.",
+      "answer": "Geographic isolation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inability of populations to interbreed successfully and exchange genes.",
+      "explanation": "The inability of populations to interbreed successfully and exchange genes.",
+      "answer": "Reproductive isolation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the geographic distribution of organisms and the factors that shape it.",
+      "explanation": "The study of the geographic distribution of organisms and the factors that shape it.",
+      "answer": "Biogeography"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change in community composition and structure over time.",
+      "explanation": "The change in community composition and structure over time.",
+      "answer": "Ecological succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Succession beginning on a surface where developed soil is absent, such as newly exposed bare rock.",
+      "explanation": "Succession beginning on a surface where developed soil is absent, such as newly exposed bare rock.",
+      "answer": "Primary succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Succession following disturbance where soil or biological legacies remain.",
+      "explanation": "Succession following disturbance where soil or biological legacies remain.",
+      "answer": "Secondary succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Early colonists that establish in newly exposed or disturbed habitats.",
+      "explanation": "Early colonists that establish in newly exposed or disturbed habitats.",
+      "answer": "Pioneer species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A relatively stable late-successional community in classical succession models.",
+      "explanation": "A relatively stable late-successional community in classical succession models.",
+      "answer": "Climax community"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degree to which an ecosystem remains unchanged during a disturbance.",
+      "explanation": "The degree to which an ecosystem remains unchanged during a disturbance.",
+      "answer": "Resistance"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The capacity of an ecosystem to recover or reorganize after disturbance while retaining essential functions.",
+      "explanation": "The capacity of an ecosystem to recover or reorganize after disturbance while retaining essential functions.",
+      "answer": "Resilience"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An event that changes ecosystem structure or resource availability, such as fire, flood, or storm.",
+      "explanation": "An event that changes ecosystem structure or resource availability, such as fire, flood, or storm.",
+      "answer": "Disturbance"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of continuous habitat into smaller, separated patches.",
+      "explanation": "The division of continuous habitat into smaller, separated patches.",
+      "answer": "Habitat fragmentation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The global disappearance of a species when no individuals remain.",
+      "explanation": "The global disappearance of a species when no individuals remain.",
+      "answer": "Extinction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The disappearance of a species from a particular area while it survives elsewhere.",
+      "explanation": "The disappearance of a species from a particular area while it survives elsewhere.",
+      "answer": "Extirpation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protection and management of biodiversity, habitats, and natural resources.",
+      "explanation": "The protection and management of biodiversity, habitats, and natural resources.",
+      "answer": "Conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of assisting the recovery of an ecosystem that has been degraded, damaged, or destroyed.",
+      "explanation": "The process of assisting the recovery of an ecosystem that has been degraded, damaged, or destroyed.",
+      "answer": "Ecological restoration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protection of species and genetic diversity within their natural habitats.",
+      "explanation": "The protection of species and genetic diversity within their natural habitats.",
+      "answer": "In situ conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protection of species outside their natural habitats, such as in seed banks or captive-breeding programs.",
+      "explanation": "The protection of species outside their natural habitats, such as in seed banks or captive-breeding programs.",
+      "answer": "Ex situ conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The range of environmental conditions within which an organism can survive and reproduce.",
+      "explanation": "The range of environmental conditions within which an organism can survive and reproduce.",
+      "answer": "Environmental tolerance range"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The principle that growth is limited by the essential resource in shortest supply relative to need.",
+      "explanation": "The principle that growth is limited by the essential resource in shortest supply relative to need.",
+      "answer": "Liebig's law of the minimum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A biotic or abiotic condition that restricts an organism's growth, survival, abundance, or distribution.",
+      "explanation": "A biotic or abiotic condition that restricts an organism's growth, survival, abundance, or distribution.",
+      "answer": "Limiting factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Nutrient enrichment of a water body that can stimulate excessive algal or plant growth.",
+      "explanation": "Nutrient enrichment of a water body that can stimulate excessive algal or plant growth.",
+      "answer": "Eutrophication"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rapid increase in the abundance of algae or cyanobacteria in an aquatic system.",
+      "explanation": "A rapid increase in the abundance of algae or cyanobacteria in an aquatic system.",
+      "answer": "Algal bloom"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A condition in which dissolved oxygen is low enough to stress or harm aquatic organisms.",
+      "explanation": "A condition in which dissolved oxygen is low enough to stress or harm aquatic organisms.",
+      "answer": "Hypoxia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A condition in which oxygen is absent or effectively depleted.",
+      "explanation": "A condition in which oxygen is absent or effectively depleted.",
+      "answer": "Anoxia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A coastal water body where freshwater from rivers mixes with seawater.",
+      "explanation": "A coastal water body where freshwater from rivers mixes with seawater.",
+      "answer": "Estuary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A coastal wetland dominated by salt-tolerant herbaceous plants and regularly influenced by tides.",
+      "explanation": "A coastal wetland dominated by salt-tolerant herbaceous plants and regularly influenced by tides.",
+      "answer": "Salt marsh"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tropical or subtropical intertidal ecosystem dominated by salt-tolerant trees and shrubs.",
+      "explanation": "A tropical or subtropical intertidal ecosystem dominated by salt-tolerant trees and shrubs.",
+      "answer": "Mangrove forest"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A marine ecosystem built by reef-forming corals and their calcium-carbonate structures.",
+      "explanation": "A marine ecosystem built by reef-forming corals and their calcium-carbonate structures.",
+      "answer": "Coral reef"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Drifting photosynthetic organisms that form the base of many aquatic food webs.",
+      "explanation": "Drifting photosynthetic organisms that form the base of many aquatic food webs.",
+      "answer": "Phytoplankton"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Drifting animals and animal-like organisms that feed on plankton or other particles.",
+      "explanation": "Drifting animals and animal-like organisms that feed on plankton or other particles.",
+      "answer": "Zooplankton"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sunlit layer of an aquatic system where photosynthesis can occur.",
+      "explanation": "The sunlit layer of an aquatic system where photosynthesis can occur.",
+      "answer": "Photic zone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The aquatic region receiving too little sunlight to support photosynthesis.",
+      "explanation": "The aquatic region receiving too little sunlight to support photosynthesis.",
+      "answer": "Aphotic zone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A standing-water freshwater ecosystem, such as a lake or pond.",
+      "explanation": "A standing-water freshwater ecosystem, such as a lake or pond.",
+      "answer": "Lentic ecosystem"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A flowing-water freshwater ecosystem, such as a river or stream.",
+      "explanation": "A flowing-water freshwater ecosystem, such as a river or stream.",
+      "answer": "Lotic ecosystem"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large ecological region characterized by climate and its characteristic vegetation and organisms.",
+      "explanation": "A large ecological region characterized by climate and its characteristic vegetation and organisms.",
+      "answer": "Biome"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cold, largely treeless biome commonly characterized by permafrost and low-growing vegetation.",
+      "explanation": "A cold, largely treeless biome commonly characterized by permafrost and low-growing vegetation.",
+      "answer": "Tundra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The northern boreal forest biome dominated by coniferous trees.",
+      "explanation": "The northern boreal forest biome dominated by coniferous trees.",
+      "answer": "Taiga"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A biome defined by very low precipitation, with organisms adapted to water scarcity.",
+      "explanation": "A biome defined by very low precipitation, with organisms adapted to water scarcity.",
+      "answer": "Desert biome"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A warm, high-rainfall biome with layered vegetation and generally high terrestrial biodiversity.",
+      "explanation": "A warm, high-rainfall biome with layered vegetation and generally high terrestrial biodiversity.",
+      "answer": "Tropical rainforest"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tropical grassland biome with scattered trees and strongly seasonal rainfall.",
+      "explanation": "A tropical grassland biome with scattered trees and strongly seasonal rainfall.",
+      "answer": "Savanna"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of water among the atmosphere, land, and oceans through processes such as evaporation and precipitation.",
+      "explanation": "The movement of water among the atmosphere, land, and oceans through processes such as evaporation and precipitation.",
+      "answer": "Water cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change of liquid water into water vapor.",
+      "explanation": "The change of liquid water into water vapor.",
+      "answer": "Evaporation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The release of water vapor from plants, mainly through leaf stomata.",
+      "explanation": "The release of water vapor from plants, mainly through leaf stomata.",
+      "answer": "Transpiration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change of water vapor into liquid droplets.",
+      "explanation": "The change of water vapor into liquid droplets.",
+      "answer": "Condensation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water falling from the atmosphere as rain, snow, sleet, or hail.",
+      "explanation": "Water falling from the atmosphere as rain, snow, sleet, or hail.",
+      "answer": "Precipitation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The entry of water from the land surface into soil.",
+      "explanation": "The entry of water from the land surface into soil.",
+      "answer": "Infiltration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water flowing over land toward streams, lakes, and oceans.",
+      "explanation": "Water flowing over land toward streams, lakes, and oceans.",
+      "answer": "Surface runoff"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of carbon among the atmosphere, organisms, oceans, soils, and rocks.",
+      "explanation": "The movement of carbon among the atmosphere, organisms, oceans, soils, and rocks.",
+      "answer": "Carbon cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The capture and long-term storage of carbon in vegetation, soils, oceans, or geological formations.",
+      "explanation": "The capture and long-term storage of carbon in vegetation, soils, oceans, or geological formations.",
+      "answer": "Carbon sequestration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of atmospheric nitrogen gas into biologically usable forms such as ammonia.",
+      "explanation": "The conversion of atmospheric nitrogen gas into biologically usable forms such as ammonia.",
+      "answer": "Nitrogen fixation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The microbial oxidation of ammonia or ammonium to nitrite and then nitrate.",
+      "explanation": "The microbial oxidation of ammonia or ammonium to nitrite and then nitrate.",
+      "answer": "Nitrification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The microbial conversion of nitrate or nitrite into gaseous nitrogen compounds, returning nitrogen to the atmosphere.",
+      "explanation": "The microbial conversion of nitrate or nitrite into gaseous nitrogen compounds, returning nitrogen to the atmosphere.",
+      "answer": "Denitrification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of organic nitrogen in dead matter or waste into ammonia or ammonium.",
+      "explanation": "The conversion of organic nitrogen in dead matter or waste into ammonia or ammonium.",
+      "answer": "Ammonification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of phosphorus among rocks, soils, water, and organisms, with no major gaseous atmospheric phase.",
+      "explanation": "The movement of phosphorus among rocks, soils, water, and organisms, with no major gaseous atmospheric phase.",
+      "answer": "Phosphorus cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The incorporation of inorganic nutrients into organic molecules by organisms.",
+      "explanation": "The incorporation of inorganic nutrients into organic molecules by organisms.",
+      "answer": "Assimilation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of organic matter into inorganic nutrients through decomposition.",
+      "explanation": "The conversion of organic matter into inorganic nutrients through decomposition.",
+      "answer": "Mineralization"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The wearing away and transport of soil or rock by water, wind, ice, or gravity.",
+      "explanation": "The wearing away and transport of soil or rock by water, wind, ice, or gravity.",
+      "answer": "Erosion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degradation of productive land in drylands through interacting climatic and human pressures.",
+      "explanation": "The degradation of productive land in drylands through interacting climatic and human pressures.",
+      "answer": "Desertification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The removal or conversion of forest cover to other land uses.",
+      "explanation": "The removal or conversion of forest cover to other land uses.",
+      "answer": "Deforestation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The excessive addition of nutrients, especially nitrogen and phosphorus, to an environment.",
+      "explanation": "The excessive addition of nutrients, especially nitrogen and phosphorus, to an environment.",
+      "answer": "Nutrient pollution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A substance or agent present in the environment at a level that causes harm.",
+      "explanation": "A substance or agent present in the environment at a level that causes harm.",
+      "answer": "Pollutant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A logarithmic measure related to hydrogen-ion activity that indicates acidity or alkalinity.",
+      "explanation": "A logarithmic measure related to hydrogen-ion activity that indicates acidity or alkalinity.",
+      "answer": "pH"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variety of genetic variants within a species or population.",
+      "explanation": "The variety of genetic variants within a species or population.",
+      "answer": "Genetic diversity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variety of ecosystem types, habitats, and ecological processes across a region.",
+      "explanation": "The variety of ecosystem types, habitats, and ecological processes across a region.",
+      "answer": "Ecosystem diversity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The establishment of forest on land that was not recently forested.",
+      "explanation": "The establishment of forest on land that was not recently forested.",
+      "answer": "Afforestation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The reestablishment of forest on land that was previously forested.",
+      "explanation": "The reestablishment of forest on land that was previously forested.",
+      "answer": "Reforestation"
+    }
+  ],
+  "references": [
+    {
+      "title": "OpenStax Biology 2e, Chapter 44: Ecology",
+      "url": "https://openstax.org/books/biology-2e/pages/44-chapter-summary"
+    },
+    {
+      "title": "OpenStax Biology 2e, Chapter 45: Population and Community Ecology",
+      "url": "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+    },
+    {
+      "title": "OpenStax Biology 2e, Chapter 46: Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-chapter-summary"
+    },
+    {
+      "title": "OpenStax Biology 2e, Section 46.3: Biogeochemical Cycles",
+      "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles"
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+{
+  "category": "Volcanology (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "Molten rock beneath Earth's surface is called ___.",
+      "answer": "Magma",
+      "explanation": "Magma is molten or partially molten rock stored beneath the surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Molten rock that erupts onto Earth's surface is called ___.",
+      "answer": "Lava",
+      "explanation": "The term lava is used for magma once it reaches the surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A broad volcano with gentle slopes built mainly by fluid basaltic flows is a ___.",
+      "answer": "Shield volcano",
+      "explanation": "Shield volcanoes are broad because low-viscosity lava can travel long distances."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A steep, commonly conical volcano built from alternating lava flows and fragmental deposits is a ___.",
+      "answer": "Stratovolcano",
+      "explanation": "Stratovolcanoes, also called composite volcanoes, commonly contain alternating lava and pyroclastic layers."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small, steep-sided cone made mostly of loose scoria and other pyroclasts is a ___.",
+      "answer": "Cinder cone",
+      "explanation": "Cinder cones form as gas-rich fragments accumulate around a vent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large collapse depression formed when a volcanic edifice or roof above a magma reservoir subsides is a ___.",
+      "answer": "Caldera",
+      "explanation": "Calderas form through substantial collapse, often after withdrawal of magma; they are larger than ordinary craters."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A bowl-shaped depression around a volcanic vent is a ___.",
+      "answer": "Crater",
+      "explanation": "A crater is a relatively small depression commonly surrounding a vent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An elongated fracture through which magma erupts is an eruptive ___.",
+      "answer": "Fissure",
+      "explanation": "Fissures are cracks that can feed linear lava eruptions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A steep-sided mound formed when very viscous lava accumulates near its vent is a ___.",
+      "answer": "Lava dome",
+      "explanation": "Dome-building lava is commonly silica-rich and too viscous to flow far."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A dense, ground-hugging current of hot gas and volcanic particles is a ___.",
+      "answer": "Pyroclastic flow",
+      "explanation": "Pyroclastic flows are fast-moving, hot density currents that travel downslope."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A water-rich flow of volcanic sediment and debris moving down a volcano's slopes is a ___.",
+      "answer": "Lahar",
+      "explanation": "Lahars can be triggered by rainfall, snowmelt, crater-lake drainage, or mixing of hot deposits with water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The oxide component that strongly influences magma viscosity is ___.",
+      "answer": "Silica",
+      "explanation": "Higher silica generally promotes polymerization of the melt and increases viscosity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Magma relatively rich in magnesium and iron and poor in silica is described as ___.",
+      "answer": "Mafic",
+      "explanation": "Mafic magma is commonly basaltic and tends to be hotter and less viscous than felsic magma."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Magma enriched in silica and alkalis relative to iron and magnesium is described as ___.",
+      "answer": "Felsic",
+      "explanation": "Felsic magmas are commonly more viscous and may retain gas more effectively."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An eruption dominated by the outpouring or fountaining of fluid lava is an ___.",
+      "answer": "Effusive eruption",
+      "explanation": "Effusive eruptions are dominated by lava emission rather than widespread fragmentation."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An eruption driven by fragmentation of magma into ash, pumice, or scoria is an ___.",
+      "answer": "Explosive eruption",
+      "explanation": "Gas expansion and fragmentation produce explosive eruption columns and pyroclastic products."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A relatively mild explosive style marked by intermittent bursts of incandescent clots and bombs is ___.",
+      "answer": "Strombolian activity",
+      "explanation": "Strombolian activity commonly involves bursting gas slugs and discrete bursts."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A sustained, powerful explosive style that can produce a towering eruption column is ___.",
+      "answer": "Plinian eruption",
+      "explanation": "Plinian eruptions generate sustained columns and widespread tephra fall."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A lava-dominated eruption style associated with fluid basalt and vigorous lava fountains is ___.",
+      "answer": "Hawaiian eruption",
+      "explanation": "Hawaiian eruptions are typically effusive, though lava fountains can be energetic."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A vent that emits steam and volcanic gases without necessarily emitting lava is a ___.",
+      "answer": "Fumarole",
+      "explanation": "Fumaroles release volcanic gases and water vapor through openings in the ground."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A naturally occurring volcanic glass formed by rapid cooling of silica-rich lava is ___.",
+      "answer": "Obsidian",
+      "explanation": "Rapid cooling prevents crystals from growing, producing volcanic glass."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A highly vesicular, generally light-colored volcanic ejecta that may float when dry is ___.",
+      "answer": "Pumice",
+      "explanation": "Pumice forms when gas-rich magma froths and quenches during eruption."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A dark, vesicular volcanic rock commonly produced by basaltic magma is ___.",
+      "answer": "Scoria",
+      "explanation": "Scoria is typically denser and darker than pumice and is common in cinder cones."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The collective term for fragmented material ejected during a volcanic eruption is ___.",
+      "answer": "Tephra",
+      "explanation": "Tephra includes ash, lapilli, blocks, and bombs of all sizes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rock formed when volcanic ash and other pyroclasts become consolidated is ___.",
+      "answer": "Tuff",
+      "explanation": "Tuff is a lithified pyroclastic deposit, commonly ash-rich."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tabular igneous intrusion that cuts across pre-existing rock layers is a ___.",
+      "answer": "Dike",
+      "explanation": "Dikes are discordant intrusions that commonly cut across bedding or other structures."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tabular igneous intrusion emplaced parallel to existing rock layers is a ___.",
+      "answer": "Sill",
+      "explanation": "Sills are concordant intrusions that lie roughly parallel to surrounding strata."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which one tectonic plate descends beneath another is ___.",
+      "answer": "Subduction",
+      "explanation": "Subduction introduces water and other volatiles into the mantle, helping generate arc magmas."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A long-lived volcanic source above anomalously hot upwelling mantle is a mantle ___.",
+      "answer": "Hotspot",
+      "explanation": "Hotspots can generate volcanic chains as a plate moves over a relatively stationary source."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An elongated region of crustal extension where volcanic fissures may develop is a ___.",
+      "answer": "Rift zone",
+      "explanation": "Rift zones form where the crust is stretched and fractured."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sulfur-bearing gas commonly monitored in volcanic plumes is ___.",
+      "answer": "Sulfur dioxide",
+      "explanation": "SO2 emissions can provide clues about magma movement and degassing."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scientific study of volcanoes and volcanic processes is ___.",
+      "answer": "Volcanology",
+      "explanation": "Volcanology examines volcanic origins, behavior, products, and hazards."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An instrument that measures tiny changes in the tilt of a volcano's surface is a ___.",
+      "answer": "Tiltmeter",
+      "explanation": "Tiltmeters help detect deformation that may accompany changes in subsurface pressure."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The occurrence and distribution of earthquakes and tremors beneath or near a volcano is its ___.",
+      "answer": "Seismicity",
+      "explanation": "Changes in seismicity can indicate rock fracturing, fluid movement, or magma intrusion."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The vertical column of gas and particles rising above an erupting vent is an eruption ___.",
+      "answer": "Eruption column",
+      "explanation": "An eruption column rises through buoyancy and can spread into an umbrella cloud."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which dissolved gases separate from rising magma is called ___.",
+      "answer": "Degassing",
+      "explanation": "As pressure decreases, dissolved volatiles can exsolve and form bubbles."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A stream or river of molten rock moving across the ground is a lava ___.",
+      "answer": "Lava flow",
+      "explanation": "Lava flows advance downslope and solidify as they cool."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tunnel-like cave left when the surface of a lava stream solidifies over flowing lava is a ___.",
+      "answer": "Lava tube",
+      "explanation": "Lava tubes can transport molten lava well beyond the vent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The upward or lateral movement of magma through the crust is called magma ___.",
+      "answer": "Magma migration",
+      "explanation": "Magma can move through fractures, dikes, and permeable zones."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An eruption caused by steam expansion when external water is heated, without requiring new magma to erupt, is ___.",
+      "answer": "Phreatic eruption",
+      "explanation": "Phreatic eruptions are steam-driven and may eject old rock and ash."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An explosive eruption caused by direct interaction between magma and external water is ___.",
+      "answer": "Phreatomagmatic eruption",
+      "explanation": "Rapid heat transfer and steam expansion fragment magma and surrounding material."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A broad area containing numerous vents, cones, and lava flows is a volcanic ___.",
+      "answer": "Volcanic field",
+      "explanation": "Volcanic fields commonly contain many small, monogenetic vents."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A fluid's resistance to flowing is its ___.",
+      "answer": "Viscosity",
+      "explanation": "Viscosity affects how easily magma moves and how efficiently gas escapes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The settling of airborne volcanic ash onto the ground is called ___.",
+      "answer": "Ashfall",
+      "explanation": "Ashfall can affect health, transport, buildings, crops, and water supplies."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The opening through which magma, gas, or other volcanic products reach the surface is a ___.",
+      "answer": "Volcanic vent",
+      "explanation": "A vent may occur at a summit, on a flank, or along a fissure."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The name for magma or rock relatively enriched in iron and magnesium-bearing minerals is ___.",
+      "answer": "Ferromagnesian",
+      "explanation": "Ferromagnesian minerals include olivine and pyroxene and are common in mafic rocks."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A steep-sided cone built from welded or partly welded blobs of fluid lava is a ___.",
+      "answer": "Spatter cone",
+      "explanation": "Spatter cones form when blobs of hot lava accumulate around a vent and weld together."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A sudden fall of individual rock fragments from a steep volcanic cliff is a ___.",
+      "answer": "Rockfall",
+      "explanation": "Rockfall is the downslope movement of detached rock fragments, distinct from a water-rich lahar."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A flat or gently sloping platform built where lava enters a body of water and accumulates is a ___.",
+      "answer": "Lava delta",
+      "explanation": "Lava deltas form as lava advances into water and builds new land, though they may be unstable."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large mass of volcanic flank material that moves downslope in a catastrophic collapse is a debris ___.",
+      "answer": "Debris avalanche",
+      "explanation": "Sector collapse can produce fast, mobile debris avalanches."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The collapse of a large part of a volcano's flank is called sector ___.",
+      "answer": "Sector collapse",
+      "explanation": "Sector collapse removes part of the volcanic edifice and may generate a debris avalanche."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A sideways-directed explosion from a volcano is a lateral ___.",
+      "answer": "Lateral blast",
+      "explanation": "A lateral blast is a powerful, low-angle explosion directed outward from a volcano."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A dilute, turbulent, ground-hugging current of hot ash and gas is a pyroclastic ___.",
+      "answer": "Pyroclastic surge",
+      "explanation": "Surges are generally less dense and more turbulent than pyroclastic flows."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A ground-hugging ring-shaped current associated with some magma-water explosions is a base ___.",
+      "answer": "Base surge",
+      "explanation": "Base surges are a type of pyroclastic density current produced in phreatomagmatic activity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The broad class of gravity-driven mixtures of volcanic particles and gas moving along the ground is pyroclastic density ___.",
+      "answer": "Pyroclastic density current",
+      "explanation": "This umbrella term includes flows, surges, and base surges."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A buoyant mixture of volcanic gas and particles rising from an active vent is a volcanic ___.",
+      "answer": "Volcanic plume",
+      "explanation": "Plumes may contain gas, ash, and aerosols and can be monitored remotely."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A fragment of tephra smaller than 2 millimeters across is volcanic ___.",
+      "answer": "Ash",
+      "explanation": "Volcanic ash consists of fine fragments of glass, crystals, and rock, not combustion residue."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pyroclast between 2 and 64 millimeters in diameter is called a ___.",
+      "answer": "Lapillus",
+      "explanation": "Lapilli are intermediate in size between ash and blocks or bombs."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large pyroclast ejected while still partly molten and shaped during flight is a volcanic ___.",
+      "answer": "Volcanic bomb",
+      "explanation": "Bombs are larger than 64 millimeters and are molded while still plastic."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large angular pyroclast ejected in a solid state is a volcanic ___.",
+      "answer": "Volcanic block",
+      "explanation": "Blocks are solid fragments when erupted, unlike plastic volcanic bombs."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic rock made of angular fragments welded or cemented together is a ___.",
+      "answer": "Volcanic breccia",
+      "explanation": "Volcanic breccias contain coarse angular volcanic fragments."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fine-grained, dark volcanic rock that commonly forms oceanic crust is ___.",
+      "answer": "Basalt",
+      "explanation": "Basalt is a mafic extrusive igneous rock and a major component of oceanic crust."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A coarse-grained intrusive rock with the same broad composition as basalt is ___.",
+      "answer": "Gabbro",
+      "explanation": "Gabbro crystallizes slowly at depth and is the intrusive mafic counterpart of basalt."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A fine-grained intermediate volcanic rock common in many volcanic arcs is ___.",
+      "answer": "Andesite",
+      "explanation": "Andesite commonly occurs in subduction-related volcanic arcs."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A coarse-grained intrusive rock broadly equivalent in composition to andesite is ___.",
+      "answer": "Diorite",
+      "explanation": "Diorite is an intermediate plutonic rock."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A silica-rich volcanic rock that may be light-colored or glassy is ___.",
+      "answer": "Rhyolite",
+      "explanation": "Rhyolite is felsic and commonly produces viscous lava and explosive eruptions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A coarse-grained intrusive rock broadly equivalent in composition to rhyolite is ___.",
+      "answer": "Granite",
+      "explanation": "Granite is a felsic plutonic rock that crystallizes slowly at depth."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic rock with composition between andesite and rhyolite is ___.",
+      "answer": "Dacite",
+      "explanation": "Dacite is an intermediate-to-felsic volcanic rock, often viscous."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A very fine-grained igneous rock texture produced by rapid cooling is ___.",
+      "answer": "Aphanitic texture",
+      "explanation": "Rapid cooling near the surface limits crystal growth, producing grains too small to see easily."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An igneous texture with crystals large enough to be seen without magnification is ___.",
+      "answer": "Phaneritic texture",
+      "explanation": "Phaneritic textures usually indicate relatively slow cooling at depth."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A texture with large crystals embedded in a much finer groundmass is ___.",
+      "answer": "Porphyritic texture",
+      "explanation": "A porphyritic texture records at least two stages or rates of cooling."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The individual crystals that are conspicuously larger than the surrounding groundmass are ___.",
+      "answer": "Phenocrysts",
+      "explanation": "Phenocrysts commonly grow before the remaining melt cools rapidly."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fine-grained material surrounding phenocrysts is the ___.",
+      "answer": "Groundmass",
+      "explanation": "The groundmass is the finer matrix of an igneous rock."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The amount of empty gas-bubble cavities in volcanic rock is described by its ___.",
+      "answer": "Vesicularity",
+      "explanation": "Vesicles are cavities left by gas bubbles in cooling lava."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rounded cavity in volcanic rock formed by a trapped gas bubble is a ___.",
+      "answer": "Vesicle",
+      "explanation": "Vesicles record gas bubbles present as lava solidified."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which a liquid melt becomes solid through cooling is ___.",
+      "answer": "Crystallization",
+      "explanation": "Minerals crystallize from magma as it cools and changes composition."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The separation of crystals from melt during magma evolution is fractional ___.",
+      "answer": "Fractional crystallization",
+      "explanation": "Removing early-formed crystals changes the composition of the remaining melt."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The incorporation of surrounding country rock into magma is called ___.",
+      "answer": "Assimilation",
+      "explanation": "Assimilation can modify magma composition as it rises through the crust."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mixing of two magmas of different compositions is magma ___.",
+      "answer": "Magma mixing",
+      "explanation": "Magma mixing can produce compositional and textural evidence of mingling."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which dissolved volatile components leave a melt as gas bubbles is volatile ___.",
+      "answer": "Exsolution",
+      "explanation": "Exsolution occurs as pressure falls or melt conditions change, allowing bubbles to form."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water, carbon dioxide, and sulfur gases dissolved in magma are collectively called ___.",
+      "answer": "Volatiles",
+      "explanation": "Volatiles strongly influence magma density, viscosity, and eruption behavior."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The most abundant volcanic gas released by many magmas is water ___.",
+      "answer": "Water vapor",
+      "explanation": "Water vapor is commonly the dominant gas in volcanic emissions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic gas that can accumulate in low areas because it is denser than air is carbon ___.",
+      "answer": "Carbon dioxide",
+      "explanation": "CO2 can pose an asphyxiation hazard where it accumulates in poorly ventilated depressions."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A colorless gas with a sharp, pungent odor that can irritate the respiratory system is hydrogen ___.",
+      "answer": "Hydrogen sulfide",
+      "explanation": "H2S is toxic at high concentrations and is monitored at some volcanic areas."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to detect and record ground shaking from earthquakes is a ___.",
+      "answer": "Seismometer",
+      "explanation": "Seismometers record ground motion and help characterize volcanic earthquakes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cluster of earthquakes occurring close together in space and time without one clear mainshock is a seismic ___.",
+      "answer": "Seismic swarm",
+      "explanation": "Seismic swarms may reflect magma or fluid movement, although they are not uniquely volcanic."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A method that uses seismic-wave behavior to infer structures inside a volcano is seismic ___.",
+      "answer": "Seismic tomography",
+      "explanation": "Tomography helps image subsurface velocity variations associated with rock, fluids, and magma."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A satellite radar technique used to map ground-surface deformation is ___.",
+      "answer": "InSAR",
+      "explanation": "Interferometric synthetic aperture radar compares radar images to measure surface displacement."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A satellite-based positioning system used to measure precise changes in a volcano's position is ___.",
+      "answer": "Global Positioning System",
+      "explanation": "Continuous GPS stations can detect inflation, deflation, and other ground movements."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An instrument that measures changes in the length or deformation of the ground is a ___.",
+      "answer": "Strainmeter",
+      "explanation": "Strainmeters detect small changes in ground strain that may accompany subsurface pressure changes."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A method that measures volcanic gas sulfur dioxide using ultraviolet light is ___.",
+      "answer": "DOAS",
+      "explanation": "Differential optical absorption spectroscopy estimates gas concentrations along an optical path."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A portable ultraviolet instrument commonly used to measure volcanic sulfur dioxide emissions is a ___.",
+      "answer": "FlySpec",
+      "explanation": "FlySpec instruments use UV spectrometry to estimate SO2 emission rates."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The change in elevation or shape of a volcano's surface is ground ___.",
+      "answer": "Ground deformation",
+      "explanation": "Ground deformation may reflect magma intrusion, hydrothermal pressure changes, or tectonic motion."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The systematic collection of seismic, gas, deformation, and thermal data is volcano ___.",
+      "answer": "Volcano monitoring",
+      "explanation": "Monitoring combines multiple data streams; no single measurement predicts every eruption."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The numerical scale commonly used to describe the size of explosive volcanic eruptions is the ___.",
+      "answer": "Volcanic Explosivity Index",
+      "explanation": "The VEI classifies explosive eruptions using criteria including tephra volume and plume height."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A long-lasting, large-volume volcanic eruption that releases enormous quantities of magma is sometimes called a ___.",
+      "answer": "Supereruption",
+      "explanation": "The term is informal and commonly associated with eruptions of roughly 1,000 cubic kilometers of erupted material or more."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic system that erupts only once or over a short period from a particular vent is described as ___.",
+      "answer": "Monogenetic",
+      "explanation": "Monogenetic volcanic fields contain many vents, each with a limited eruptive lifespan."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic system capable of repeated eruptions over a long period is described as ___.",
+      "answer": "Polygenetic",
+      "explanation": "Polygenetic volcanoes commonly reuse a central or persistent volcanic system."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A shallow subsurface body of molten or partially molten rock beneath a volcano is a magma ___.",
+      "answer": "Magma reservoir",
+      "explanation": "Magma reservoirs are storage regions that may contain melt, crystals, and gas."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, irregular intrusive body formed when magma solidifies deep in the crust is a ___.",
+      "answer": "Batholith",
+      "explanation": "Batholiths are very large intrusive igneous bodies, commonly exposed after erosion."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A smaller, roughly circular intrusive igneous body is a ___.",
+      "answer": "Stock",
+      "explanation": "Stocks are intrusive bodies similar to batholiths but smaller in exposed area."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, lens-shaped intrusion that arches overlying strata upward is a ___.",
+      "answer": "Laccolith",
+      "explanation": "Laccoliths form when magma intrudes between layers and domes the overlying rocks."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic depression formed by explosive interaction between magma and groundwater, often with a surrounding low rim, is a ___.",
+      "answer": "Maar",
+      "explanation": "Maars commonly form broad craters that may later fill with water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small volcanic cone built from loose fragments deposited around a vent is a pyroclastic ___.",
+      "answer": "Pyroclastic cone",
+      "explanation": "Pyroclastic cones are constructed mainly from fragmented eruptive material."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A low, broad volcanic cone formed mainly by repeated small-scale explosive activity in shallow water is a ___.",
+      "answer": "Tuff cone",
+      "explanation": "Tuff cones are built from wet, fine-grained pyroclastic deposits around a maar-like crater."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cone formed where lava enters water and fragments explosively is a littoral ___.",
+      "answer": "Littoral cone",
+      "explanation": "Littoral cones can form when lava flows into the sea and interacts explosively with water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A mound of pillow-shaped basalt formed by underwater eruptions is a pillow-lava ___.",
+      "answer": "Pillow mound",
+      "explanation": "Pillow lava accumulates as bulbous lobes when lava erupts underwater."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Rounded, tube-like lobes of basalt formed during underwater or subglacial eruption are ___.",
+      "answer": "Pillow lava",
+      "explanation": "Pillow lava forms when molten basalt is rapidly chilled by water."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A smooth, ropy surface texture typical of fluid basaltic lava is called ___.",
+      "answer": "Pāhoehoe",
+      "explanation": "Pāhoehoe develops when relatively fluid lava moves in a smooth or ropy manner."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rough, jagged surface texture of basaltic lava made of clinkery fragments is called ___.",
+      "answer": "ʻAʻā",
+      "explanation": "ʻAʻā is a blocky, rubbly lava surface that forms as the crust breaks during flow."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rapidly moving, incandescent jet of molten lava thrown into the air is a lava ___.",
+      "answer": "Lava fountain",
+      "explanation": "Lava fountains are produced by expanding gas bubbles and can feed lava flows."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pond of molten lava contained within a volcanic crater or vent is a lava ___.",
+      "answer": "Lava lake",
+      "explanation": "Lava lakes may circulate, rise, fall, or crust over as conditions change."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A steep-sided mound of solidified lava formed by repeated extrusion at a vent is a lava ___.",
+      "answer": "Lava spine",
+      "explanation": "A lava spine is a steep, coherent mass of viscous lava pushed upward from a vent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small mound or ridge formed when a lava flow's crust is pushed upward by continued movement beneath it is a ___.",
+      "answer": "Tumulus",
+      "explanation": "Tumuli form as pressurized lava inflates and deforms the solidifying crust."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A steep cliff or escarpment on a volcanic slope, often formed by lava-flow margins, is a ___.",
+      "answer": "Pali",
+      "explanation": "Pali is a Hawaiian term for a steep slope, cliff, or precipice."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A deposit of hot volcanic fragments that weld together while still hot is an ___.",
+      "answer": "Ignimbrite",
+      "explanation": "Ignimbrites commonly form from deposits of pyroclastic density currents, especially pumice-rich flows."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A compacted, welded deposit of volcanic ash and pumice from a pyroclastic density current is a welded ___.",
+      "answer": "Welded tuff",
+      "explanation": "Hot pyroclasts can deform and fuse after deposition, producing welded tuff."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A deposit of volcanic fragments transported and laid down by water is a ___.",
+      "answer": "Volcaniclastic sediment",
+      "explanation": "Volcaniclastic sediments contain volcanic material reworked by water, wind, or gravity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which volcanic particles are transported and redeposited by rivers or rain is ___.",
+      "answer": "Reworking",
+      "explanation": "Reworking redistributes primary volcanic deposits after the eruption."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A blanket-like deposit formed when airborne tephra settles from an eruption plume is tephra ___.",
+      "answer": "Tephra fall",
+      "explanation": "Tephra-fall deposits commonly become thinner and finer with distance from the vent."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A map line connecting locations with equal thickness of an ash or tephra deposit is an ___.",
+      "answer": "Isopach",
+      "explanation": "Isopachs are used to represent deposit thickness on maps."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic deposit consisting of fragments that fell ballistically near the vent is a ballistic ___.",
+      "answer": "Ballistic deposit",
+      "explanation": "Large blocks and bombs follow ballistic trajectories and commonly accumulate near vents."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fine-grained volcanic material that can irritate lungs and damage machinery is volcanic ___.",
+      "answer": "Ash particles",
+      "explanation": "Ash particles are hard, abrasive fragments of glass, crystals, and rock."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which a volcano releases heat through hot ground, steam, and heated water is geothermal ___.",
+      "answer": "Geothermal activity",
+      "explanation": "Geothermal activity reflects heat transfer from hot rocks and fluids beneath the surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A natural hot spring heated by volcanic or geothermal processes is a ___.",
+      "answer": "Hot spring",
+      "explanation": "Hot springs occur where groundwater is heated underground and rises to the surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A pool of hot, acidic water in a volcanic crater is a volcanic ___.",
+      "answer": "Crater lake",
+      "explanation": "Crater lakes may be acidic or near-neutral depending on water balance and gas input."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A surface opening that periodically ejects hot water and steam is a ___.",
+      "answer": "Geyser",
+      "explanation": "Geysers erupt when heated groundwater is expelled through a constricted plumbing system."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A hot, acidic steam vent or mud pool associated with hydrothermal alteration is a ___.",
+      "answer": "Fumarolic field",
+      "explanation": "Fumarolic fields contain multiple gas vents and altered ground."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The alteration of rock by hot, chemically active fluids is hydrothermal ___.",
+      "answer": "Hydrothermal alteration",
+      "explanation": "Hydrothermal fluids change primary minerals and can form clay and silica minerals."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An explosive event caused by rapid heating of groundwater or hydrothermal fluids is a hydrothermal ___.",
+      "answer": "Hydrothermal explosion",
+      "explanation": "Hydrothermal explosions can occur without fresh magma reaching the surface."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A mineral deposit precipitated from hot spring water, often around vents, is ___.",
+      "answer": "Sinter",
+      "explanation": "Siliceous sinter commonly forms when silica-rich hot spring water cools and loses dissolved silica."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The acidity or alkalinity of a solution is measured by its ___.",
+      "answer": "pH",
+      "explanation": "pH is a logarithmic measure of hydrogen-ion activity."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The transfer of heat from magma or hot rock to surrounding material is thermal ___.",
+      "answer": "Heat transfer",
+      "explanation": "Heat transfer drives melting, hydrothermal circulation, and changes in volcanic systems."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A circular or ring-shaped fracture system around a collapsing caldera is a ring ___.",
+      "answer": "Ring fault",
+      "explanation": "Ring faults can accommodate caldera subsidence and may host eruptive vents."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The upward movement of a caldera floor after collapse is called resurgence; the uplifted feature is a resurgent ___.",
+      "answer": "Resurgent dome",
+      "explanation": "Resurgent domes form when a caldera floor rises due to renewed magmatic or hydrothermal pressure."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A depression or moat-like low area between a resurgent dome and caldera wall is a caldera ___.",
+      "answer": "Moat",
+      "explanation": "A moat may form around a resurgent dome within a caldera."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A chain of volcanoes formed above a subduction zone is a volcanic ___.",
+      "answer": "Volcanic arc",
+      "explanation": "Volcanic arcs develop above descending slabs where water-bearing processes promote mantle melting."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A depression on the seafloor formed at a convergent plate boundary is an oceanic ___.",
+      "answer": "Trench",
+      "explanation": "Oceanic trenches mark zones where one plate bends and descends beneath another."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic mountain built on the ocean floor is a submarine ___.",
+      "answer": "Submarine volcano",
+      "explanation": "Submarine volcanoes erupt beneath the ocean and may build seamounts or islands."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An underwater volcanic mountain that does not reach sea level is a ___.",
+      "answer": "Seamount",
+      "explanation": "Seamounts are submarine volcanic edifices rising from the seafloor."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A flat-topped seamount shaped by wave erosion when it was near sea level is a ___.",
+      "answer": "Guyot",
+      "explanation": "Guyots are submerged, flat-topped volcanic mountains."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcanic island that forms when a submarine volcano grows above sea level is an oceanic ___.",
+      "answer": "Volcanic island",
+      "explanation": "Volcanic islands can form at hotspots, arcs, or spreading centers."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of tectonic plates away from one another occurs at a ___.",
+      "answer": "Divergent boundary",
+      "explanation": "Divergent boundaries create new crust as plates separate and mantle material rises."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of tectonic plates toward one another occurs at a ___.",
+      "answer": "Convergent boundary",
+      "explanation": "Convergent boundaries may involve subduction or continental collision."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A boundary where two tectonic plates slide horizontally past one another is a ___.",
+      "answer": "Transform boundary",
+      "explanation": "Transform boundaries accommodate lateral motion and are not typically major sites of volcanism."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The slow circulation of solid mantle material driven by heat is mantle ___.",
+      "answer": "Mantle convection",
+      "explanation": "Mantle convection contributes to plate motion and transports heat within Earth."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rigid outer shell of Earth, comprising crust and uppermost mantle, is the ___.",
+      "answer": "Lithosphere",
+      "explanation": "The lithosphere is broken into tectonic plates."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mechanically weaker layer beneath the lithosphere is the ___.",
+      "answer": "Asthenosphere",
+      "explanation": "The asthenosphere deforms over geologic time and underlies tectonic plates."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The outermost solid chemical layer of Earth is the ___.",
+      "answer": "Crust",
+      "explanation": "Earth's crust includes oceanic and continental types."
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The thick rocky layer between Earth's crust and core is the ___.",
+      "answer": "Mantle",
+      "explanation": "The mantle is mostly solid but can flow slowly over geologic timescales."
+    }
+  ]
+}
