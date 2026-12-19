@@ -1,0 +1,53 @@
+Earth Science
+│
+├── Geology  (solid Earth — rocks, minerals, processes)
+│   ├── Mineralogy          (minerals: composition, structure, properties)
+│   ├── Petrology           (rocks: how they form and change)
+│   │   ├── Igneous petrology       (from magma/lava)
+│   │   ├── Sedimentary petrology   (from compacted sediment)
+│   │   └── Metamorphic petrology   (reshaped by heat/pressure)
+│   ├── Paleontology        (fossils and ancient life)
+│   │   ├── Paleobotany             (ancient plants)
+│   │   ├── Paleozoology            (ancient animals)
+│   │   ├── Micropaleontology       (microscopic fossils)
+│   │   └── Palynology              (pollen and spores)
+│   ├── Stratigraphy        (rock layers and their order in time)
+│   ├── Structural Geology  (folds, faults, how rock deforms)
+│   ├── Volcanology         (volcanoes and magma systems)
+│   ├── Seismology          (earthquakes and Earth's interior)
+│   ├── Geomorphology       (landforms and surface processes)
+│   ├── Geochemistry        (chemistry of rocks, minerals, fluids)
+│   ├── Economic Geology    (ore, oil, gas, other resources)
+│   └── Hydrogeology        (groundwater)
+│
+├── Meteorology  (the atmosphere — weather and climate)
+│   ├── Synoptic Meteorology    (day-to-day weather systems)
+│   ├── Dynamic Meteorology     (atmospheric physics and motion)
+│   ├── Physical Meteorology    (clouds, precipitation, radiation)
+│   ├── Climatology             (long-term weather patterns)
+│   │   ├── Paleoclimatology           (ancient climates)
+│   │   └── Applied Climatology        (urban, agricultural, etc.)
+│   ├── Aeronomy                (upper atmosphere — ionosphere, etc.)
+│   └── Hydrometeorology        (water cycle in the atmosphere)
+│
+├── Oceanography  (the oceans)
+│   ├── Physical Oceanography    (currents, waves, tides, temperature)
+│   ├── Chemical Oceanography    (seawater composition, cycles)
+│   ├── Biological Oceanography  (marine ecosystems, plankton to whales)
+│   └── Marine Geology           (seafloor, sediments, plate boundaries)
+│
+└── Astronomy / Space Science  (Earth in its cosmic context)
+    ├── Planetary Science   (planets, moons, asteroids, comets)
+    ├── Astrophysics        (physics of stars and radiation)
+    ├── Cosmology           (universe as a whole)
+    ├── Stellar Astronomy   (stars, lifecycles)
+    └── Galactic Astronomy  (galaxies and their structure)
+
+A note on the edges
+
+A few fields sit at the crossroads and get placed differently depending on who's drawing the diagram:
+
+Hydrology — study of all water on Earth. Often treated as a fifth branch. Sub-fields: potamology (rivers), limnology (lakes), glaciology (ice/glaciers), hydrogeology (groundwater — often lives under Geology too).
+Environmental Science — draws from all four branches plus biology and chemistry. More of an integrative umbrella than a pure branch.
+Physical Geography — overlaps heavily with geomorphology and climatology; sometimes grouped with geography instead of earth science.
+Soil Science / Pedology — usually under Geology, sometimes its own thing.
