@@ -1,0 +1,905 @@
+{
+  "category": "Environmental Science (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scientific study of the interactions between organisms and their environment.",
+      "explanation": "Ecology is the branch of biology that deals with the relations of organisms to one another and to their physical surroundings.",
+      "answer": "Ecology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A community of living organisms interacting with their non-living environment.",
+      "explanation": "An ecosystem includes all the biotic (living) and abiotic (non-living) components in a specific area.",
+      "answer": "Ecosystem"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variety of life in the world or in a particular habitat or ecosystem.",
+      "explanation": "Biodiversity includes variation within species, between species, and among ecosystems.",
+      "answer": "Biodiversity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which plants and other organisms convert light energy into chemical energy.",
+      "explanation": "Photosynthesis is the primary process by which energy enters the food chain from the sun.",
+      "answer": "Photosynthesis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The variety of life within a single species.",
+      "explanation": "Genetic diversity is the total number of genetic characteristics in the genetic makeup of a species.",
+      "answer": "Genetic Diversity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A relationship where two different species live in close physical association.",
+      "explanation": "Symbiosis describes a close, often long-term interaction between two different biological species.",
+      "answer": "Symbiosis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A symbiotic relationship where one organism benefits and the other is neither helped nor harmed.",
+      "explanation": "Commensalism is a type of symbiosis where one species benefits and the other remains unaffected.",
+      "answer": "Commensalism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A symbiotic relationship where both organisms benefit from the interaction.",
+      "explanation": "Mutualism is an interaction where both species involved receive benefits, such as food or protection.",
+      "answer": "Mutualism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A symbiotic relationship where one organism benefits at the expense of the other.",
+      "explanation": "Parasitism involves one organism (the parasite) living on or in another organism (the host) and causing it harm.",
+      "answer": "Parasitism"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branch of ecology concerned with populations of a species and their changes over time.",
+      "explanation": "Population ecology examines abundance and distribution.",
+      "answer": "Population Ecology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which a community of organisms eventually replaces a previous community.",
+      "explanation": "Ecological succession is the gradual process by which ecosystems change and develop over time.",
+      "answer": "Ecological Succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Succession that begins on a newly exposed surface lacking developed soil.",
+      "explanation": "Primary succession occurs on surfaces such as newly exposed rock.",
+      "answer": "Primary Succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Succession following a disturbance where soil remains.",
+      "explanation": "Secondary succession can follow a fire or abandoned farming.",
+      "answer": "Secondary Succession"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The maximum population size that an environment can sustain indefinitely.",
+      "explanation": "Carrying capacity is determined by the available resources like food, water, and space.",
+      "answer": "Carrying Capacity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A group of individuals of the same species living in a specific geographic area.",
+      "explanation": "A population consists of members of one species in an area at a given time.",
+      "answer": "Population"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conditions, resources, and interactions that define a species’ ecological role.",
+      "explanation": "A niche includes how a species uses resources and interacts with its environment.",
+      "answer": "Ecological Niche"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that makes organic compounds from inorganic carbon using light or chemical energy.",
+      "explanation": "Autotrophs use photosynthesis or chemosynthesis.",
+      "answer": "Autotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that obtains carbon from organic compounds.",
+      "explanation": "Heterotrophs depend on organic matter produced by other organisms.",
+      "answer": "Heterotroph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An organism that chemically breaks down dead organic matter and releases nutrients.",
+      "explanation": "Fungi and bacteria are common decomposers.",
+      "answer": "Decomposer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An animal that eats only plants.",
+      "explanation": "Herbivores are primary consumers that derive energy from vegetation.",
+      "answer": "Herbivore"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An animal that eats only other animals.",
+      "explanation": "Carnivores are secondary or tertiary consumers in a food web.",
+      "answer": "Carnivore"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An animal that eats both plants and animals.",
+      "explanation": "Omnivores have a diverse diet including both plant and animal matter.",
+      "answer": "Omnivore"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A sequence of who eats whom in an ecosystem.",
+      "explanation": "A food chain shows the flow of energy from one organism to the next.",
+      "answer": "Food Chain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A network of interconnected food chains.",
+      "explanation": "Food webs are more realistic representations of the complex feeding relationships in an ecosystem.",
+      "answer": "Food Web"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The position of an organism in a food chain.",
+      "explanation": "Trophic levels represent the position of an organism in a food chain, with producers at the bottom.",
+      "answer": "Trophic Level"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large area of land with distinct vegetation, soil, climate, and wildlife.",
+      "explanation": "Biomes are large-scale geographical areas, such as rainforests, deserts, or tundras.",
+      "answer": "Biome"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A tropical forest biome with high rainfall and warm temperatures year-round.",
+      "explanation": "Tropical rainforests are biodiversity hotspots with high year-round temperatures.",
+      "answer": "Tropical Rainforest"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A biome with very low annual precipitation and sparse vegetation.",
+      "explanation": "Deserts are defined by their arid conditions and specialized flora and fauna.",
+      "answer": "Desert"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A biome with extremely cold temperatures and little to no trees.",
+      "explanation": "Arctic tundra has a short growing season and often has permafrost.",
+      "answer": "Tundra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A biome dominated by coniferous trees, often in cooler climates.",
+      "explanation": "Taiga, or boreal forests, are some of the largest terrestrial biomes.",
+      "answer": "Taiga"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of moving from one habitat to another to find food, water, or mates.",
+      "explanation": "Migration is a common survival strategy for many species, like wildebeests or birds.",
+      "answer": "Migration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species facing a very high risk of extinction in the wild under IUCN criteria.",
+      "explanation": "Endangered is an IUCN threatened category.",
+      "answer": "Endangered Species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of individuals per unit area or volume.",
+      "explanation": "Population density measures how crowded a population is.",
+      "answer": "Population Density"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the physical, chemical, and biological components of the environment.",
+      "explanation": "Environmental science is an interdisciplinary field aimed at solving environmental problems.",
+      "answer": "Environmental Science"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A substance or form of energy that can cause environmental harm at sufficient levels.",
+      "explanation": "Pollutants include chemicals, noise, and excess heat.",
+      "answer": "Pollutant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The long-term rise in Earth’s average surface temperature.",
+      "explanation": "Recent global warming is primarily driven by human greenhouse gas emissions.",
+      "answer": "Global Warming"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Gases that absorb and emit infrared radiation in the atmosphere.",
+      "explanation": "Carbon dioxide, methane, and water vapor are examples.",
+      "answer": "Greenhouse Gases"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The depletion of the ozone layer by man-made chemicals.",
+      "explanation": "Ozone depletion allows more UV radiation to reach the Earth's surface.",
+      "answer": "Ozone Depletion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The practice of using resources in a way that meets current needs without compromising future generations.",
+      "explanation": "Sustainable development is the core principle of modern environmental policy.",
+      "answer": "Sustainable Development"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The destruction of forests and natural habitats to make room for agriculture or urban sprawl.",
+      "explanation": "Deforestation is a major driver of biodiversity loss and climate change.",
+      "answer": "Deforestation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The release of harmful substances into the air.",
+      "explanation": "Air pollution can cause respiratory diseases and acid rain.",
+      "answer": "Air Pollution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The contamination of water bodies by chemicals, waste, or microorganisms.",
+      "explanation": "Water pollution affects aquatic life and human drinking supplies.",
+      "answer": "Water Pollution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The presence of harmful substances in soil.",
+      "explanation": "Soil pollution can impair soil functions and contaminate food.",
+      "answer": "Soil Pollution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of breaking down waste materials into new products.",
+      "explanation": "Recycling helps reduce the need for raw materials and decreases landfill waste.",
+      "answer": "Recycling"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The decomposition of organic waste into nutrient-rich fertilizer.",
+      "explanation": "Composting produces a stable organic soil amendment through managed decomposition.",
+      "answer": "Composting"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Nonrenewable fuels formed from ancient organic matter over geological time.",
+      "explanation": "Coal, petroleum, and natural gas are fossil fuels.",
+      "answer": "Fossil Fuels"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Energy derived from sources that are naturally replenished at a rate equal to or faster than they are consumed.",
+      "explanation": "Renewable energy includes solar, wind, hydro, and geothermal power.",
+      "answer": "Renewable Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Energy generated by capturing the heat from the Earth's interior.",
+      "explanation": "Geothermal energy is a clean, renewable source of power.",
+      "answer": "Geothermal Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Energy produced by the movement of air.",
+      "explanation": "Wind turbines are a common technology for capturing wind energy.",
+      "answer": "Wind Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The controlled burning of waste at high temperatures.",
+      "explanation": "Incineration reduces waste volume but produces emissions.",
+      "answer": "Incineration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A waste disposal method where trash is buried in large pits.",
+      "explanation": "Landfills are often sites for leachate and methane production.",
+      "answer": "Landfill"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Electricity generated using the energy of moving water.",
+      "explanation": "Hydroelectric power often uses turbines driven by water.",
+      "answer": "Hydroelectric Power"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The accumulation of toxic substances in the bodies of organisms.",
+      "explanation": "Bioaccumulation occurs when an organism takes in more of a substance than it can excrete.",
+      "answer": "Bioaccumulation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The increase in concentration of a substance as it moves up the food chain.",
+      "explanation": "Biomagnification causes top predators (like eagles or sharks) to have the highest toxin levels.",
+      "answer": "Biomagnification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A substance or mixture used to prevent, destroy, or control pests.",
+      "explanation": "Pesticides include insecticides, herbicides, and fungicides.",
+      "answer": "Pesticide"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The practice of using land for agriculture that preserves the soil and environment.",
+      "explanation": "Sustainable agriculture aims to produce food while maintaining ecological health.",
+      "answer": "Sustainable Agriculture"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cycle of water moving from the Earth's surface to the atmosphere and back.",
+      "explanation": "The water cycle involves evaporation, condensation, and precipitation.",
+      "answer": "Water Cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of water vapor changing into liquid water.",
+      "explanation": "Condensation is necessary for cloud formation and precipitation.",
+      "answer": "Condensation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The direct change of water vapor into ice.",
+      "explanation": "Deposition is the reverse of sublimation.",
+      "answer": "Deposition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, permanent body of salt water.",
+      "explanation": "Oceans cover about 71 percent of Earth’s surface.",
+      "answer": "Ocean"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water that flows over the land surface into streams or other water bodies.",
+      "explanation": "Surface runoff occurs when water flows across land.",
+      "answer": "Runoff"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The underground layer of water-bearing rock or sediment.",
+      "explanation": "Aquifers are critical sources of groundwater for humans and plants.",
+      "answer": "Aquifer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The entry of water from the ground surface into soil.",
+      "explanation": "Infiltration can contribute to groundwater recharge.",
+      "answer": "Infiltration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, inland body of water surrounded by land.",
+      "explanation": "Lakes are often formed by glaciers, rivers, or tectonic activity.",
+      "answer": "Lake"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of atmospheric nitrogen into biologically available nitrogen compounds.",
+      "explanation": "Certain microorganisms convert nitrogen gas into ammonia.",
+      "answer": "Nitrogen Fixation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process where bacteria convert ammonia into nitrates.",
+      "explanation": "Nitrification is a key step in the nitrogen cycle.",
+      "answer": "Nitrification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process where bacteria convert nitrates back into nitrogen gas.",
+      "explanation": "Denitrification completes the nitrogen cycle.",
+      "answer": "Denitrification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cycle by which carbon moves between the atmosphere, land, and oceans.",
+      "explanation": "The carbon cycle regulates the Earth's temperature and supports life.",
+      "answer": "Carbon Cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large area of land covered mostly with trees and other vegetation.",
+      "explanation": "Forests act as carbon sinks and provide habitats for millions of species.",
+      "answer": "Forest"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The removal and transport of soil or rock by wind, water, ice, or gravity.",
+      "explanation": "Erosion transports material from one place to another.",
+      "answer": "Erosion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Nutrient enrichment of water that can stimulate excessive algal growth.",
+      "explanation": "Eutrophication can lead to oxygen depletion.",
+      "answer": "Eutrophication"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An area of water with oxygen levels too low to support most aquatic animals.",
+      "explanation": "Hypoxia or 'dead zones' occur when oxygen levels are too low to support fish.",
+      "answer": "Aquatic Dead Zone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species that is only found in a specific geographic area.",
+      "explanation": "An endemic species is native to and restricted to a particular region.",
+      "answer": "Endemic Species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The practice of preserving habitats for wildlife.",
+      "explanation": "Conservation aims to protect the natural world from human destruction.",
+      "answer": "Conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An area of land managed for the conservation of wildlife and natural resources.",
+      "explanation": "National parks and nature reserves are key tools for biodiversity protection.",
+      "answer": "Protected Area"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of producing energy from the sun's rays.",
+      "explanation": "Solar panels convert sunlight into electricity or heat.",
+      "answer": "Solar Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A farming system following standards that restrict most synthetic fertilizers and pesticides.",
+      "explanation": "Organic farming uses approved practices and inputs.",
+      "answer": "Organic Farming"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degradation of land due to human activity or natural processes.",
+      "explanation": "Degradation reduces the ability of land to support life and produce food.",
+      "answer": "Land Degradation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A measurement of the acidity or alkalinity of a liquid.",
+      "explanation": "pH levels are crucial for aquatic life; most fish prefer slightly alkaline water.",
+      "answer": "pH"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A mixture of tiny solid particles and liquid droplets suspended in air.",
+      "explanation": "Particulate matter includes airborne dust and soot.",
+      "answer": "Particulate Matter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of converting waste into usable energy.",
+      "explanation": "Waste-to-energy (WtE) is a method of treating municipal solid waste.",
+      "answer": "Waste-to-Energy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large-scale forest fire that destroys the forest and kills many organisms.",
+      "explanation": "Wildfires can be natural or human-caused and have massive ecological impacts.",
+      "answer": "Wildfire"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A type of fossil fuel that is the most carbon-intensive.",
+      "explanation": "Coal is typically burned for electricity and is a major source of CO2.",
+      "answer": "Coal"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The element whose diatomic gas makes up about 78 percent of dry air.",
+      "explanation": "Nitrogen gas is the most abundant component of dry air.",
+      "answer": "Nitrogen"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The element whose diatomic gas makes up about 21 percent of dry air.",
+      "explanation": "Oxygen supports aerobic respiration.",
+      "answer": "Oxygen"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The downward movement of water through soil and porous rock.",
+      "explanation": "Percolation occurs after water infiltrates the surface.",
+      "answer": "Percolation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the Earth's physical structure and substance.",
+      "explanation": "Geology helps us understand landforms and mineral resources.",
+      "answer": "Geology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the Earth's oceans and marine life.",
+      "explanation": "Oceanography includes the study of currents, tides, and marine biology.",
+      "answer": "Oceanography"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scientific study of weather and atmospheric processes.",
+      "explanation": "Meteorology examines weather systems and forecasting.",
+      "answer": "Meteorology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A non-renewable energy source found in the Earth's crust.",
+      "explanation": "Natural gas is often extracted from underground deposits.",
+      "answer": "Natural Gas"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Establishing forest on land that has not recently been forested.",
+      "explanation": "Afforestation differs from reforestation of recently forested land.",
+      "answer": "Afforestation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Thermal decomposition of material in the absence or near absence of oxygen.",
+      "explanation": "Pyrolysis can convert wood into charcoal.",
+      "answer": "Pyrolysis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the interactions between humans and the environment.",
+      "explanation": "Environmental science often explores the sociology and politics of nature.",
+      "answer": "Human Ecology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large-scale change in the Earth's climate over a long period.",
+      "explanation": "Climate change refers to long-term shifts in temperature and precipitation.",
+      "answer": "Climate Change"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conversion of liquid water into water vapor at its surface.",
+      "explanation": "Evaporation transfers water into the atmosphere.",
+      "answer": "Evaporation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the distribution of life on Earth.",
+      "explanation": "Biogeography explores why certain species live in certain places.",
+      "answer": "Biogeography"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The removal of contaminants from water to improve its quality.",
+      "explanation": "Water treatment uses physical, chemical, or biological methods.",
+      "answer": "Water Treatment"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of changes in population size and composition over time.",
+      "explanation": "Population dynamics considers births, deaths, and migration.",
+      "answer": "Population Dynamics"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Pollutants released into the environment by industrial activities.",
+      "explanation": "Industrial emissions may include gases and particles.",
+      "answer": "Industrial Emissions"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fraction of energy transferred from one trophic level to the next.",
+      "explanation": "It is commonly expressed as a percentage and varies among ecosystems.",
+      "answer": "Trophic Efficiency"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total rate of energy fixation by primary producers before respiration losses.",
+      "explanation": "Subtracting producer respiration gives net primary productivity.",
+      "answer": "Gross Primary Productivity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Gross primary productivity minus energy used in producer respiration.",
+      "explanation": "It represents new biomass production available to consumers and other processes.",
+      "answer": "Net Primary Productivity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The number of different species in a defined area.",
+      "explanation": "Richness is one component of biodiversity.",
+      "answer": "Species Richness"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degree to which individuals are distributed equally among species.",
+      "explanation": "Evenness complements species richness in biodiversity measures.",
+      "answer": "Species Evenness"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A species with a disproportionately large ecological effect relative to its abundance.",
+      "explanation": "Its removal can substantially alter a community.",
+      "answer": "Keystone Species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A nonnative species whose introduction and spread cause or threaten harm.",
+      "explanation": "Not every nonnative species is invasive.",
+      "answer": "Invasive Species"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of a continuous habitat into smaller, separated patches.",
+      "explanation": "Fragmentation can restrict movement between populations.",
+      "answer": "Habitat Fragmentation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A transition zone between two ecological communities.",
+      "explanation": "An ecotone may contain species from both neighboring communities.",
+      "answer": "Ecotone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A resource or condition that restricts population growth or distribution.",
+      "explanation": "Food, water, and temperature can be limiting factors.",
+      "answer": "Limiting Factor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Population growth at a constant per-capita rate under ideal conditions.",
+      "explanation": "It produces a J-shaped growth curve.",
+      "answer": "Exponential Growth"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Population growth that slows as the population approaches carrying capacity.",
+      "explanation": "The simple logistic model produces an S-shaped curve.",
+      "answer": "Logistic Growth"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The permanent disappearance of a species worldwide.",
+      "explanation": "A species is extinct when no living individuals remain.",
+      "answer": "Extinction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The disappearance of a species from a particular area while it survives elsewhere.",
+      "explanation": "Extirpation is also called local extinction.",
+      "answer": "Extirpation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protection of species in their natural habitats.",
+      "explanation": "Protected areas are one example of in situ conservation.",
+      "answer": "In Situ Conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The conservation of species outside their natural habitats.",
+      "explanation": "Seed banks and captive breeding can support ex situ conservation.",
+      "answer": "Ex Situ Conservation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A reservoir or process that absorbs more carbon than it releases.",
+      "explanation": "Growing forests can act as carbon sinks.",
+      "answer": "Carbon Sink"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The long-term decrease in ocean pH, largely caused by absorption of atmospheric carbon dioxide.",
+      "explanation": "Dissolved carbon dioxide changes seawater carbonate chemistry.",
+      "answer": "Ocean Acidification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rapid increase in the abundance of algae or cyanobacteria in water.",
+      "explanation": "Some blooms produce toxins or deplete dissolved oxygen.",
+      "answer": "Algal Bloom"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A condition in which dissolved oxygen is low.",
+      "explanation": "Aquatic hypoxia can stress or kill oxygen-dependent organisms.",
+      "answer": "Hypoxia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The oxygen gas dissolved in water.",
+      "explanation": "Aquatic animals often depend on dissolved oxygen for respiration.",
+      "answer": "Dissolved Oxygen"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The oxygen consumed by microorganisms while decomposing organic matter under specified conditions.",
+      "explanation": "High BOD can indicate organic pollution.",
+      "answer": "Biochemical Oxygen Demand"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Precipitation made unusually acidic by atmospheric pollutants.",
+      "explanation": "Sulfur and nitrogen compounds can form acids in the atmosphere.",
+      "answer": "Acid Rain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A polluted atmospheric haze that can contain ozone and particles.",
+      "explanation": "Photochemical smog forms through reactions involving sunlight and pollutants.",
+      "answer": "Smog"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The lowest major layer of Earth’s atmosphere, where most weather occurs.",
+      "explanation": "Most atmospheric water vapor is found in the troposphere.",
+      "answer": "Troposphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The atmospheric layer above the troposphere containing most atmospheric ozone.",
+      "explanation": "Ozone absorbs much of the Sun’s harmful ultraviolet radiation.",
+      "answer": "Stratosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The region of the stratosphere with relatively high ozone concentrations.",
+      "explanation": "It helps shield Earth from ultraviolet radiation.",
+      "answer": "Ozone Layer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fraction of incoming radiation reflected by a surface.",
+      "explanation": "Snow generally has a higher albedo than dark soil.",
+      "answer": "Albedo"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An urban area that is warmer than surrounding less-developed areas.",
+      "explanation": "Built surfaces and reduced vegetation contribute to this effect.",
+      "answer": "Urban Heat Island"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Actions that reduce greenhouse gas emissions or enhance removals.",
+      "explanation": "Renewable power can contribute to climate mitigation.",
+      "answer": "Climate Mitigation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Adjustments that reduce harm or take advantage of opportunities from climate change.",
+      "explanation": "Flood defenses are an example of adaptation.",
+      "answer": "Climate Adaptation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total greenhouse gas emissions associated with an activity, person, or product.",
+      "explanation": "It is commonly expressed in carbon dioxide equivalents.",
+      "answer": "Carbon Footprint"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An economic model that aims to keep products and materials in use and reduce waste.",
+      "explanation": "Repair, reuse, and recycling support circularity.",
+      "answer": "Circular Economy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A process for evaluating the likely environmental effects of a proposed project.",
+      "explanation": "It informs decisions before a project is approved.",
+      "answer": "Environmental Impact Assessment"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fair treatment and meaningful involvement of people in environmental decisions.",
+      "explanation": "It addresses unequal exposure to environmental harms.",
+      "answer": "Environmental Justice"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The land area that drains to a common outlet.",
+      "explanation": "Rain falling within a watershed flows toward a shared receiving water body.",
+      "answer": "Watershed"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water found in saturated spaces beneath Earth’s surface.",
+      "explanation": "Groundwater is stored in and moves through aquifers.",
+      "answer": "Groundwater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The release of water vapor from plants, mainly through leaf stomata.",
+      "explanation": "Transpiration is a component of evapotranspiration.",
+      "answer": "Transpiration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The combined transfer of water to the atmosphere through evaporation and plant transpiration.",
+      "explanation": "It is a major component of the water cycle.",
+      "answer": "Evapotranspiration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Water falling from clouds as rain, snow, sleet, or hail.",
+      "explanation": "Precipitation returns atmospheric water to Earth’s surface.",
+      "answer": "Precipitation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The direct change of a solid into a gas.",
+      "explanation": "Ice can sublime without first melting.",
+      "answer": "Sublimation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "An area where water saturates or covers the soil for part or all of the year.",
+      "explanation": "Wetlands include marshes, swamps, and bogs.",
+      "answer": "Wetland"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A partly enclosed coastal water body where freshwater mixes with seawater.",
+      "explanation": "Estuaries provide habitat for many species.",
+      "answer": "Estuary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A salt-tolerant tree or shrub characteristic of tropical and subtropical coasts.",
+      "explanation": "Mangroves help stabilize shorelines and provide nursery habitat.",
+      "answer": "Mangrove"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The loss of symbiotic algae or their pigments from coral tissues.",
+      "explanation": "Heat stress is a major cause of coral bleaching.",
+      "answer": "Coral Bleaching"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A persistent directed movement of seawater.",
+      "explanation": "Currents redistribute heat and nutrients.",
+      "answer": "Ocean Current"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The concentration of dissolved salts in water.",
+      "explanation": "Seawater is much saltier than most freshwater.",
+      "answer": "Salinity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Land degradation in arid, semiarid, and dry subhumid areas resulting from various factors.",
+      "explanation": "Climate variations and human activities can contribute.",
+      "answer": "Desertification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A distinct layer of soil with characteristic properties.",
+      "explanation": "Soil profiles contain different horizons.",
+      "answer": "Soil Horizon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Relatively stable organic matter in soil formed through decomposition.",
+      "explanation": "Humus helps improve soil structure and water retention.",
+      "answer": "Humus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of phosphorus through rocks, soil, water, and organisms.",
+      "explanation": "It has no major gaseous phase under ordinary conditions.",
+      "answer": "Phosphorus Cycle"
+    }
+  ]
+}
