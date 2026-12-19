@@ -1,0 +1,1199 @@
+{
+  "category": "Geology (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the Earth's physical structure and substances, processes, and history is called ___.",
+      "explanation": "",
+      "answer": "Geology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The molten rock found beneath the Earth's surface is known as ___.",
+      "explanation": "",
+      "answer": "Magma"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Molten rock that reaches the surface of the Earth is called ___.",
+      "explanation": "",
+      "answer": "Lava"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which rocks are broken down into smaller particles by physical or chemical means is ___.",
+      "explanation": "",
+      "answer": "Weathering"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The transportation of weathered rocks and soil by water, wind, or ice is called ___.",
+      "explanation": "",
+      "answer": "Erosion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Rocks formed from the cooling and solidification of magma or lava are called ___ rocks.",
+      "explanation": "",
+      "answer": "Igneous"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Rocks formed from the accumulation and lithification of sediments are called ___ rocks.",
+      "explanation": "",
+      "answer": "Sedimentary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Rocks that have been changed by high heat and pressure are called ___ rocks.",
+      "explanation": "",
+      "answer": "Metamorphic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The hardest known natural mineral on Earth is ___.",
+      "explanation": "",
+      "answer": "Diamond"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The most abundant mineral in the Earth's crust is ___.",
+      "explanation": "",
+      "answer": "Feldspar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A break or fracture in the Earth's crust where significant movement has occurred is called a ___.",
+      "explanation": "",
+      "answer": "Fault"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of turning sediments into solid rock is known as ___.",
+      "explanation": "",
+      "answer": "Lithification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The point on the Earth's surface directly above where an earthquake originates is the ___.",
+      "explanation": "",
+      "answer": "Epicenter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The point inside the Earth where an earthquake originates is the ___.",
+      "explanation": "",
+      "answer": "Focus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, flat area of land that is raised above its surroundings by tectonic activity is a ___.",
+      "explanation": "",
+      "answer": "Plateau"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The outermost layer of the Earth is the ___.",
+      "explanation": "",
+      "answer": "Crust"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The semi-liquid layer of the Earth between the crust and the core is the ___.",
+      "explanation": "",
+      "answer": "Mantle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The innermost layer of the Earth, primarily made of iron and nickel, is the ___.",
+      "explanation": "",
+      "answer": "Core"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The theory that Earth's outer shell is divided into several plates that move over the mantle is ___.",
+      "explanation": "",
+      "answer": "Plate Tectonics"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary where two plates move away from each other is called a ___ boundary.",
+      "explanation": "",
+      "answer": "Divergent"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary where two plates move toward each other is called a ___ boundary.",
+      "explanation": "",
+      "answer": "Convergent"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The boundary where two plates slide past each other horizontally is called a ___ boundary.",
+      "explanation": "",
+      "answer": "Transform"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcano that is active and has erupted recently is called an ___ volcano.",
+      "explanation": "",
+      "answer": "Active"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcano that has not erupted for a long time but could erupt again is a ___ volcano.",
+      "explanation": "",
+      "answer": "Dormant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A volcano that is unlikely to erupt again is called an ___ volcano.",
+      "explanation": "",
+      "answer": "Extinct"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of chemical change in rocks caused by reaction with water or oxygen is ___.",
+      "explanation": "",
+      "answer": "Chemical Weathering"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of soil and rock from one place to another by water is called ___.",
+      "explanation": "",
+      "answer": "Water Erosion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of soil and rock from one place to another by wind is called ___.",
+      "explanation": "",
+      "answer": "Wind Erosion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of sediment settling out of water or air is called ___.",
+      "explanation": "",
+      "answer": "Deposition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rock that contains fossils is typically a ___ rock.",
+      "explanation": "",
+      "answer": "Sedimentary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The molten rock that forms obsidian is an ___ rock.",
+      "explanation": "",
+      "answer": "Igneous"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The metamorphic rock formed from limestone is ___.",
+      "explanation": "",
+      "answer": "Marble"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The metamorphic rock formed from shale is ___.",
+      "explanation": "",
+      "answer": "Slate"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The metamorphic rock formed from coal is ___.",
+      "explanation": "",
+      "answer": "Graphite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, curved structure of rock formed by the bending of layers is a ___.",
+      "explanation": "",
+      "answer": "Fold"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The theory that continents were once joined in a supercontinent is ___.",
+      "explanation": "",
+      "answer": "Continental Drift"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The supercontinent that existed about 250 million years ago is ___.",
+      "explanation": "",
+      "answer": "Pangaea"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The instrument used to measure the intensity of an earthquake is a ___.",
+      "explanation": "",
+      "answer": "Seismograph"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The scale used to measure the magnitude of an earthquake is the ___ scale.",
+      "explanation": "",
+      "answer": "Richter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of formation of new land from the ocean floor is ___.",
+      "explanation": "",
+      "answer": "Seafloor Spreading"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A deep, narrow crack in the Earth's surface, often found in deserts, is a ___.",
+      "explanation": "",
+      "answer": "Fissure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of fossils is called ___.",
+      "explanation": "",
+      "answer": "Paleontology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the history of the Earth through rocks and fossils is ___.",
+      "explanation": "",
+      "answer": "Stratigraphy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The principle that in an undisturbed sequence of rocks, the oldest layer is at the bottom is the ___.",
+      "explanation": "",
+      "answer": "Law of Superposition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of minerals being transported in solution and deposited in new locations is ___.",
+      "explanation": "",
+      "answer": "Precipitation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The molten rock that forms basalt is an ___ rock.",
+      "explanation": "",
+      "answer": "Igneous"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The metamorphic rock formed from granite is ___.",
+      "explanation": "",
+      "answer": "Gneiss"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The metamorphic rock formed from shale under high temperature is ___.",
+      "explanation": "",
+      "answer": "Schist"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The term for rocks that have been moved from their original location is ___.",
+      "explanation": "",
+      "answer": "Sediment"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The geological period that includes the age of the dinosaurs is the ___.",
+      "explanation": "",
+      "answer": "Mesozoic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The most recent geological era is the ___.",
+      "explanation": "",
+      "answer": "Cenozoic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The geological era that preceded the Cenozoic is the ___.",
+      "explanation": "",
+      "answer": "Mesozoic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The geological era that preceded the Mesozoic is the ___.",
+      "explanation": "",
+      "answer": "Paleozoic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The largest geological eon is the ___.",
+      "explanation": "",
+      "answer": "Phanerozoic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of breaking down rocks into smaller pieces through temperature changes is ___.",
+      "explanation": "",
+      "answer": "Thermal Expansion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the Earth's landforms is ___.",
+      "explanation": "",
+      "answer": "Geomorphology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The science of water movement on, under, and through the Earth is ___.",
+      "explanation": "",
+      "answer": "Hydrology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the origin and evolution of the Earth is ___.",
+      "explanation": "",
+      "answer": "Geochronology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A landform created by the deposition of sand and silt by a river is a ___.",
+      "explanation": "",
+      "answer": "Delta"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A landform created by the deposition of sand and silt by the ocean is a ___.",
+      "explanation": "",
+      "answer": "Beach"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which water flows through the soil and rocks is called ___.",
+      "explanation": "",
+      "answer": "Infiltration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The underground layer of water-bearing rock or sediment is called an ___.",
+      "explanation": "",
+      "answer": "Aquifer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of water moving through the ground and into the aquifer is ___.",
+      "explanation": "",
+      "answer": "Recharge"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The movement of water out of an aquifer is called ___.",
+      "explanation": "",
+      "answer": "Discharge"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, flat-topped hill with steep sides is a ___.",
+      "explanation": "",
+      "answer": "Mesa"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A small, flat-topped hill with steep sides is a ___.",
+      "explanation": "",
+      "answer": "Butte"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A long, narrow valley with steep sides, often carved by a glacier, is a ___.",
+      "explanation": "",
+      "answer": "U-shaped valley"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A narrow valley with a V-shaped cross-section, carved by a river, is a ___.",
+      "explanation": "",
+      "answer": "V-shaped valley"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A mountain formed by the accumulation of volcanic material is a ___.",
+      "explanation": "",
+      "answer": "Volcanic cone"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of wearing away of the Earth's surface by wind and water is ___.",
+      "explanation": "",
+      "answer": "Denudation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of rocks and minerals is called ___.",
+      "explanation": "",
+      "answer": "Petrology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the chemical composition of the Earth is ___.",
+      "explanation": "",
+      "answer": "Geochemistry"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The study of the physical properties of the Earth is ___.",
+      "explanation": "",
+      "answer": "Geophysics"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of magma cooling slowly underground to form large crystals is ___.",
+      "explanation": "",
+      "answer": "Intrusive solidification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of magma cooling quickly on the surface to form small crystals is ___.",
+      "explanation": "",
+      "answer": "Extrusive solidification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rock with a large crystal size is said to have a ___ texture.",
+      "explanation": "",
+      "answer": "Phaneritic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rock with a very small or no crystal size is said to have a ___ texture.",
+      "explanation": "",
+      "answer": "Aphanitic"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A rock with holes or cavities from gas bubbles is said to have a ___ texture.",
+      "explanation": "",
+      "answer": "Vesicular"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of rocks being broken down into sediments by physical forces is ___.",
+      "explanation": "",
+      "answer": "Mechanical weathering"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of rocks being broken down into sediments by chemical reactions is ___.",
+      "explanation": "",
+      "answer": "Chemical weathering"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly used to make jewelry and is very hard is ___.",
+      "explanation": "",
+      "answer": "Diamond"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly used in electronics and is a good conductor is ___.",
+      "explanation": "",
+      "answer": "Copper"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly used in pencils and is soft is ___.",
+      "explanation": "",
+      "answer": "Graphite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly used in glass making and is very abundant is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is the main component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is often found in gold veins and is a silicate is ___.",
+      "explanation": "",
+      "answer": "Pyrite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a primary source of aluminum is ___.",
+      "explanation": "",
+      "answer": "Bauxite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is often used in making steel and is a primary iron ore is ___.",
+      "explanation": "",
+      "answer": "Hematite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a source of salt is ___.",
+      "explanation": "",
+      "answer": "Halite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major source of gypsum is ___.",
+      "explanation": "",
+      "answer": "Gypsum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a primary source of copper is ___.",
+      "explanation": "",
+      "answer": "Chalcopyrite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly found in soapstone and is very soft is ___.",
+      "explanation": "",
+      "answer": "Talc"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly used in ceramics and is a silicate is ___.",
+      "explanation": "",
+      "answer": "Kaolin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is often used as a filler in plastics and is very abundant is ___.",
+      "explanation": "",
+      "answer": "Caolin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sand is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a primary source of fluorine is ___.",
+      "explanation": "",
+      "answer": "Fluorite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is often used in making semiconductors is ___.",
+      "explanation": "",
+      "answer": "Silicon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of pearl and is a calcium carbonate is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is commonly found in hot springs and is a sulfide is ___.",
+      "explanation": "",
+      "answer": "Pyrite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone and is a carbonate is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a primary source of uranium is ___.",
+      "explanation": "",
+      "answer": "Uraninite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of granite is ___.",
+      "explanation": "",
+      "answer": "Feldspar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of basalt is ___.",
+      "explanation": "",
+      "answer": "Pyroxene"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of obsidian is ___.",
+      "explanation": "",
+      "answer": "Silica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of shale is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of conglomerate is ___.",
+      "explanation": "",
+      "answer": "Pebbles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coal is ___.",
+      "explanation": "",
+      "answer": "Carbon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of coral is ___.",
+      "explanation": "",
+      "answer": "Aragonite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of limestone is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of marble is ___.",
+      "explanation": "",
+      "answer": "Calcite"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of slate is ___.",
+      "explanation": "",
+      "answer": "Clay"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of schist is ___.",
+      "explanation": "",
+      "answer": "Mica"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of gneiss is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The mineral that is a major component of sandstone is ___.",
+      "explanation": "",
+      "answer": "Quartz"
+    },
+    {
+      

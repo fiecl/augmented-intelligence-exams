@@ -1,0 +1,905 @@
+{
+  "category": "Stellar Astronomy (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "What general nuclear process releases energy when light nuclei combine into heavier nuclei?",
+      "explanation": "Fusion of light nuclei can release energy; stars generate energy through fusion.",
+      "answer": "Nuclear Fusion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What Earth-sized stellar remnant is supported primarily by electron degeneracy pressure?",
+      "explanation": "White dwarfs are the remnants of many low- and intermediate-mass stars.",
+      "answer": "White Dwarf"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What balance between inward gravity and the outward pressure gradient maintains a stable star?",
+      "explanation": "Pressure gradients balance gravity in hydrostatic equilibrium.",
+      "answer": "Hydrostatic Equilibrium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The measurement of a star's brightness as seen from Earth.",
+      "explanation": "Apparent magnitude is how bright a star appears to us, which can be influenced by its distance.",
+      "answer": "Apparent Magnitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the magnitude a star would have at a distance of 10 parsecs, without extinction?",
+      "explanation": "Absolute magnitude compares brightness at a standard distance.",
+      "answer": "Absolute Magnitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A star that has expanded significantly after exhausting its core hydrogen, becoming larger and cooler.",
+      "explanation": "Red giants are a common late-stage evolutionary phase for low-to-intermediate mass stars.",
+      "answer": "Red Giant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What compact remnant of a massive star consists largely of neutron-rich matter?",
+      "explanation": "Neutron stars can form in core-collapse supernovae.",
+      "answer": "Neutron Star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A region of spacetime where gravity is so strong that not even light can escape.",
+      "explanation": "Black holes are predicted to form from the gravitational collapse of the most massive stars.",
+      "answer": "Black Hole"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A group of stars that are loosely bound by gravity and are often found in the spiral arms of galaxies.",
+      "explanation": "Open clusters, such as the Pleiades, contain hundreds to thousands of stars.",
+      "answer": "Open Cluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A densely packed group of hundreds of thousands to millions of stars, typically found in the halo of a galaxy.",
+      "explanation": "Globular clusters are among the oldest structures in the universe.",
+      "answer": "Globular Cluster"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process of a star's surface moving toward or away from the observer, causing a shift in the wavelength of its light.",
+      "explanation": "This is known as the Doppler effect and is crucial for measuring stellar velocities.",
+      "answer": "Doppler Effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What technique studies the distribution of light across wavelengths to infer stellar properties?",
+      "explanation": "Spectroscopy reveals chemical composition, temperature and motion.",
+      "answer": "Spectroscopy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A star of very low mass and temperature, often appearing red or orange.",
+      "explanation": "M-type stars are the most common type of star in the Milky Way.",
+      "answer": "Red Dwarf"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the approximate maximum mass of a cold, nonrotating white dwarf supported by electron degeneracy pressure?",
+      "explanation": "The limit is about 1.4 solar masses; the outcome of exceeding it depends on circumstances.",
+      "answer": "Chandrasekhar Limit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What chain of reactions dominates hydrogen fusion in the Sun?",
+      "explanation": "The proton-proton chain converts hydrogen into helium.",
+      "answer": "Proton-Proton Chain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a powerful stellar explosion called?",
+      "explanation": "Supernovae include both core-collapse and thermonuclear events.",
+      "answer": "Supernova"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What apparent shift of a nearby star against distant objects is caused by Earth's orbital motion?",
+      "explanation": "Stellar parallax provides a geometric distance measurement.",
+      "answer": "Stellar Parallax"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A very large, bright star that is significantly more massive than a standard giant star.",
+      "explanation": "These are the most luminous and massive stars in the universe.",
+      "answer": "Supergiant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What branch of astronomy studies the physical properties and evolution of stars?",
+      "explanation": "Stellar astronomy investigates stars and their populations.",
+      "answer": "Stellar Astronomy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The temperature of a star's surface, which determines its color.",
+      "explanation": "Hotter stars appear blue, while cooler stars appear red.",
+      "answer": "Effective Temperature"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The total amount of energy emitted by a star per unit time.",
+      "explanation": "Luminosity is an intrinsic property of a star.",
+      "answer": "Luminosity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A star that is currently forming and has not yet reached the main sequence.",
+      "explanation": "These stars are still gathering mass from their surrounding envelopes.",
+      "answer": "Protostar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The spectral class for the hottest stars, appearing blue.",
+      "explanation": "O-type stars are the hottest and most massive stars on the main sequence.",
+      "answer": "O-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A star that emits periodic pulses of radio waves or X-rays due to its rapid rotation.",
+      "explanation": "These are highly magnetized, rotating neutron stars.",
+      "answer": "Pulsar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A large, cold cloud of dust and gas that reflects the light of nearby stars.",
+      "explanation": "Unlike emission nebulae, these do not emit their own light.",
+      "answer": "Reflection Nebula"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What pressure results from the transfer of momentum by electromagnetic radiation?",
+      "explanation": "Radiation pressure can be important in massive stars.",
+      "answer": "Radiation Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What glowing shell of gas is expelled by an evolved low- or intermediate-mass star?",
+      "explanation": "The exposed hot core ionizes the ejected gas.",
+      "answer": "Planetary Nebula"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The H-R diagram's axes, which plot a star's luminosity against its temperature.",
+      "explanation": "This diagram is the fundamental tool for classifying and understanding stars.",
+      "answer": "Hertzsprung-Russell Diagram"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What reaction combines three helium-4 nuclei into carbon-12?",
+      "explanation": "The triple-alpha process is a key helium-burning reaction.",
+      "answer": "Triple-alpha process"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of nebula blocks background visible light through dust absorption and scattering?",
+      "explanation": "Dark nebulae appear as silhouettes against bright backgrounds.",
+      "answer": "Dark Nebula"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the onset of sustained nuclear reactions in a stellar core called?",
+      "explanation": "Ignition occurs when conditions allow nuclear burning to become significant.",
+      "answer": "Nuclear Ignition"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process removes electrons from atoms or ions through absorption of sufficiently energetic photons?",
+      "explanation": "Ultraviolet photons from hot stars can ionize surrounding gas.",
+      "answer": "Photoionization"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What system consists of two stars orbiting their common center of mass?",
+      "explanation": "Binary stars are gravitationally bound pairs.",
+      "answer": "Binary Star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The expansion of the universe's gas and dust into a cloud shape, often seen in the aftermath of a supernova.",
+      "explanation": "This can create supernova remnants.",
+      "answer": "Supernova Remnant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The luminosity class for a main-sequence star.",
+      "explanation": "This is denoted by the Roman numeral 'V' in stellar classification.",
+      "answer": "Luminosity Class V"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The luminosity class for a supergiant star.",
+      "explanation": "This is denoted by the Roman numeral 'I'.",
+      "answer": "Luminosity Class I"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The luminosity class for a giant star.",
+      "explanation": "This is denoted by the Roman numeral 'III'.",
+      "answer": "Luminosity Class III"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What general process converts hydrogen nuclei into helium in stars?",
+      "explanation": "Hydrogen fusion supplies energy during the main sequence.",
+      "answer": "Hydrogen Fusion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What general process combines helium nuclei into heavier nuclei in evolved stars?",
+      "explanation": "Helium fusion produces carbon and can also produce oxygen.",
+      "answer": "Helium Fusion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the rapid inward collapse of a massive star's unstable core called?",
+      "explanation": "Core collapse may lead to a supernova or black hole formation.",
+      "answer": "Core Collapse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The name of the phenomenon where a star's light is dimmed by intervening dust.",
+      "explanation": "This is common in the Milky Way's galactic plane.",
+      "answer": "Interstellar Extinction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The term for the light emitted by a star's hot gas.",
+      "explanation": "This is the primary form of light we see from stars.",
+      "answer": "Thermal Radiation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A star that is currently being 'fed' by its companion in a binary system.",
+      "explanation": "This is common in X-ray binaries.",
+      "answer": "Accreting Star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which a star's core temperature reaches millions of degrees.",
+      "explanation": "This is due to gravitational contraction.",
+      "answer": "Gravitational Contraction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What quantum pressure primarily supports a white dwarf against gravity?",
+      "explanation": "Electron degeneracy pressure arises from the Pauli exclusion principle.",
+      "answer": "Electron Degeneracy Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What quantum pressure from neutrons contributes to supporting a neutron star?",
+      "explanation": "Neutron degeneracy and nuclear interactions contribute to neutron-star support.",
+      "answer": "Neutron Degeneracy Pressure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The name of the phenomenon where a star appears to change in brightness over time.",
+      "explanation": "This can be due to rotation, pulsation, or eclipsing.",
+      "answer": "Stellar Variability"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The term for a star that changes in brightness due to its own physical pulsations.",
+      "explanation": "Examples include Cepheids and RR Lyrae variables.",
+      "answer": "Pulsating Variable"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The name of the phenomenon where a star is eclipsed by another star.",
+      "explanation": "This is an eclipsing binary.",
+      "answer": "Eclipsing Binary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The name of the process by which a star's mass is transferred to a companion.",
+      "explanation": "This is mass transfer.",
+      "answer": "Mass Transfer"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What advanced burning stage produces iron-group nuclei in massive stars?",
+      "explanation": "Silicon burning is the final major energy-producing stage before core collapse.",
+      "answer": "Silicon Burning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phenomenon bends light from a distant source through the gravity of a foreground mass?",
+      "explanation": "Gravitational lensing can magnify or distort background images.",
+      "answer": "Gravitational Lensing"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the process of a star shedding material through winds or eruptions called?",
+      "explanation": "Mass loss changes a star's mass and evolution.",
+      "answer": "Mass Loss"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes changes in a star's structure and properties over its lifetime?",
+      "explanation": "Stellar evolution depends strongly on initial mass and composition.",
+      "answer": "Stellar Evolution"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the general process of creating new atomic nuclei called?",
+      "explanation": "Nucleosynthesis occurs in stars and in other astrophysical environments.",
+      "answer": "Nucleosynthesis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What classification system groups stars by spectral features closely related to temperature?",
+      "explanation": "Spectral classification uses features such as absorption lines.",
+      "answer": "Spectral classification"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class lies between O and A?",
+      "explanation": "B-type stars are generally hot and blue-white.",
+      "answer": "B-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class lies between B and F?",
+      "explanation": "A-type stars have strong hydrogen absorption lines.",
+      "answer": "A-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class lies between A and G?",
+      "explanation": "F-type stars are typically yellow-white.",
+      "answer": "F-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class lies between G and M?",
+      "explanation": "K-type stars are generally orange.",
+      "answer": "K-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class is the coolest in the OBAFGKM sequence?",
+      "explanation": "M-type stars are the coolest of the seven traditional classes.",
+      "answer": "M-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which spectral class lies between F and K?",
+      "explanation": "The Sun belongs to class G.",
+      "answer": "G-type star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which stellar population generally has relatively high metallicity and includes the Sun?",
+      "explanation": "Population I stars are generally metal-rich compared with older populations.",
+      "answer": "Population I"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which stellar population generally consists of old, metal-poor stars?",
+      "explanation": "Population II stars are common in the galactic halo.",
+      "answer": "Population II"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the name for the hypothesized first generation of nearly metal-free stars?",
+      "explanation": "Population III stars formed from primordial material.",
+      "answer": "Population III"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a sudden brightening caused by a thermonuclear eruption on a white dwarf's surface?",
+      "explanation": "A nova can occur when accreted material ignites on a white dwarf.",
+      "answer": "Nova"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What supernova class is identified by strong silicon absorption near maximum light and no hydrogen?",
+      "explanation": "Type Ia supernovae are thermonuclear explosions involving white dwarfs.",
+      "answer": "Type Ia supernova"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class of pulsating stars has a period-luminosity relation useful for measuring distances?",
+      "explanation": "Classical Cepheids are important distance indicators.",
+      "answer": "Cepheid variable"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class of short-period pulsating stars is common in old populations and used as a distance indicator?",
+      "explanation": "RR Lyrae stars are evolved, low-mass pulsating stars.",
+      "answer": "RR Lyrae variable"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of long-period variable is named after the star Mira?",
+      "explanation": "Mira variables are pulsating, cool giant stars.",
+      "answer": "Mira variable"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class of short-period pulsating stars includes Delta Scuti?",
+      "explanation": "These stars exhibit pulsations with periods of minutes to hours.",
+      "answer": "Delta Scuti variable"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a neutron star with an exceptionally strong magnetic field called?",
+      "explanation": "Magnetars can produce intense bursts of high-energy radiation.",
+      "answer": "Magnetar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a pulsar that rotates with a period of a few milliseconds called?",
+      "explanation": "Many millisecond pulsars were spun up through accretion.",
+      "answer": "Millisecond pulsar"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the flattened, rotating structure of material falling toward a compact object called?",
+      "explanation": "Viscous processes allow matter to move inward through an accretion disk.",
+      "answer": "Accretion disk"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the region around a star in a binary within which material is gravitationally bound to it in the rotating frame?",
+      "explanation": "Overflow of a Roche lobe can lead to mass transfer.",
+      "answer": "Roche lobe"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process occurs when a star expands beyond its Roche lobe and transfers material to its companion?",
+      "explanation": "Gas can flow through the inner Lagrange point.",
+      "answer": "Roche-lobe overflow"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of binary is detected through periodic shifts of spectral lines?",
+      "explanation": "Orbital motion produces radial velocity variations.",
+      "answer": "Spectroscopic binary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of binary can be resolved into two stars through direct observation?",
+      "explanation": "The two components are distinguishable on the sky.",
+      "answer": "Visual binary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of binary is inferred from a visible star's wobble on the sky?",
+      "explanation": "The motion can reveal an unseen companion.",
+      "answer": "Astrometric binary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a binary system called when both stars fill their Roche lobes and share an envelope?",
+      "explanation": "Contact binaries have interacting outer layers.",
+      "answer": "Contact binary"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What component of a star's velocity is measured along the line of sight?",
+      "explanation": "Doppler shifts reveal radial velocity.",
+      "answer": "Radial velocity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What component of a star's velocity lies perpendicular to the line of sight?",
+      "explanation": "It can be calculated from proper motion and distance.",
+      "answer": "Transverse velocity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What technique detects exoplanets through periodic Doppler shifts in their host star's spectrum?",
+      "explanation": "An orbiting planet induces a line-of-sight motion in its star.",
+      "answer": "Radial velocity method"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What field studies stellar interiors through oscillations of stars?",
+      "explanation": "Stellar oscillation frequencies reveal internal structure.",
+      "answer": "Asteroseismology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What field studies the Sun's interior using its oscillations?",
+      "explanation": "Solar oscillations probe conditions below the photosphere.",
+      "answer": "Helioseismology"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the mottled pattern on the solar photosphere caused by convection?",
+      "explanation": "Bright granules are rising hot plasma surrounded by cooler descending material.",
+      "answer": "Granulation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a relatively dark, cool region on the Sun's photosphere associated with strong magnetic fields?",
+      "explanation": "Magnetic fields inhibit convection in sunspots.",
+      "answer": "Sunspot"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the dark central part of a sunspot called?",
+      "explanation": "The umbra is surrounded by the brighter penumbra.",
+      "answer": "Umbra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the lighter, filamentary outer region of a sunspot called?",
+      "explanation": "The penumbra surrounds the umbra.",
+      "answer": "Penumbra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the visible layer of a star from which most of its visible light escapes?",
+      "explanation": "The Sun's visible surface is its photosphere.",
+      "answer": "Photosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What solar atmospheric layer lies above the photosphere and below the transition region?",
+      "explanation": "It can appear reddish during a total solar eclipse.",
+      "answer": "Chromosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the outermost, extremely hot part of the Sun's atmosphere called?",
+      "explanation": "The corona extends far into space.",
+      "answer": "Corona"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a sudden release of magnetic energy in the solar atmosphere called?",
+      "explanation": "Solar flares emit radiation across the electromagnetic spectrum.",
+      "answer": "Solar flare"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a large eruption of magnetized plasma from the solar corona called?",
+      "explanation": "A coronal mass ejection can cause geomagnetic storms.",
+      "answer": "Coronal mass ejection"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the continuous outflow of charged particles from the Sun called?",
+      "explanation": "The solar wind consists mainly of electrons and protons.",
+      "answer": "Solar wind"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the vast region dominated by the solar wind called?",
+      "explanation": "The heliosphere extends beyond the planetary orbits.",
+      "answer": "Heliosphere"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What boundary separates the solar wind's influence from the interstellar medium?",
+      "explanation": "The heliopause marks the outer boundary of the heliosphere.",
+      "answer": "Heliopause"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the roughly 11-year cycle of solar magnetic activity called?",
+      "explanation": "Sunspot numbers rise and fall over the solar cycle.",
+      "answer": "Solar cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the rotation of different stellar latitudes at different angular speeds called?",
+      "explanation": "The Sun's equator rotates faster than its poles.",
+      "answer": "Differential rotation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a large, bright loop or arch of plasma extending above the solar limb called?",
+      "explanation": "Prominences are supported by magnetic fields.",
+      "answer": "Solar prominence"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What mode of energy transport involves the bulk movement of hot and cool material?",
+      "explanation": "Convection occurs in many stellar envelopes and cores.",
+      "answer": "Convection"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process transports energy through repeated absorption and scattering of photons in an opaque stellar interior?",
+      "explanation": "Photons gradually carry energy outward through radiative diffusion.",
+      "answer": "Radiative diffusion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What hydrogen-burning cycle uses carbon, nitrogen and oxygen nuclei as catalysts?",
+      "explanation": "The CNO cycle dominates energy production in sufficiently hot main-sequence stars.",
+      "answer": "CNO cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What advanced fusion stage involves the fusion of carbon nuclei in massive stars?",
+      "explanation": "Carbon burning follows helium burning in sufficiently massive stars.",
+      "answer": "Carbon burning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What advanced stellar burning stage begins with the photodisintegration of neon nuclei?",
+      "explanation": "Neon burning occurs in massive stellar cores after carbon burning.",
+      "answer": "Neon burning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What advanced fusion stage involves oxygen nuclei combining in massive stars?",
+      "explanation": "Oxygen burning produces mainly silicon-group nuclei.",
+      "answer": "Oxygen burning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What central structure develops in a massive star after advanced burning produces iron-group nuclei?",
+      "explanation": "An iron core cannot supply energy through ordinary fusion.",
+      "answer": "Iron core"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What process occurs when a proton captures an electron and becomes a neutron with the emission of a neutrino?",
+      "explanation": "Electron capture can contribute to the collapse of a stellar core.",
+      "answer": "Electron capture"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What nearly massless, electrically neutral particle carries away much of the energy of a core-collapse supernova?",
+      "explanation": "Neutrinos interact only weakly with matter.",
+      "answer": "Neutrino"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is matter called when its pressure is dominated by quantum degeneracy effects?",
+      "explanation": "Degenerate matter supports white dwarfs and contributes to neutron star structure.",
+      "answer": "Degenerate matter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What quantum principle prevents identical fermions from occupying the same quantum state?",
+      "explanation": "This principle underlies degeneracy pressure.",
+      "answer": "Pauli exclusion principle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What theoretical maximum mass applies to a cold, nonrotating neutron star for a given equation of state?",
+      "explanation": "The limit depends on the uncertain equation of state of dense matter.",
+      "answer": "Tolman-Oppenheimer-Volkoff limit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What boundary of a black hole marks the point beyond which light cannot escape to distant observers?",
+      "explanation": "The event horizon is a causal boundary.",
+      "answer": "Event horizon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What radius defines the event horizon of a nonrotating, uncharged black hole?",
+      "explanation": "It is given by 2GM/c².",
+      "answer": "Schwarzschild radius"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes a breakdown of classical spacetime geometry predicted inside a black hole?",
+      "explanation": "General relativity predicts a singularity under appropriate conditions.",
+      "answer": "Singularity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What predicted quantum radiation causes isolated black holes to lose mass over time?",
+      "explanation": "Hawking radiation is a theoretical prediction.",
+      "answer": "Hawking radiation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are propagating distortions of spacetime produced by accelerating masses called?",
+      "explanation": "Merging compact objects can emit detectable gravitational waves.",
+      "answer": "Gravitational waves"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What ring-shaped image forms when a background source and a gravitational lens are nearly perfectly aligned?",
+      "explanation": "An Einstein ring is a strong gravitational lensing effect.",
+      "answer": "Einstein ring"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What gravitational lensing technique detects temporary magnification without resolving separate images?",
+      "explanation": "Microlensing can reveal distant planets and compact objects.",
+      "answer": "Microlensing"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What magnitude measures a star's brightness across all wavelengths?",
+      "explanation": "Bolometric magnitude accounts for total radiated energy.",
+      "answer": "Bolometric magnitude"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What correction converts a magnitude measured in a particular band into a bolometric magnitude?",
+      "explanation": "It accounts for radiation outside the observed band.",
+      "answer": "Bolometric correction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the difference between apparent and absolute magnitude, ignoring extinction?",
+      "explanation": "The distance modulus is 5 log10(d/10 pc).",
+      "answer": "Distance modulus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What unit of distance equals the distance light travels in one year in vacuum?",
+      "explanation": "A light-year is about 9.46 trillion kilometers.",
+      "answer": "Light-year"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What angular unit equals one 3600th of a degree?",
+      "explanation": "An arcsecond is commonly used in stellar parallax.",
+      "answer": "Arcsecond"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What angular unit equals one thousandth of an arcsecond?",
+      "explanation": "Milliarcseconds are used for precise astrometric measurements.",
+      "answer": "Milliarcsecond"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What law relates the peak wavelength of a blackbody spectrum to its temperature?",
+      "explanation": "Hotter blackbodies peak at shorter wavelengths.",
+      "answer": "Wien's displacement law"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What law relates the total radiative flux of a blackbody to the fourth power of its temperature?",
+      "explanation": "The emitted flux is proportional to T⁴.",
+      "answer": "Stefan-Boltzmann law"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What law describes the spectral radiance of a blackbody at a given temperature?",
+      "explanation": "Planck's law gives the distribution of radiation with wavelength.",
+      "answer": "Planck's law"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What ideal object absorbs all incident electromagnetic radiation?",
+      "explanation": "A blackbody also emits a temperature-dependent thermal spectrum.",
+      "answer": "Blackbody"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a dark feature in a continuous stellar spectrum caused by selective absorption called?",
+      "explanation": "Atoms and ions absorb light at characteristic wavelengths.",
+      "answer": "Absorption line"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a bright spectral feature produced by radiating atoms or ions called?",
+      "explanation": "Emission lines occur at characteristic wavelengths.",
+      "answer": "Emission line"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What series of hydrogen spectral lines involves transitions ending at energy level two?",
+      "explanation": "The Balmer series includes several prominent visible lines.",
+      "answer": "Balmer series"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What hydrogen spectral series involves transitions ending at the ground state?",
+      "explanation": "The Lyman series lies in the ultraviolet.",
+      "answer": "Lyman series"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What hydrogen spectral series involves transitions ending at energy level three?",
+      "explanation": "The Paschen series lies in the infrared.",
+      "answer": "Paschen series"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What effect splits spectral lines in the presence of a magnetic field?",
+      "explanation": "The Zeeman effect helps measure stellar magnetic fields.",
+      "answer": "Zeeman effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What effect shifts or splits spectral lines in an electric field?",
+      "explanation": "The Stark effect can influence line profiles in stellar atmospheres.",
+      "answer": "Stark effect"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What effect makes the edge of the Sun's disk appear darker than its center?",
+      "explanation": "Near the limb, the line of sight samples cooler atmospheric layers.",
+      "answer": "Limb darkening"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What small, dense, dark cloud can collapse to form stars?",
+      "explanation": "Bok globules are compact clouds of gas and dust.",
+      "answer": "Bok globule"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What cold interstellar cloud contains abundant molecular hydrogen and can form stars?",
+      "explanation": "Molecular clouds are the principal sites of star formation.",
+      "answer": "Molecular cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What luminous patch is produced when jets from a young star strike surrounding gas?",
+      "explanation": "Herbig-Haro objects trace shocks in star-forming regions.",
+      "answer": "Herbig-Haro object"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of young, low-mass pre-main-sequence star often shows strong activity?",
+      "explanation": "T Tauri stars commonly exhibit variability and stellar winds.",
+      "answer": "T Tauri star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What class of intermediate-mass pre-main-sequence stars has A or B spectral types?",
+      "explanation": "These young stars often retain circumstellar material.",
+      "answer": "Herbig Ae/Be star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What gravitational instability occurs when pressure cannot support a sufficiently massive gas cloud?",
+      "explanation": "It can lead to the collapse of a molecular cloud.",
+      "answer": "Jeans instability"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What critical mass characterizes gravitational collapse in an idealized gas cloud?",
+      "explanation": "It depends on the cloud's temperature and density.",
+      "answer": "Jeans mass"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a flattened structure of gas and dust orbiting a star called?",
+      "explanation": "Such disks may form around young or evolved stars.",
+      "answer": "Circumstellar disk"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What disk around a young star can give rise to planets?",
+      "explanation": "Dust and gas in the disk can assemble into planetary systems.",
+      "answer": "Protoplanetary disk"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What substellar object lacks sufficient mass for sustained ordinary hydrogen fusion?",
+      "explanation": "Brown dwarfs occupy the mass range between giant planets and stars.",
+      "answer": "Brown dwarf"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What nuclear process can occur in sufficiently massive young brown dwarfs?",
+      "explanation": "Deuterium fusion can occur before the object cools.",
+      "answer": "Deuterium burning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What hot, evolved massive star often shows broad emission lines from strong winds?",
+      "explanation": "Wolf-Rayet stars have lost much of their outer envelope.",
+      "answer": "Wolf-Rayet star"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What rare, massive, unstable star can undergo large changes in brightness and eruptive mass loss?",
+      "explanation": "Luminous blue variables are highly luminous evolved stars.",
+      "answer": "Luminous blue variable"
+    }
+  ]
+}

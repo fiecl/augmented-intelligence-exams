@@ -1,0 +1,305 @@
+{
+  "category": "Astronomy (Identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the eighth and farthest recognized planet from the Sun?",
+      "explanation": "Neptune is the eighth planet from the Sun and the most distant recognized planet in the solar system.",
+      "answer": "Neptune"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which planet is known as the Blue Planet because of its extensive surface water?",
+      "explanation": "Earth appears predominantly blue from space because approximately 71% of its surface is covered by water.",
+      "answer": "Earth"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the natural satellite of Earth called?",
+      "explanation": "The Moon is Earth's only permanent natural satellite.",
+      "answer": "Moon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest known volcano in the solar system?",
+      "explanation": "Olympus Mons is a massive shield volcano located on Mars.",
+      "answer": "Olympus Mons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What enormous canyon system on Mars is named after the Mariner spacecraft?",
+      "explanation": "Valles Marineris is a vast canyon system extending across the Martian surface.",
+      "answer": "Valles Marineris"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest object in the main asteroid belt?",
+      "explanation": "Ceres is a dwarf planet and the largest body in the main asteroid belt.",
+      "answer": "Ceres"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which dwarf planet is more massive than Pluto and slightly smaller in diameter?",
+      "explanation": "Eris is a distant dwarf planet that is more massive than Pluto but slightly smaller in diameter.",
+      "answer": "Eris"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest moon of Neptune?",
+      "explanation": "Triton is Neptune's largest moon and has a retrograde orbit.",
+      "answer": "Triton"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest impact crater on Saturn's moon Mimas?",
+      "explanation": "Herschel Crater is a prominent impact feature that gives Mimas its distinctive appearance.",
+      "answer": "Herschel Crater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which moon of Saturn ejects water-rich material through geyser-like plumes?",
+      "explanation": "Enceladus releases plumes of water vapor and ice particles from its south polar region.",
+      "answer": "Enceladus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest moon of Uranus?",
+      "explanation": "Titania is the largest of Uranus's natural satellites.",
+      "answer": "Titania"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes areas on the Moon that receive no direct sunlight for extremely long periods?",
+      "explanation": "Permanently shadowed regions near the lunar poles can preserve water ice.",
+      "answer": "Permanently shadowed region"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are the two natural satellites of Mars?",
+      "explanation": "Phobos and Deimos are the two small moons orbiting Mars.",
+      "answer": "Phobos and Deimos"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the largest moon of Pluto?",
+      "explanation": "Charon is Pluto's largest moon and is approximately half its diameter.",
+      "answer": "Charon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which dwarf planet has an elongated shape and an unusually rapid rotation?",
+      "explanation": "Haumea is a trans-Neptunian dwarf planet whose rapid rotation contributes to its elongated shape.",
+      "answer": "Haumea"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which dwarf planet was named after a Polynesian deity associated with creation?",
+      "explanation": "Makemake was named after the creator deity of the Rapa Nui people.",
+      "answer": "Makemake"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What enormous shield volcano on Mars is located within the Tharsis volcanic region?",
+      "explanation": "Ascraeus Mons is one of the large shield volcanoes in the Tharsis region of Mars.",
+      "answer": "Ascraeus Mons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the enormous impact basin located on the far side of the Moon?",
+      "explanation": "The South Pole–Aitken Basin is one of the largest and oldest known impact structures on the Moon.",
+      "answer": "South Pole–Aitken Basin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are the dark, relatively flat volcanic plains on the Moon called?",
+      "explanation": "Lunar maria are extensive plains formed by ancient basaltic lava flows.",
+      "answer": "Lunar maria"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What prominent lunar crater is known for its extensive bright ray system?",
+      "explanation": "Tycho is a relatively young lunar impact crater surrounded by bright rays of ejected material.",
+      "answer": "Tycho Crater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What distant, roughly spherical reservoir of icy bodies is believed to surround the solar system?",
+      "explanation": "The Oort Cloud is a hypothesized distant reservoir of icy objects and a source of long-period comets.",
+      "answer": "Oort Cloud"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the farthest point from Earth in an Earth-centered orbit called?",
+      "explanation": "Apogee is the point in an Earth-centered orbit where an object is farthest from Earth.",
+      "answer": "Apogee"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the generic term for the closest point in an orbit to the body being orbited?",
+      "explanation": "Periapsis is the nearest point in an orbit to the central body.",
+      "answer": "Periapsis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What vast volcanic plateau on Mars contains several giant shield volcanoes?",
+      "explanation": "Tharsis is a massive volcanic region on Mars containing several enormous volcanoes.",
+      "answer": "Tharsis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is a small natural rocky or metallic object traveling through space before entering an atmosphere called?",
+      "explanation": "A meteoroid is a small natural solid object traveling through interplanetary space.",
+      "answer": "Meteoroid"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the diffuse cloud of gas and dust surrounding an active comet's nucleus called?",
+      "explanation": "A comet's coma forms when solar heating releases gas and dust from its nucleus.",
+      "answer": "Coma"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the solid central portion of a comet called?",
+      "explanation": "A cometary nucleus consists primarily of ice, dust, and rocky material.",
+      "answer": "Cometary nucleus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of comet tail consists primarily of electrically charged gas?",
+      "explanation": "An ion tail forms when ionized gas from a comet interacts with the solar wind.",
+      "answer": "Ion tail"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes an exceptionally bright meteor?",
+      "explanation": "A fireball is an unusually bright meteor that can illuminate a large portion of the sky.",
+      "answer": "Fireball"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phenomenon occurs when Earth passes through a stream of debris left by a comet or asteroid?",
+      "explanation": "A meteor shower occurs when numerous meteoroids enter Earth's atmosphere from a common debris stream.",
+      "answer": "Meteor shower"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which annual meteor shower originates from debris associated with Comet Swift–Tuttle?",
+      "explanation": "The Perseids are an annual meteor shower produced by debris from Comet Swift–Tuttle.",
+      "answer": "Perseids"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which meteor shower originates from debris associated with asteroid 3200 Phaethon?",
+      "explanation": "The Geminids are a major annual meteor shower associated with the asteroid 3200 Phaethon.",
+      "answer": "Geminids"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "Which meteor shower associated with Halley's Comet typically peaks in October?",
+      "explanation": "The Orionids originate from debris released by Halley's Comet.",
+      "answer": "Orionids"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the apparent point in the sky from which meteors in a shower originate called?",
+      "explanation": "The radiant is the point from which meteors belonging to a particular shower appear to radiate.",
+      "answer": "Radiant"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are the two smallest known moons of Pluto?",
+      "explanation": "Kerberos and Styx are the two smallest of Pluto's five known moons.",
+      "answer": "Kerberos and Styx"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phenomenon causes the Moon to show approximately the same side to Earth at all times?",
+      "explanation": "Synchronous rotation occurs because the Moon's rotation period matches its orbital period around Earth.",
+      "answer": "Synchronous rotation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What lunar phase occurs when the Moon's illuminated hemisphere faces Earth almost completely?",
+      "explanation": "A full moon occurs when the Moon is approximately opposite the Sun in Earth's sky.",
+      "answer": "Full moon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What lunar phase occurs when the Moon lies approximately between Earth and the Sun?",
+      "explanation": "A new moon occurs when the Moon's illuminated hemisphere faces mostly away from Earth.",
+      "answer": "New moon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the gradual increase in the visible illuminated portion of the Moon called?",
+      "explanation": "Waxing describes the period when the illuminated portion of the Moon visible from Earth increases.",
+      "answer": "Waxing"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the gradual decrease in the visible illuminated portion of the Moon called?",
+      "explanation": "Waning describes the period when the illuminated portion of the Moon visible from Earth decreases.",
+      "answer": "Waning"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What are the periodic rises and falls in sea level caused mainly by the gravitational influence of the Moon and Sun?",
+      "explanation": "Tides result primarily from the differential gravitational forces of the Moon and Sun.",
+      "answer": "Tides"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of tide occurs when the Sun, Earth, and Moon are approximately aligned?",
+      "explanation": "A spring tide has a greater tidal range because the solar and lunar tidal effects reinforce each other.",
+      "answer": "Spring tide"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of tide occurs when the Sun and Moon are approximately at right angles relative to Earth?",
+      "explanation": "A neap tide has a smaller tidal range because the solar and lunar tidal effects partially counteract each other.",
+      "answer": "Neap tide"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What phenomenon occurs when sunlight reflected from Earth faintly illuminates the Moon's otherwise dark side?",
+      "explanation": "Earthshine is sunlight reflected by Earth onto the Moon's unilluminated portion.",
+      "answer": "Earthshine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What term describes the apparent oscillation that allows observers to see slightly more than half of the Moon's surface over time?",
+      "explanation": "Libration is the apparent rocking motion that gradually exposes additional portions of the lunar surface.",
+      "answer": "Libration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What approximately 18-year cycle is used to predict the recurrence of similar eclipses?",
+      "explanation": "The Saros cycle lasts approximately 18 years, 11 days, and 8 hours and relates eclipses with similar geometries.",
+      "answer": "Saros cycle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the darkest central portion of a shadow called?",
+      "explanation": "The umbra is the region of a shadow where the light source is completely blocked.",
+      "answer": "Umbra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What is the partially shaded outer region of a shadow called?",
+      "explanation": "The penumbra is the region where only part of the light source is blocked.",
+      "answer": "Penumbra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of solar eclipse occurs when a bright ring of sunlight remains visible around the Moon?",
+      "explanation": "An annular eclipse occurs when the Moon's apparent diameter is too small to cover the entire solar disk.",
+      "answer": "Annular eclipse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "What type of lunar eclipse occurs when the Moon passes through Earth's penumbra?",
+      "explanation": "A penumbral lunar eclipse occurs when the Moon enters Earth's partially shaded outer shadow.",
+      "answer": "Penumbral lunar eclipse"
+    }
+  ]
+}

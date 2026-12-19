@@ -1,0 +1,1163 @@
+{
+  "category": "Nervous System (identification)",
+  "questions": [
+    {
+      "type": "IDENTIFICATION",
+      "text": "The basic structural and functional signaling cell of the nervous system is the ___.",
+      "explanation": "Neurons receive, process, and transmit electrical and chemical signals.",
+      "answer": "neuron"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fatty insulating covering surrounding many axons is the ___.",
+      "explanation": "The myelin sheath increases the speed of electrical impulse conduction.",
+      "answer": "myelin sheath"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branching extensions of a neuron that primarily receive incoming signals are called ___.",
+      "explanation": "Dendrites receive signals and convey them toward the cell body.",
+      "answer": "dendrites"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The elongated projection of a neuron that carries electrical impulses away from the cell body is the ___.",
+      "explanation": "An axon transmits action potentials toward other cells.",
+      "answer": "axon"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The specialized junction where a neuron communicates with another cell is called a ___.",
+      "explanation": "A synapse allows communication between a neuron and another neuron, muscle, or gland cell.",
+      "answer": "synapse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The chemical messengers released by neurons to communicate with other cells are called ___.",
+      "explanation": "Neurotransmitters carry chemical signals across synapses.",
+      "answer": "neurotransmitters"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The three protective membranes surrounding the brain and spinal cord are collectively called the ___.",
+      "explanation": "The meninges consist of the dura mater, arachnoid mater, and pia mater.",
+      "answer": "meninges"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tough, outermost layer of the meninges is the ___.",
+      "explanation": "The dura mater is a thick, fibrous protective membrane.",
+      "answer": "dura mater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The middle meningeal layer with a web-like appearance is the ___.",
+      "explanation": "The arachnoid mater lies between the dura mater and pia mater.",
+      "answer": "arachnoid mater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The delicate innermost meningeal layer that closely follows the surface of the brain is the ___.",
+      "explanation": "The pia mater closely adheres to the brain and spinal cord.",
+      "answer": "pia mater"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The clear fluid that cushions the brain and spinal cord is called ___.",
+      "explanation": "Cerebrospinal fluid provides buoyancy, cushioning, and waste removal.",
+      "answer": "cerebrospinal fluid (CSF)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The organ that serves as the main control center of the nervous system is the ___.",
+      "explanation": "The brain integrates information and coordinates bodily functions.",
+      "answer": "brain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The largest major division of the human brain, associated with conscious thought and voluntary movement, is the ___.",
+      "explanation": "The cerebrum consists of two cerebral hemispheres.",
+      "answer": "cerebrum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brain structure that coordinates movement, balance, and posture is the ___.",
+      "explanation": "The cerebellum helps refine movements and maintain equilibrium.",
+      "answer": "cerebellum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The lowest part of the brainstem that regulates breathing, heart rate, and blood pressure is the ___.",
+      "explanation": "The medulla oblongata contains centers involved in vital autonomic functions.",
+      "answer": "medulla oblongata"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brain structure that relays most sensory information to the cerebral cortex is the ___.",
+      "explanation": "The thalamus processes and relays most sensory signals, with olfaction being a notable exception to the initial relay.",
+      "answer": "thalamus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brain structure that regulates hunger, thirst, body temperature, and hormonal activity is the ___.",
+      "explanation": "The hypothalamus plays a major role in maintaining homeostasis.",
+      "answer": "hypothalamus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of the nervous system consisting of the brain and spinal cord is the ___.",
+      "explanation": "The central nervous system integrates and processes information.",
+      "answer": "central nervous system (CNS)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of the nervous system consisting of nerves and ganglia outside the brain and spinal cord is the ___.",
+      "explanation": "The peripheral nervous system connects the CNS with the rest of the body.",
+      "answer": "peripheral nervous system (PNS)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of the peripheral nervous system associated with conscious sensation and voluntary skeletal muscle control is the ___.",
+      "explanation": "The somatic nervous system handles somatic sensory input and skeletal muscle activity.",
+      "answer": "somatic nervous system"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The division of the nervous system that regulates involuntary functions of internal organs and glands is the ___.",
+      "explanation": "The autonomic nervous system regulates cardiac muscle, smooth muscle, and glands.",
+      "answer": "autonomic nervous system (ANS)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The autonomic division responsible for the fight-or-flight response is the ___.",
+      "explanation": "The sympathetic nervous system prepares the body for stressful or demanding situations.",
+      "answer": "sympathetic nervous system"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The autonomic division associated with rest-and-digest activities is the ___.",
+      "explanation": "The parasympathetic nervous system supports digestion and energy conservation.",
+      "answer": "parasympathetic nervous system"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cylindrical structure extending from the brainstem through the vertebral canal is the ___.",
+      "explanation": "The spinal cord transmits signals between the brain and body and participates in reflexes.",
+      "answer": "spinal cord"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The non-neuronal cells that support, protect, and maintain the nervous system are called ___.",
+      "explanation": "Glial cells perform essential supportive, protective, and regulatory functions.",
+      "answer": "glial cells"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The glial cell responsible for producing myelin in the central nervous system is the ___.",
+      "explanation": "An oligodendrocyte can form myelin segments around portions of multiple axons.",
+      "answer": "oligodendrocyte"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The glial cell that produces myelin around peripheral nerve axons is the ___.",
+      "explanation": "A myelinating Schwann cell forms one myelin segment around an axon.",
+      "answer": "Schwann cell"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The resident immune cells of the central nervous system that remove debris through phagocytosis are called ___.",
+      "explanation": "Microglia serve as the resident immune cells of the CNS.",
+      "answer": "microglia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The star-shaped glial cell that supports neurons and helps maintain the blood-brain barrier is the ___.",
+      "explanation": "An astrocyte regulates the extracellular environment and supports blood-brain barrier function.",
+      "answer": "astrocyte"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rapid, all-or-none electrical impulse that propagates along an axon is called an ___.",
+      "explanation": "An action potential is a brief reversal of membrane voltage that transmits information.",
+      "answer": "action potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The critical membrane voltage that must be reached to initiate an action potential is the ___.",
+      "explanation": "The threshold potential is the voltage at which regenerative activation of voltage-gated channels begins.",
+      "answer": "threshold potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter released by motor neurons at skeletal neuromuscular junctions is ___.",
+      "explanation": "Acetylcholine activates nicotinic receptors on skeletal muscle fibers.",
+      "answer": "acetylcholine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter strongly associated with reward, motivation, and movement control is ___.",
+      "explanation": "Dopamine participates in reward learning and the regulation of movement.",
+      "answer": "dopamine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter also known as 5-hydroxytryptamine is ___.",
+      "explanation": "Serotonin contributes to the regulation of mood, sleep, and appetite.",
+      "answer": "serotonin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter also called noradrenaline is ___.",
+      "explanation": "Norepinephrine participates in alertness and sympathetic nervous system signaling.",
+      "answer": "norepinephrine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cellular process in which synaptic vesicles fuse with the presynaptic membrane to release neurotransmitters is called ___.",
+      "explanation": "Exocytosis releases substances when vesicles fuse with the cell membrane.",
+      "answer": "exocytosis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The enzyme that breaks down acetylcholine in the synaptic cleft is ___.",
+      "explanation": "Acetylcholinesterase rapidly hydrolyzes acetylcholine and terminates its action.",
+      "answer": "acetylcholinesterase"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neural pathway through which an automatic response to a stimulus occurs is called a ___.",
+      "explanation": "A reflex arc includes a receptor, sensory pathway, integration center, motor pathway, and effector.",
+      "answer": "reflex arc"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The specialized structure that detects a stimulus and initiates a sensory response is a ___.",
+      "explanation": "A sensory receptor detects changes in the internal or external environment.",
+      "answer": "sensory receptor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurons that carry information from sensory receptors toward the central nervous system are called ___.",
+      "explanation": "Afferent neurons transmit sensory information to the CNS.",
+      "answer": "afferent neurons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurons that carry commands from the central nervous system to muscles or glands are called ___.",
+      "explanation": "Efferent neurons transmit motor signals to effectors.",
+      "answer": "efferent neurons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurons that connect and integrate signals between other neurons within the CNS are called ___.",
+      "explanation": "Interneurons participate in neural circuits and information processing.",
+      "answer": "interneurons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A muscle or gland that carries out a response to a motor signal is called an ___.",
+      "explanation": "An effector produces a response such as muscle contraction or glandular secretion.",
+      "answer": "effector"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The 12 pairs of nerves that emerge from the brain or brainstem are called the ___.",
+      "explanation": "Cranial nerves perform sensory and motor functions in various regions of the body.",
+      "answer": "cranial nerves"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The 31 pairs of nerves that connect the spinal cord to the peripheral body are called the ___.",
+      "explanation": "Spinal nerves carry sensory and motor information between the spinal cord and body.",
+      "answer": "spinal nerves"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The largest nerve in the human body, which supplies much of the lower limb, is the ___.",
+      "explanation": "The sciatic nerve originates from the sacral plexus.",
+      "answer": "sciatic nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebral lobe primarily responsible for visual processing is the ___.",
+      "explanation": "The occipital lobe contains the primary visual cortex.",
+      "answer": "occipital lobe"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebral lobe containing the primary auditory cortex is the ___.",
+      "explanation": "The temporal lobe is involved in hearing, memory, and language processing.",
+      "answer": "temporal lobe"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebral lobe containing the primary motor cortex and important executive planning areas is the ___.",
+      "explanation": "The frontal lobe contributes to voluntary movement, planning, and decision-making.",
+      "answer": "frontal lobe"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebral lobe containing the primary somatosensory cortex is the ___.",
+      "explanation": "The parietal lobe processes bodily sensations such as touch and pressure.",
+      "answer": "parietal lobe"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The medial temporal lobe structure important for forming new declarative memories and spatial navigation is the ___.",
+      "explanation": "The hippocampus is essential for memory consolidation and spatial processing.",
+      "answer": "hippocampus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The almond-shaped brain structure involved in emotional processing, particularly fear-related learning, is the ___.",
+      "explanation": "The amygdala contributes to emotional learning and the processing of threats.",
+      "answer": "amygdala"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The disease characterized by immune-mediated damage to myelin in the central nervous system is ___.",
+      "explanation": "Multiple sclerosis causes inflammatory damage to myelin and can also damage nerve fibers.",
+      "answer": "multiple sclerosis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurodegenerative disorder associated with the loss of dopamine-producing neurons in the substantia nigra is ___.",
+      "explanation": "Parkinson's disease commonly causes slowed movement, rigidity, and resting tremor.",
+      "answer": "Parkinson's disease"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurodegenerative disease associated with amyloid plaques and neurofibrillary tau tangles is ___.",
+      "explanation": "Alzheimer's disease is a progressive disorder that commonly affects memory and cognition.",
+      "answer": "Alzheimer's disease"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurological disorder characterized by a predisposition to recurrent unprovoked seizures is ___.",
+      "explanation": "Epilepsy involves an enduring tendency to experience epileptic seizures.",
+      "answer": "epilepsy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The general medical term for disease or dysfunction of peripheral nerves is ___.",
+      "explanation": "Peripheral neuropathy can cause numbness, pain, weakness, or tingling.",
+      "answer": "peripheral neuropathy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The vitamin whose deficiency can cause subacute combined degeneration of the spinal cord is ___.",
+      "explanation": "Vitamin B12 is necessary for normal neurological function and myelin maintenance.",
+      "answer": "vitamin B12"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The seventh cranial nerve, which controls most muscles of facial expression, is the ___.",
+      "explanation": "The facial nerve also carries taste information from the anterior two-thirds of the tongue.",
+      "answer": "facial nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The first cranial nerve, responsible for transmitting smell information, is the ___.",
+      "explanation": "The olfactory nerve carries signals from olfactory receptor neurons.",
+      "answer": "olfactory nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The eighth cranial nerve, which carries hearing and balance information, is the ___.",
+      "explanation": "The vestibulocochlear nerve contains cochlear and vestibular components.",
+      "answer": "vestibulocochlear nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ninth cranial nerve, which carries taste information from the posterior one-third of the tongue, is the ___.",
+      "explanation": "The glossopharyngeal nerve also contributes to swallowing and the gag reflex.",
+      "answer": "glossopharyngeal nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fifth cranial nerve, responsible for most facial sensation and motor control of mastication, is the ___.",
+      "explanation": "The trigeminal nerve has ophthalmic, maxillary, and mandibular divisions.",
+      "answer": "trigeminal nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tenth cranial nerve that provides extensive parasympathetic innervation to the thoracic and abdominal organs is the ___.",
+      "explanation": "The vagus nerve regulates functions of the heart, lungs, and digestive tract.",
+      "answer": "vagus nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The third cranial nerve that controls most extraocular muscles and pupil constriction is the ___.",
+      "explanation": "The oculomotor nerve also raises the upper eyelid.",
+      "answer": "oculomotor nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fourth cranial nerve that supplies the superior oblique muscle is the ___.",
+      "explanation": "The trochlear nerve is the only cranial nerve to emerge from the dorsal brainstem.",
+      "answer": "trochlear nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sixth cranial nerve that supplies the lateral rectus muscle is the ___.",
+      "explanation": "The abducens nerve enables outward movement of the eye.",
+      "answer": "abducens nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The eleventh cranial nerve that supplies the sternocleidomastoid and trapezius muscles is the ___.",
+      "explanation": "The accessory nerve assists with head turning and shoulder elevation.",
+      "answer": "accessory nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The twelfth cranial nerve that controls most tongue movements is the ___.",
+      "explanation": "The hypoglossal nerve supplies the intrinsic and most extrinsic tongue muscles.",
+      "answer": "hypoglossal nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brain region classically associated with speech production in the dominant hemisphere is called ___.",
+      "explanation": "Broca's area is located in the inferior frontal region and contributes to language production.",
+      "answer": "Broca's area"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brain region classically associated with language comprehension in the dominant hemisphere is called ___.",
+      "explanation": "Wernicke's area is traditionally associated with understanding spoken and written language.",
+      "answer": "Wernicke's area"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The major band of nerve fibers connecting the two cerebral hemispheres is the ___.",
+      "explanation": "The corpus callosum enables communication between the left and right hemispheres.",
+      "answer": "corpus callosum"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gland located beneath the hypothalamus that secretes hormones regulating several endocrine organs is the ___.",
+      "explanation": "The pituitary gland releases hormones under hypothalamic regulation.",
+      "answer": "pituitary gland"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The small endocrine gland in the brain that secretes melatonin is the ___.",
+      "explanation": "The pineal gland helps regulate circadian rhythms through melatonin secretion.",
+      "answer": "pineal gland"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which the membrane potential becomes less negative is called ___.",
+      "explanation": "Depolarization commonly occurs when positive ions enter a neuron.",
+      "answer": "depolarization"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which the membrane potential returns toward its resting negative value after depolarization is called ___.",
+      "explanation": "Repolarization during an action potential mainly involves potassium ions leaving the cell.",
+      "answer": "repolarization"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process in which a neuron's membrane potential becomes more negative than its resting value is called ___.",
+      "explanation": "Hyperpolarization makes the membrane potential more negative.",
+      "answer": "hyperpolarization"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The electrical potential difference across a neuron's membrane when it is not generating an action potential is the ___.",
+      "explanation": "The resting membrane potential is commonly around negative 70 millivolts in many neurons.",
+      "answer": "resting membrane potential"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The membrane protein that uses ATP to move three sodium ions out of a cell and two potassium ions into it is the ___.",
+      "explanation": "The sodium-potassium pump maintains sodium and potassium concentration gradients.",
+      "answer": "sodium-potassium pump"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The energy-dependent movement of substances against their electrochemical gradients is called ___.",
+      "explanation": "Active transport uses energy directly or indirectly to move substances against their gradients.",
+      "answer": "active transport"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The small membrane-bound sacs that store neurotransmitters in presynaptic terminals are called ___.",
+      "explanation": "Synaptic vesicles store and release neurotransmitters.",
+      "answer": "synaptic vesicles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The small gaps between adjacent myelin segments along an axon are called ___.",
+      "explanation": "Nodes of Ranvier contain concentrated voltage-gated ion channels.",
+      "answer": "nodes of Ranvier"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The rapid propagation of an impulse from one node of Ranvier to the next is called ___.",
+      "explanation": "Saltatory conduction increases the speed of signal transmission along myelinated axons.",
+      "answer": "saltatory conduction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The specialized retinal cells that convert light into electrical signals are called ___.",
+      "explanation": "Photoreceptors include rods and cones.",
+      "answer": "photoreceptors"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The retinal photoreceptors responsible for color vision and high visual acuity are called ___.",
+      "explanation": "Cones function best under relatively bright lighting conditions.",
+      "answer": "cones"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The retinal photoreceptors particularly sensitive to dim light are called ___.",
+      "explanation": "Rods support low-light vision and do not provide color discrimination.",
+      "answer": "rods"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory system that detects head movement and orientation to help maintain balance is the ___.",
+      "explanation": "The vestibular system provides information about head motion and position.",
+      "answer": "vestibular system"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The spiral-shaped inner ear structure responsible for converting sound vibrations into neural signals is the ___.",
+      "explanation": "The cochlea contains sensory hair cells involved in hearing.",
+      "answer": "cochlea"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The muscles that move the eyeball within its orbit are called ___.",
+      "explanation": "Extraocular muscles control eye movements.",
+      "answer": "extraocular muscles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The major inhibitory neurotransmitter in the adult brain is ___.",
+      "explanation": "Gamma-aminobutyric acid reduces neuronal excitability through its receptors.",
+      "answer": "GABA"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The major excitatory neurotransmitter in the central nervous system is ___.",
+      "explanation": "Glutamate mediates much of the excitatory signaling in the CNS.",
+      "answer": "glutamate"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The fluid-filled cavities within the brain that contain cerebrospinal fluid are called the ___.",
+      "explanation": "The cerebral ventricles form an interconnected system of CSF-filled cavities.",
+      "answer": "cerebral ventricles"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The specialized tissue within the brain's ventricles that produces most cerebrospinal fluid is the ___.",
+      "explanation": "The choroid plexus secretes most of the cerebrospinal fluid.",
+      "answer": "choroid plexus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protective interface formed mainly by tight junctions between brain capillary endothelial cells is the ___.",
+      "explanation": "The blood-brain barrier regulates the movement of substances from blood into brain tissue.",
+      "answer": "blood-brain barrier"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The outer layer of gray matter covering the cerebral hemispheres is the ___.",
+      "explanation": "The cerebral cortex supports perception, cognition, and voluntary movement.",
+      "answer": "cerebral cortex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The elevated ridges on the surface of the cerebral cortex are called ___.",
+      "explanation": "Gyri are cortical folds that increase the surface area of the brain.",
+      "answer": "gyri"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The grooves separating the folds of the cerebral cortex are called ___.",
+      "explanation": "Sulci are depressions between adjacent cortical gyri.",
+      "answer": "sulci"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The groove separating the frontal and parietal lobes is the ___.",
+      "explanation": "The central sulcus separates the primary motor and primary somatosensory regions.",
+      "answer": "central sulcus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cortical ridge immediately anterior to the central sulcus that contains the primary motor cortex is the ___.",
+      "explanation": "The precentral gyrus initiates many voluntary movements.",
+      "answer": "precentral gyrus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cortical ridge immediately posterior to the central sulcus that contains the primary somatosensory cortex is the ___.",
+      "explanation": "The postcentral gyrus receives and processes bodily sensory information.",
+      "answer": "postcentral gyrus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The deep groove separating the frontal and parietal lobes from the temporal lobe is the ___.",
+      "explanation": "The lateral sulcus is also known as the Sylvian fissure.",
+      "answer": "lateral sulcus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebral lobe located deep within the lateral sulcus and involved in taste and internal bodily awareness is the ___.",
+      "explanation": "The insula contributes to interoception, taste, and emotional processing.",
+      "answer": "insula"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The region of the frontal lobe strongly associated with executive functions and decision-making is the ___.",
+      "explanation": "The prefrontal cortex contributes to planning, working memory, and behavioral regulation.",
+      "answer": "prefrontal cortex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The brainstem structure located between the midbrain and medulla oblongata is the ___.",
+      "explanation": "The pons participates in communication between brain regions and helps regulate breathing and sleep.",
+      "answer": "pons"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The uppermost division of the brainstem, involved in visual and auditory reflexes, is the ___.",
+      "explanation": "The midbrain contributes to movement, sensory reflexes, and alertness.",
+      "answer": "midbrain"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The collective term for the midbrain, pons, and medulla oblongata is the ___.",
+      "explanation": "The brainstem connects the higher brain regions with the spinal cord.",
+      "answer": "brainstem"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The midbrain structure containing dopamine-producing neurons that degenerate in Parkinson's disease is the ___.",
+      "explanation": "The substantia nigra contributes to the regulation of movement.",
+      "answer": "substantia nigra"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The group of interconnected deep brain nuclei involved in movement selection and habit formation is called the ___.",
+      "explanation": "The basal ganglia participate in motor control, learning, and behavioral selection.",
+      "answer": "basal ganglia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The network of neurons extending through the brainstem that contributes to wakefulness and arousal is the ___.",
+      "explanation": "The reticular formation helps regulate alertness, consciousness, and other functions.",
+      "answer": "reticular formation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The bundle of nerve roots extending below the end of the adult spinal cord is the ___.",
+      "explanation": "The cauda equina consists of lumbar, sacral, and coccygeal nerve roots.",
+      "answer": "cauda equina"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The tapered terminal portion of the adult spinal cord is the ___.",
+      "explanation": "The conus medullaris typically ends near the first or second lumbar vertebral level in adults.",
+      "answer": "conus medullaris"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The spinal nerve root that carries sensory information into the spinal cord is the ___.",
+      "explanation": "The dorsal root contains afferent nerve fibers.",
+      "answer": "dorsal root"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The spinal nerve root that carries motor signals away from the spinal cord is the ___.",
+      "explanation": "The ventral root contains efferent nerve fibers.",
+      "answer": "ventral root"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The swelling on a dorsal spinal nerve root that contains sensory neuron cell bodies is the ___.",
+      "explanation": "The dorsal root ganglion contains the cell bodies of primary sensory neurons.",
+      "answer": "dorsal root ganglion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The part of a neuron containing its nucleus and most of its organelles is the ___.",
+      "explanation": "The cell body, or soma, supports the metabolic activities of the neuron.",
+      "answer": "cell body"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cone-shaped region where an axon emerges from the neuronal cell body is the ___.",
+      "explanation": "The axon hillock connects the soma to the axon initial segment.",
+      "answer": "axon hillock"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The endings of an axon that release neurotransmitters are called ___.",
+      "explanation": "Axon terminals communicate with target cells through neurotransmitter release.",
+      "answer": "axon terminals"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The narrow extracellular gap between the presynaptic and postsynaptic membranes is the ___.",
+      "explanation": "The synaptic cleft is the space across which neurotransmitters diffuse.",
+      "answer": "synaptic cleft"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The period immediately after an action potential during which another action potential cannot be generated is the ___.",
+      "explanation": "During the absolute refractory period, voltage-gated sodium channels cannot be reactivated to generate another impulse.",
+      "answer": "absolute refractory period"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which neurotransmitters are transported back into presynaptic neurons or nearby cells is called ___.",
+      "explanation": "Reuptake helps terminate neurotransmitter signaling and allows chemical messengers to be recycled.",
+      "answer": "reuptake"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which several rapidly repeated signals from one presynaptic neuron combine in a postsynaptic cell is called ___.",
+      "explanation": "Temporal summation occurs when successive postsynaptic potentials overlap in time.",
+      "answer": "temporal summation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The process by which signals from multiple presynaptic neurons combine in a postsynaptic cell is called ___.",
+      "explanation": "Spatial summation combines postsynaptic potentials arriving from different locations.",
+      "answer": "spatial summation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A postsynaptic voltage change that increases the likelihood of generating an action potential is called an ___.",
+      "explanation": "An excitatory postsynaptic potential generally depolarizes the postsynaptic membrane.",
+      "answer": "excitatory postsynaptic potential (EPSP)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A postsynaptic voltage change that decreases the likelihood of generating an action potential is called an ___.",
+      "explanation": "An inhibitory postsynaptic potential reduces neuronal excitability.",
+      "answer": "inhibitory postsynaptic potential (IPSP)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The ability of the nervous system to reorganize its connections in response to experience or injury is called ___.",
+      "explanation": "Neuroplasticity allows neural circuits to change their structure and function.",
+      "answer": "neuroplasticity"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The strengthening of synaptic transmission that persists after repeated stimulation is called ___.",
+      "explanation": "Long-term potentiation is a cellular mechanism associated with learning and memory.",
+      "answer": "long-term potentiation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The recording of electrical activity in the brain using electrodes placed on the scalp is called ___.",
+      "explanation": "Electroencephalography records voltage fluctuations produced by populations of neurons.",
+      "answer": "electroencephalography (EEG)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The recording of electrical activity produced by skeletal muscles is called ___.",
+      "explanation": "Electromyography is used to assess muscle and motor neuron function.",
+      "answer": "electromyography (EMG)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The autonomic network of neurons embedded in the walls of the digestive tract is the ___.",
+      "explanation": "The enteric nervous system regulates many aspects of gastrointestinal activity.",
+      "answer": "enteric nervous system"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The glial cells that line the brain's ventricles and the central canal of the spinal cord are called ___.",
+      "explanation": "Ependymal cells form a lining that helps support cerebrospinal fluid circulation.",
+      "answer": "ependymal cells"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The peripheral glial cells that surround neuronal cell bodies in ganglia are called ___.",
+      "explanation": "Satellite glial cells regulate the environment around neuronal cell bodies.",
+      "answer": "satellite glial cells"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The gray-colored nervous tissue composed largely of neuronal cell bodies, dendrites, and synapses is called ___.",
+      "explanation": "Gray matter is involved in local processing and integration of information.",
+      "answer": "gray matter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The nervous tissue composed primarily of myelinated axons is called ___.",
+      "explanation": "White matter contains axon pathways that connect different regions of the nervous system.",
+      "answer": "white matter"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A cluster of neuronal cell bodies located outside the central nervous system is called a ___.",
+      "explanation": "A ganglion contains neuronal cell bodies in the peripheral nervous system.",
+      "answer": "ganglion"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A collection of neuronal cell bodies within the central nervous system that share a common function is called a ___.",
+      "explanation": "A nucleus is a localized collection of neuronal cell bodies in the CNS.",
+      "answer": "nucleus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A bundle of axons located within the central nervous system is called a ___.",
+      "explanation": "A tract carries neural signals between regions of the brain or spinal cord.",
+      "answer": "tract"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A bundle of axons located outside the brain and spinal cord is called a ___.",
+      "explanation": "A peripheral nerve contains axons enclosed in connective tissue.",
+      "answer": "nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensation of the body's position and movement without relying on vision is called ___.",
+      "explanation": "Proprioception provides information about muscle length, tension, and joint position.",
+      "answer": "proprioception"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory process by which potentially damaging stimuli are detected is called ___.",
+      "explanation": "Nociception involves neural encoding of potentially tissue-damaging stimuli.",
+      "answer": "nociception"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The specialized sensory receptor that detects potentially damaging stimuli is called a ___.",
+      "explanation": "A nociceptor responds to harmful or potentially harmful mechanical, thermal, or chemical stimuli.",
+      "answer": "nociceptor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory receptor that detects changes in muscle length and the rate of stretching is the ___.",
+      "explanation": "The muscle spindle provides sensory information about muscle stretch.",
+      "answer": "muscle spindle"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory receptor located near the junction of a muscle and tendon that detects muscle tension is the ___.",
+      "explanation": "The Golgi tendon organ monitors tension generated by skeletal muscles.",
+      "answer": "Golgi tendon organ"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The reflex commonly demonstrated by tapping the tendon below the kneecap is the ___.",
+      "explanation": "The patellar reflex causes contraction of the quadriceps in response to stretching.",
+      "answer": "patellar reflex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The automatic movement that withdraws a limb from a painful stimulus is called the ___.",
+      "explanation": "The withdrawal reflex uses spinal neural circuits to remove a body part from a harmful stimulus.",
+      "answer": "withdrawal reflex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The reflex that causes the opposite limb to extend while the stimulated limb withdraws is the ___.",
+      "explanation": "The crossed extensor reflex helps maintain balance during withdrawal.",
+      "answer": "crossed extensor reflex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The biological cycle of approximately 24 hours that regulates sleep and wakefulness is called the ___.",
+      "explanation": "The circadian rhythm coordinates many daily physiological processes.",
+      "answer": "circadian rhythm"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The hypothalamic structure that serves as the principal circadian pacemaker in mammals is the ___.",
+      "explanation": "The suprachiasmatic nucleus synchronizes internal biological rhythms with light-dark cycles.",
+      "answer": "suprachiasmatic nucleus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The hormone secreted by the pineal gland that signals biological nighttime is ___.",
+      "explanation": "Melatonin helps regulate the timing of the sleep-wake cycle.",
+      "answer": "melatonin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sleep stage characterized by rapid eye movements and frequent vivid dreaming is called ___.",
+      "explanation": "Rapid eye movement sleep features active brain patterns and reduced skeletal muscle tone.",
+      "answer": "REM sleep"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sleep disorder characterized by excessive daytime sleepiness and sudden episodes of sleep is ___.",
+      "explanation": "Narcolepsy disrupts the normal regulation of sleep and wakefulness.",
+      "answer": "narcolepsy"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The chronic neurological disorder characterized by recurrent headaches that may involve nausea and sensitivity to light is ___.",
+      "explanation": "Migraine is a neurological disorder that can cause recurring moderate to severe headaches.",
+      "answer": "migraine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inflammation of the membranes surrounding the brain and spinal cord is called ___.",
+      "explanation": "Meningitis is inflammation of the meninges and may have infectious or noninfectious causes.",
+      "answer": "meningitis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inflammation of brain tissue itself is called ___.",
+      "explanation": "Encephalitis is inflammation of the brain parenchyma.",
+      "answer": "encephalitis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The condition characterized by abnormal accumulation of cerebrospinal fluid within the brain's ventricles is ___.",
+      "explanation": "Hydrocephalus causes enlargement of the ventricles and may increase intracranial pressure.",
+      "answer": "hydrocephalus"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The progressive inherited neurodegenerative disorder associated with involuntary movements called chorea is ___.",
+      "explanation": "Huntington's disease results from an expanded CAG repeat in the HTT gene.",
+      "answer": "Huntington's disease"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The progressive disease that damages upper and lower motor neurons and causes muscle weakness is ___.",
+      "explanation": "Amyotrophic lateral sclerosis affects motor neurons in the brain and spinal cord.",
+      "answer": "amyotrophic lateral sclerosis (ALS)"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The autoimmune disorder that impairs neuromuscular transmission and causes fatigable muscle weakness is ___.",
+      "explanation": "Myasthenia gravis commonly involves antibodies targeting acetylcholine receptors or related proteins.",
+      "answer": "myasthenia gravis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The acute immune-mediated disorder that commonly causes ascending weakness through damage to peripheral nerves is ___.",
+      "explanation": "Guillain-Barré syndrome is an acute polyradiculoneuropathy that can affect myelin or axons.",
+      "answer": "Guillain-Barré syndrome"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The condition involving sudden disruption of blood supply to the brain or bleeding within the brain is called a ___.",
+      "explanation": "A stroke occurs when brain tissue is damaged by interrupted blood flow or hemorrhage.",
+      "answer": "stroke"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inability to understand or produce language due to damage to language-related brain networks is called ___.",
+      "explanation": "Aphasia is an acquired language disorder often caused by stroke or brain injury.",
+      "answer": "aphasia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inability to recognize familiar objects or sensory information despite relatively intact basic sensation is called ___.",
+      "explanation": "Agnosia is a recognition disorder resulting from damage to relevant brain networks.",
+      "answer": "agnosia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The inability to perform learned purposeful movements despite adequate strength and understanding is called ___.",
+      "explanation": "Apraxia affects the planning and execution of learned motor actions.",
+      "answer": "apraxia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The impaired coordination of voluntary movements that often results from cerebellar dysfunction is called ___.",
+      "explanation": "Ataxia can cause unsteady gait and inaccurate limb movements.",
+      "answer": "ataxia"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The involuntary rhythmic oscillation of a body part caused by alternating or simultaneous muscle contractions is called a ___.",
+      "explanation": "A tremor is a rhythmic involuntary movement that can occur at rest or during activity.",
+      "answer": "tremor"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The junction between a motor neuron and a skeletal muscle fiber is called the ___.",
+      "explanation": "The neuromuscular junction transmits signals that initiate skeletal muscle contraction.",
+      "answer": "neuromuscular junction"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "A motor neuron and all the skeletal muscle fibers it innervates together form a ___.",
+      "explanation": "A motor unit is the functional unit of motor control in skeletal muscle.",
+      "answer": "motor unit"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protein channels that open or close in response to changes in membrane voltage are called ___.",
+      "explanation": "Voltage-gated ion channels are essential for generating and propagating action potentials.",
+      "answer": "voltage-gated ion channels"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The type of synapse in which ions pass directly between cells through gap junctions is called an ___.",
+      "explanation": "An electrical synapse allows direct and rapid transmission of electrical signals.",
+      "answer": "electrical synapse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The type of synapse that uses neurotransmitters to transmit signals between cells is called a ___.",
+      "explanation": "A chemical synapse communicates through the release and reception of chemical messengers.",
+      "answer": "chemical synapse"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter that serves as a major inhibitory messenger in the spinal cord and brainstem is ___.",
+      "explanation": "Glycine activates inhibitory receptors, particularly in the spinal cord and brainstem.",
+      "answer": "glycine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The endogenous opioid peptides that help reduce pain perception are called ___.",
+      "explanation": "Endorphins interact with opioid receptors and contribute to natural pain modulation.",
+      "answer": "endorphins"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurotransmitter produced by neurons of the tuberomammillary nucleus that helps promote wakefulness is ___.",
+      "explanation": "Histamine released by brain neurons contributes to arousal and wakefulness.",
+      "answer": "histamine"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neuropeptide released by hypothalamic neurons that helps maintain wakefulness and is deficient in narcolepsy type 1 is ___.",
+      "explanation": "Orexin, also called hypocretin, helps stabilize sleep-wake states.",
+      "answer": "orexin"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory nerve pathway that carries visual information from the retina toward the brain is the ___.",
+      "explanation": "The optic nerve is the second cranial nerve and transmits visual signals.",
+      "answer": "optic nerve"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The retinal region responsible for the sharpest central vision is the ___.",
+      "explanation": "The fovea centralis contains a high density of cone photoreceptors.",
+      "answer": "fovea centralis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The retinal location where the optic nerve exits the eye and photoreceptors are absent is the ___.",
+      "explanation": "The optic disc creates the physiological blind spot.",
+      "answer": "optic disc"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The sensory organ inside the cochlea that contains the hair cells responsible for hearing is the ___.",
+      "explanation": "The organ of Corti converts mechanical vibrations into neural signals.",
+      "answer": "organ of Corti"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The three loop-shaped inner ear structures that detect rotational movements of the head are called the ___.",
+      "explanation": "The semicircular canals detect angular acceleration.",
+      "answer": "semicircular canals"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The bundle of nerve fibers connecting the hypothalamus to the posterior pituitary is the ___.",
+      "explanation": "The hypothalamo-hypophyseal tract carries axons that release oxytocin and vasopressin into the bloodstream.",
+      "answer": "hypothalamo-hypophyseal tract"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The space between the arachnoid mater and pia mater that contains cerebrospinal fluid is the ___.",
+      "explanation": "The subarachnoid space contains cerebrospinal fluid and major blood vessels.",
+      "answer": "subarachnoid space"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The region of the brain involved in integrating sensory information from multiple modalities and spatial awareness is the ___.",
+      "explanation": "The posterior parietal cortex integrates sensory information and contributes to spatial attention.",
+      "answer": "posterior parietal cortex"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The midbrain structures involved in orienting the eyes and head toward visual stimuli are called the ___.",
+      "explanation": "The superior colliculi participate in visual orienting reflexes.",
+      "answer": "superior colliculi"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The midbrain structures that participate in auditory processing and sound-related reflexes are called the ___.",
+      "explanation": "The inferior colliculi are important relay centers in the auditory pathway.",
+      "answer": "inferior colliculi"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The cerebellar region located along the midline that helps coordinate the trunk and posture is the ___.",
+      "explanation": "The cerebellar vermis contributes to the coordination of axial muscles and gait.",
+      "answer": "cerebellar vermis"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The branching white matter pattern visible in a cross-section of the cerebellum is called the ___.",
+      "explanation": "The arbor vitae is a tree-like arrangement of cerebellar white matter.",
+      "answer": "arbor vitae"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The large inhibitory neurons that provide the principal output of the cerebellar cortex are called ___.",
+      "explanation": "Purkinje cells send inhibitory signals to the deep cerebellar nuclei and vestibular nuclei.",
+      "answer": "Purkinje cells"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The protective connective tissue sheath surrounding an entire peripheral nerve is the ___.",
+      "explanation": "The epineurium encloses the whole peripheral nerve.",
+      "answer": "epineurium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The connective tissue sheath surrounding a bundle of peripheral nerve fibers is the ___.",
+      "explanation": "The perineurium encloses each nerve fascicle.",
+      "answer": "perineurium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The delicate connective tissue surrounding individual peripheral nerve fibers is the ___.",
+      "explanation": "The endoneurium supports individual nerve fibers within a fascicle.",
+      "answer": "endoneurium"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The degeneration of the portion of an axon separated from its cell body following injury is called ___.",
+      "explanation": "Wallerian degeneration occurs in the distal segment of an injured axon.",
+      "answer": "Wallerian degeneration"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The phenomenon in which a person experiences sensations in a limb that has been amputated is called ___.",
+      "explanation": "Phantom limb sensation results from persistent and reorganized activity in neural pathways.",
+      "answer": "phantom limb sensation"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The neurological condition characterized by sudden involuntary muscle contractions that may result from abnormal brain activity is a ___.",
+      "explanation": "A seizure is a transient event caused by abnormal excessive or synchronous neuronal activity.",
+      "answer": "seizure"
+    },
+    {
+      "type": "IDENTIFICATION",
+      "text": "The principle stating that an action potential occurs fully once threshold is reached or does not occur at all is the ___.",
+      "explanation": "The all-or-none principle describes the generation of individual action potentials.",
+      "answer": "all-or-none principle"
+    }
+  ]
+}
